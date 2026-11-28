@@ -311,3 +311,5 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
+
+PC3: 2026-11-29 — The previous stock launcher stopped before rendering. Prepared and validated the 80-job Wan 2.2 queue. Detached bootstrap PID 40712 is installing missing packages on D: and will launch the pilot if installation succeeds. 0/80 verified. Next check the bootstrap logs and pilot receipt listed in docs/PC3_STOCK_2026-11-27.md.
