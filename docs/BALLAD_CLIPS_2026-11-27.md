@@ -1,6 +1,6 @@
 # Two ballad projects — 2026-11-27
 
-მომზადებულია ორი MusicToVideo პროექტი: 53 მოკლე კადრი, წვიმა, პიანინო, ცისფერი-ნაცრისფერი და თბილი ნათურა. პერსონაჟი ანონიმური სრულწლოვანია, ზურგიდან; სახე და ტექსტი არ ჩანს. პირველი FHD ვიდეო მზადაა; მეორე რენდერდება. სტროფების დროები სიმღერასთან მოსმენით შემოწმებას საჭიროებს.
+მომზადებულია ორი MusicToVideo პროექტი: 53 მოკლე კადრი, წვიმა, პიანინო, ცისფერი-ნაცრისფერი და თბილი ნათურა. პერსონაჟი ანონიმური სრულწლოვანია, ზურგიდან; სახე და ტექსტი არ ჩანს. ორივე FHD ვიდეო მზადაა და ტექნიკურად შემოწმებულია. სტროფების დროები სიმღერასთან მოსმენით შემოწმებას საჭიროებს.
 
 ## Projects
 
@@ -54,7 +54,7 @@ Repository validation: `pnpm typecheck`, all 456 tests and `pnpm build` pass. Te
 
 ## Interrupted second render ? 2026-11-28, 14:32 +04
 
-The old runtime snapshot is stale: process 25076 is absent, `/wan/run/55b15529` returns 404, and `/wan/check` reports no active runs. Three of 28 clips exist (c000?c002); all fully decode at 1280?704/24 fps. Their opening/midpoint/ending samples show the anonymous back view, wet rose alley and moon; no visible face or text. The source MP3 hash still matches the project. The second final FHD does not exist. No inference was started during this daytime run: the task specifies nights, even when the GPU is idle. A single GPU sample was 0%/0 MiB; it is not a completed idle gate.
+The old runtime snapshot is stale: process 25076 is absent, `/wan/run/55b15529` returns 404, and `/wan/check` reports no active runs. Three of 28 clips exist (c000?c002); all fully decode at 1280x704/24 fps. Their opening/midpoint/ending samples show the anonymous back view, wet rose alley and moon; no visible face or text. The source MP3 hash still matches the project. The second final FHD does not exist. No inference was started during this daytime run: the task specifies nights, even when the GPU is idle. A single GPU sample was 0%/0 MiB; it is not a completed idle gate.
 
 Prepared [remaining 25-shot queue](ballad_clips/2026-11-28-second-song-resume.json) and its `.engine.json` guard, excluding the three completed output names. Every referenced start image exists; model, seeds, schema 2.58 and 241-frame settings are preserved. [Checkpoint receipt](ballad_clips/2026-11-28-second-song-checkpoint.json) records the three hashes and decode results. Existing media, project queues and runtime snapshots were left untouched. Recalculate remaining outputs before using this saved queue if another run has made progress.
 
@@ -68,12 +68,12 @@ Poll the returned run ID through `/wan/run/{run_id}`. Do not run the original 28
 Pinokio control-plane search failed with `AxiosError: connect ECONNREFUSED 192.168.1.19:42000`; its loopback path endpoint was also unreachable. MusicToVideo itself remains reachable at port 8000; no launch/restart, configuration change, process termination, upload or publication was performed. Task remains [~], blocked on the permitted night render window, followed by native review and FHD export. Repository changes are documentation and queue/receipt data only; no code changes, so pnpm code-change gates do not apply.
 
 
-## Second FHD completed ? 2026-11-29
+## Second FHD completed - 2026-11-29
 
 Resumed during the night window at 03:28 +04 through the running MusicToVideo API after its installed 60-second GPU idle/rival-runtime gate. Run `68dd32b2` used Maestro LTX-2.3 and completed all 25 missing shots in 5,238 seconds with no reported errors. The original three clips remain hash-identical. Pinokio control-plane search still returned `ECONNREFUSED 192.168.1.19:42000`; no app restart or configuration change was needed.
 
-All 28 native clips fully decode at 1280?704/24 fps. Opening, midpoint and ending samples of every clip passed visual review: anonymous adult back views, rain, moon, wet stone, distant house and indoor piano/lamp; no visible faces or text. Review sheets are in the local project's `review_2026-11-29/` folder. [Native decode receipt](ballad_clips/2026-11-29-native-decode.json).
+All 28 native clips fully decode at 1280x704/24 fps. Opening, midpoint and ending samples of every clip passed visual review: anonymous adult back views, rain, moon, wet stone, distant house and indoor piano/lamp; no visible faces or text. Review sheets are in the local project's `review_2026-11-29/` folder. [Native decode receipt](ballad_clips/2026-11-29-native-decode.json).
 
-The saved CPU export helper created `D:/Prog/MusicToVideo/Library/outputs/final/kheivantan_chaviare_FHD.mp4`: H.264, 1920?1080, exact 30 fps, 6,598 frames, 219.936 seconds. Full decode, planned frame count/duration, no sustained black intervals, and original MP3 packet identity all pass. No black-edge trimming was needed for this song. Nine samples across the final export also passed visual review. [Final technical receipt](ballad_clips/2026-11-29-second-song.json). The source MP3 hash is unchanged, and the first FHD still matches its original receipt hash.
+The saved CPU export helper created `D:/Prog/MusicToVideo/Library/outputs/final/kheivantan_chaviare_FHD.mp4`: H.264, 1920x1080, exact 30 fps, 6,598 frames, 219.936 seconds. Full decode, planned frame count/duration, no sustained black intervals, and original MP3 packet identity all pass. No black-edge trimming was needed for this song. Nine samples across the final export also passed visual review. [Final technical receipt](ballad_clips/2026-11-29-second-song.json). The source MP3 hash is unchanged, and the first FHD still matches its original receipt hash.
 
 Both requested FHD files are ready for the owner's review; no render/export button remains to be pressed. Stanza timing retains the earlier Whisper/beat-based review status, rather than claiming word-level alignment. Nothing uploaded or published. No production data, public portfolio/covers, OneDrive checkout, app source, installed configuration, models or packages changed. Repository changes are documentation and technical receipts only; pnpm code-change gates do not apply. Next: Claude prepares owner-approved release work; no second task was started in this run.

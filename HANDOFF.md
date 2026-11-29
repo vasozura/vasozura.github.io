@@ -313,3 +313,12 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
 PC3: 2026-11-29 — The previous stock launcher stopped before rendering. Prepared and validated the 80-job Wan 2.2 queue. Detached bootstrap PID 40712 is installing missing packages on D: and will launch the pilot if installation succeeds. 0/80 verified. Next check the bootstrap logs and pilot receipt listed in docs/PC3_STOCK_2026-11-27.md.
+
+
+## Codex two-ballad task completed (2026-11-29)
+
+Pulled ba0b7f9 and continued only the first open laptop Codex task. Evidence commit `5e125b7` is pushed. At night, the installed 60-second GPU idle/rival-runtime gate passed; MusicToVideo API run `68dd32b2` completed the 25 missing LTX shots in 5,238 seconds without reported errors. Retained clips 000-002 are hash-identical. All 28 clips fully decode at 1280x704/24 fps and their opening/midpoint/ending samples passed visual review. Pinokio control-plane search still refused connections; the already-running documented app API was sufficient.
+
+Second final: `D:/Prog/MusicToVideo/Library/outputs/final/kheivantan_chaviare_FHD.mp4` - H.264, 1920x1080, exact 30 fps, 6,598 frames, 219.936 s. Full decode, frame count/duration, black-gap checks and byte-identical original MP3 packet checks pass; nine final samples pass review. Source MP3 unchanged. The first final `rotsa_dzalian_mogenatrebi_FHD.mp4` still matches its original verification hash. Both requested outputs are complete. Receipt: docs/ballad_clips/2026-11-29-second-song.json; local review sheets: second project/review_2026-11-29/. Earlier stanza timing remains review material, with no word-level alignment claim.
+
+Task marked [x] with date/evidence commit. No app code/configuration, production database, protected public assets, OneDrive checkout, models or packages changed; nothing uploaded or published. Documentation/receipts only, so pnpm code-change gates were not applicable; git diff --check passes. Commits use [skip ci]. GPU ended at 0%/0 MiB with no active runs. Next: owner reviews both files; Claude handles any release after explicit approval. No second task started.
