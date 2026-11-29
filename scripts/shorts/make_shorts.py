@@ -119,6 +119,14 @@ def metadata(library, source):
             if digest != recovered.get('source_sha256'):
                 raise ValueError('Recovered song metadata hash differs from source')
             title, poet = recovered['title'], recovered.get('poet', '')
+    if not poet:
+        raw = ' '.join([job.get('title', ''), project.get('name', ''), Path(audio).stem])
+        authors = {s['poet'] for s in catalog if s.get('poet') and
+                   s['poet'].casefold() in raw.casefold()}
+        if len(authors) == 1:
+            poet = authors.pop()
+    if poet and title.endswith(poet) and title != poet:
+        title = title[:-len(poet)].rstrip(' -—_')
     # Missing identity is reported rather than burned into a video as a hash ID.
     if not title or re.fullmatch(r'[a-f0-9]{8}', title):
         raise ValueError('Missing song title in project/catalog/upload metadata')

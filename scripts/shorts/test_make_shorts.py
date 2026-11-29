@@ -23,6 +23,7 @@ class SelectionTests(unittest.TestCase):
         shorts.save(self.library / '_agent/catalog/songs.json', {'songs': [
             {'title': 'აბა ჩქარა!', 'poet': 'გიორგი ქუჩიშვილი'},
             {'title': 'საფიცარი', 'poet': 'ბერდია ბერიაშვილი'},
+            {'title': 'რა მოგდის, ქალავ?', 'poet': ''},
         ]})
 
     def final(self, name, title='ბერდია ბერიაშვილი - საფიცარი'):
@@ -50,6 +51,12 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual((meta['title'], meta['poet']), ('საფიცარი', 'ბერდია ბერიაშვილი'))
         self.assertEqual(shorts.normal('სიგიჟემდის_მიყვარდი, მაშინ'),
                          shorts.normal('სიგიჟემდის მიყვარდი მაშინ'))
+
+    def test_empty_catalog_author_does_not_lose_explicit_job_author(self):
+        source = self.final('abc', '001_ ბერდია ბერიაშვილი - რა მოგდის, ქალავ?')
+        meta = shorts.metadata(self.library, source)
+        self.assertEqual((meta['title'], meta['poet']),
+                         ('რა მოგდის, ქალავ?', 'ბერდია ბერიაშვილი'))
 
     def test_distinct_ids_same_song_plan_once(self):
         self.final('aaa')
