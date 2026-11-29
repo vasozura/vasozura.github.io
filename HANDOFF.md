@@ -325,3 +325,10 @@ Task marked [x] with date/evidence commit. No app code/configuration, production
 
 
 PC3: 2026-11-30 — Recovered and verified the Wan 2.2 pilot after restoring OpenCV screening. The stock worker is detached and reached the second job. 1/80 verified for owner review. Next, check the receipts and logs in docs/PC3_STOCK_2026-11-27.md for the remaining jobs and VRAM measurements.
+
+
+## Codex Shorts task completed (2026-11-30)
+
+Pulled c102b5d and completed only the first open laptop Codex task. Code/evidence commits d362036 and 2b22f6f are pushed. Installed Program/MAKE_SHORTS.bat and tools/make_shorts.py in MusicToVideo. CPU night batch completed 22 song sets / 88 current Shorts, with both new ballads first; 30 duplicate-export skips and 11 kids-plan skips, no errors or pending work. Index: D:/Prog/MusicToVideo/Library/_agent/shorts/index.json. Five orphan exports were identified as one song using catalog fingerprints plus 0.999895 waveform correlation; labels require complete video SHA-256 matches. Two earlier generated sets are preserved under _before_metadata_fix.
+
+All 88 files pass receipt/hash/stream/duration audits and full decode during rendering. Rerun left 374 artifact files unchanged; workers finished and lock is absent. Typecheck, 456 site tests, eight Python safety regressions and build pass. Both source ballad hashes remain unchanged. Report and snapshot: docs/SHORTS_2026-11-30.md and docs/shorts/2026-11-30-results.json. Next: Claude/owner listen to cuts, check source artifacts and five missing poet credits, add missing full-song links, then approve any upload. No upload/publication, production database, protected public assets or OneDrive changes; all commits use [skip ci]. No second task started.

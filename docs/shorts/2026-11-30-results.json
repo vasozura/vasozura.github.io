@@ -1,0 +1,1474 @@
+{
+  "date": "2026-11-30",
+  "status_counts": {
+    "review": 22,
+    "skipped-duplicate-song": 30,
+    "skipped-kids": 11
+  },
+  "verified_mp4_count": 88,
+  "bytes": 763602247,
+  "index_path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\index.json",
+  "hash_and_probe_audit": "pass",
+  "night_workers": "finished; lock absent",
+  "entries": {
+    "rotsa_dzalian_mogenatrebi": {
+      "status": "review",
+      "title": "როცა ძალიან მოგენატრები",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\rotsa_dzalian_mogenatrebi_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\rotsa_dzalian_mogenatrebi",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 18.855,
+          "speed": 1
+        },
+        {
+          "start": 47.0,
+          "duration": 21.452,
+          "speed": 1
+        },
+        {
+          "start": 166.417,
+          "duration": 21.023,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 16.592,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 18.866667,
+          "sha256": "197b0b9b09dcad5f7891b97889d4c170c950a210f03133c17b7b7449d31e74c3",
+          "bytes": 7801644,
+          "decode": "pass"
+        },
+        {
+          "duration": 21.466667,
+          "sha256": "6e7f6179191b391fd63e4c4f6e96f394bfb5301145157d204d57c2f1a2ca3bcf",
+          "bytes": 7990421,
+          "decode": "pass"
+        },
+        {
+          "duration": 21.033333,
+          "sha256": "1e6da17d76704f8a594c3d9a6532fec3f5f3386cf197bae60d5cf8c8a837c87b",
+          "bytes": 8596238,
+          "decode": "pass"
+        },
+        {
+          "duration": 18.866667,
+          "sha256": "d370a9fcd3258d8decc88042de499958c5a56de29f4d8b753f47cb0a85bafd76",
+          "bytes": 7691238,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 21.59,
+      "completed": "2026-11-30T03:30:33.295805"
+    },
+    "kheivantan_chaviare": {
+      "status": "review",
+      "title": "ხეივანთან ჩავიარე",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\kheivantan_chaviare_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\kheivantan_chaviare",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 164,
+          "duration": 21.481,
+          "speed": 1
+        },
+        {
+          "start": 194.096,
+          "duration": 25.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "d1645fef7c87f68ed0318d8a3d22385fe0d3accd782d15c9ba99bf2404731237",
+          "bytes": 8048469,
+          "decode": "pass"
+        },
+        {
+          "duration": 21.481,
+          "sha256": "76ed58303d4df2ed1a40dfbbe8c5d173cba30519ec09843cb95812a239095475",
+          "bytes": 8875292,
+          "decode": "pass"
+        },
+        {
+          "duration": 25.0,
+          "sha256": "754152d1feac16f2613446b458e23ba329ff68654026590b97b9cb14a67382d8",
+          "bytes": 9833071,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "a30b71f96e5e52b808101090e6de9a42040ceb9e8f84951060eb9e64c8857423",
+          "bytes": 8302332,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 22.08,
+      "completed": "2026-11-30T03:30:55.381626"
+    },
+    "0034733b": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f7c41be9_FHD.mp4",
+      "title": "ჩემგან შორს არი"
+    },
+    "03813a32": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f46627eb.mp4",
+      "title": "გხვდები"
+    },
+    "0ab3031a": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e36f4af5.mp4",
+      "title": "Æз æррау дæ уарзтон, уæд"
+    },
+    "0fead432": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f7c41be9_FHD.mp4",
+      "title": "ჩემგან შორს არი"
+    },
+    "116881cb": {
+      "status": "review",
+      "title": "საფიცარი",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\116881cb",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 265,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 289.133,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "85637cd770577f77197adba80d4a86a71ff7a0fc376ff5fbe74ccfbf031eaeef",
+          "bytes": 8662499,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "4b6e4b4b4bbc96ce3f42494de16c51d8dfc620711d44d50aeed73d36b6b638f4",
+          "bytes": 9053233,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "859d199890e23a165b072df7f31fe14f6feb8c818059fe17a3f0c06bdf9f8ed0",
+          "bytes": 8771004,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "c5f1df9291616e3057aac51b67ffd6c26e234e518ff015ff51eb2777018815a5",
+          "bytes": 8660679,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 28.36,
+      "completed": "2026-11-30T03:33:46.299624"
+    },
+    "16f13eef": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f46627eb.mp4",
+      "title": "გხვდები"
+    },
+    "1c5fc250": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\af31dee1.mp4",
+      "title": "ჩვენ განვშორდებით"
+    },
+    "1f528e2d": {
+      "status": "review",
+      "title": "გოგოს ჭირიმე",
+      "poet": "რაფიელ ერისთავი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\1f528e2d.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\1f528e2d",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 136,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 194.0,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "ea4b057638eec581eb8fd11014153c5b410740165cbf74a3f89d87cff76cc8fe",
+          "bytes": 8921966,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "2b1fc95490b117adef4d2b14bed9fb676dc554fee72549161ae0bb453098ac2b",
+          "bytes": 8518774,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "aa182154ae4197f7852a593d78a3c7dc5facfdaec62e9a2afb832d989670eb86",
+          "bytes": 8725661,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "b39f363c70ba6bce67690214781619f19dd40eb97e5b36cd7e1f406a61d2bde7",
+          "bytes": 8836826,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 23.88,
+      "completed": "2026-11-30T03:34:10.173303"
+    },
+    "22a75c53": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\bb442c90_FHD.mp4",
+      "title": "ამოდის მთვარე"
+    },
+    "267b47ac": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "მუდო და ხვლიკი"
+    },
+    "3bc41013": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "საქართველოა ლამაზი"
+    },
+    "41808083": {
+      "status": "review",
+      "title": "ხმაი შენი",
+      "poet": "",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\41808083_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\41808083",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 165,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 191.067,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "691daa75ca931533b304b9e269a9390b8f3e04868c6ef8441ee1cb0935307eaf",
+          "bytes": 8294000,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "97f9c8ac65284cdad468c04ba55ab905fb2b872540a979171847a17a5013d6d6",
+          "bytes": 8829040,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "760abdd742a50e6f346a1dbf72339c21c889f925cc9f08d9603263c9fd6eeb42",
+          "bytes": 8921323,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "cbac0326df0c9112a95bae79e300d3522e5e8258397d64e23d618ea97678e0c4",
+          "bytes": 8213690,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 31.61,
+      "completed": "2026-11-30T03:34:41.793696"
+    },
+    "44a1ee4e": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "ნანინა და ოროველა"
+    },
+    "45ecf7b1": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "კოხტა გოგო წყალზე მიდის"
+    },
+    "460c0623": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\41808083_FHD.mp4",
+      "title": "ხმაი შენი"
+    },
+    "473b68c3": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "5ae10c3b": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "ზამთარი"
+    },
+    "5af8173e": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\bb442c90_FHD.mp4",
+      "title": "ამოდის მთვარე"
+    },
+    "5f788019": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "აბა ჩქარა!"
+    },
+    "7554c2d2": {
+      "status": "review",
+      "title": "ჰაზალი",
+      "poet": "შალვა ამირეჯიბი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\7554c2d2.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\7554c2d2",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 62,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 197.6,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "f8b2ec393dad47f232d825bca3d405cb427f2a943acb829ab19db5e64894f576",
+          "bytes": 8721623,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "fb7acc663cb0a3fdcab6a524ea6ce5a7a89e040a25e1eaef6c69a5584b03f723",
+          "bytes": 8765076,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "78ea87dd3930315e58c40708b18930f910c4edb7edd5a4d17289c0bcd79cbbb1",
+          "bytes": 8684516,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "dc496179acb2aaf7524ff10b417fec0b8f89153d7a0fd5c4a293624f008440be",
+          "bytes": 8783156,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 29.62,
+      "completed": "2026-11-30T03:35:11.429199"
+    },
+    "7f9731b7": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\996b71ae_FHD.mp4",
+      "title": "კარმენსიტა"
+    },
+    "7fec21ec": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\996b71ae_FHD.mp4",
+      "title": "კარმენსიტა"
+    },
+    "875d351b": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "კოხტა გოგო წყალზე მიდის"
+    },
+    "88a32e31": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\996b71ae_FHD.mp4",
+      "title": "კარმენსიტა"
+    },
+    "8bbde920": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "ნანინა და ოროველა"
+    },
+    "8dba024c": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+      "title": "საფიცარი"
+    },
+    "92d883d4": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "949dc006": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f46627eb.mp4",
+      "title": "გხვდები"
+    },
+    "94abeeeb": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\41808083_FHD.mp4",
+      "title": "ხმაი შენი"
+    },
+    "96127ad7": {
+      "status": "review",
+      "title": "Masks",
+      "poet": "",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\96127ad7_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\96127ad7",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 217,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 260.5,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "429eecc3b6af0cdfe9cf077e8ec406c7a0cfbc868c8f8cb3ab8b8bd1041dcaeb",
+          "bytes": 9531499,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "9e35a5536a1b3473545618e5b82c9c1767012fe4689cd769b3d6984023093bd7",
+          "bytes": 8076988,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "71b2585f996805c8af7effb512030f1b29756d0109db5562b6e04a7d65d4476f",
+          "bytes": 8066772,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "3acd95f6574af339af340ae9b1163d270f94db492596e987ec0faa0d4c3034d0",
+          "bytes": 9710183,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 21.12,
+      "completed": "2026-11-30T03:35:32.578037"
+    },
+    "996b71ae": {
+      "status": "review",
+      "title": "კარმენსიტა",
+      "poet": "ტიციან ტაბიძე",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\996b71ae_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\996b71ae",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 51,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 105.616,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "001fc46315460f31123012e7a287f2144942ed110e630016c2141c2defe6e0d9",
+          "bytes": 8873636,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "1d2969bb182c420947204a3b44b820233187d230d165b71172da23684d34e8e3",
+          "bytes": 8834029,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "47b519e9725875e4e5dcf3dca40b4b81874452a98025ff13514bcc79a050ffb9",
+          "bytes": 8606056,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "69dd220e5f8aba8ff1f70b0b056c9b0b8676d40473605249efec306d53c08f45",
+          "bytes": 8911542,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 32.25,
+      "completed": "2026-11-30T03:36:04.841222"
+    },
+    "a403970b": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+      "title": "საფიცარი"
+    },
+    "a43ce9a2": {
+      "status": "review",
+      "title": "შენი თვალები",
+      "poet": "შალვა კარმელი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a43ce9a2.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\a43ce9a2",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 108,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 180.812,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "01555210a8c87802a240c9bba2229d4da840edfa71b258e37ebcdf55fbef8839",
+          "bytes": 8926928,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "6a0af4cd750d0dc3e54f3f98a7f9921b72c8d81ec2f34f07e742967ff7f9ea34",
+          "bytes": 8845369,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "e9f536bd26fc41f50218a38023088131c0dfc86806febd7079e432ed18ee96e9",
+          "bytes": 8711442,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "19eb046eb5c0f94438603780dbb76c3e3589c9b5f26d92b008879ee8df54ef55",
+          "bytes": 8898372,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 22.84,
+      "completed": "2026-11-30T03:36:27.677174"
+    },
+    "a86ef08d": {
+      "status": "review",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ",
+      "poet": "",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\a86ef08d",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 153,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 305.76,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "3d94d1c0cdf9532fb70eb96d7b4657fa82623616b506a272c9773b56ed507cd4",
+          "bytes": 9106130,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "de5ac0d948483b37b2b552a60202215563f88ec41170dcf3672d6dd2ad485452",
+          "bytes": 9071185,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "ed6bf97020ce6387203a4e0b6290efd25dea95e416f47d064dfb71318eb927ed",
+          "bytes": 8613373,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "c4bbd41d6985fc8e12efd7d017f8d76828e4775ef9d6efd300cf59a053b26e9d",
+          "bytes": 9415553,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 23.25,
+      "completed": "2026-11-30T03:36:50.926313"
+    },
+    "aafc6412": {
+      "status": "review",
+      "title": "ან კი რად მოვიწყინო?",
+      "poet": "ვარლამ რუხაძე",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\aafc6412_mix_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\aafc6412",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 125,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 235.867,
+          "duration": 21.266,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "d6988097ab9f248ccd617bd2af2a436300701644252d87f449091462165ac6ba",
+          "bytes": 8797053,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "8f271152e1ce32b2b1ced505b8c1a13dea24f31b836f47773a35ba1148f01701",
+          "bytes": 8665839,
+          "decode": "pass"
+        },
+        {
+          "duration": 21.266667,
+          "sha256": "40f081e6cac617a6e19e5fdf5f20a2b47bf2f5613c402e9fc92d86e4273189e2",
+          "bytes": 8443442,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "d1fc4c32b27feda503704b3c6205f423bd5a75b40ffc878786f9adb425586691",
+          "bytes": 9048303,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 34.56,
+      "completed": "2026-11-30T03:37:25.492772"
+    },
+    "ab4c8a80": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "ია"
+    },
+    "ad023c13": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "af31dee1": {
+      "status": "review",
+      "title": "ჩვენ განვშორდებით",
+      "poet": "მირზა გელოვანი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\af31dee1.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\af31dee1",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 202,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 232.0,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "95694af685b11e3cd26ccd9c150bd92c1bea96d25f47680aa6f032389728f5b1",
+          "bytes": 8907331,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "17dcbdc3e34537ada6e6de9bdf27209c858884e01b086524ad0d49b00fdf61e2",
+          "bytes": 8948185,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "36e727bdb89cc0e39b6f19bf3635a97baee8bd069f885b45e1eab81b38c8df8e",
+          "bytes": 8682642,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "b65afcff37366c7a29655b4414d192d9f45917ed8608df4141ab352d6dfc1faf",
+          "bytes": 8849920,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 23.86,
+      "completed": "2026-11-30T03:37:49.353501"
+    },
+    "afa922f8": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\d5da100d_FHD.mp4",
+      "title": "მიზეზიანი ტრფობა"
+    },
+    "b47ddaa3": {
+      "status": "review",
+      "title": "ნუღარ აკვნესებ მაგ ფანდურს",
+      "poet": "რაფიელ ერისთავი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\b47ddaa3_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\b47ddaa3",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 152.433,
+          "duration": 21.133,
+          "speed": 1
+        },
+        {
+          "start": 201.433,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "2298f69879cc0531a400ee9a61f47a43a24d2b2f3e68c95550304482da48ebd6",
+          "bytes": 8347513,
+          "decode": "pass"
+        },
+        {
+          "duration": 21.133333,
+          "sha256": "a6adaabf6a4a1e4f712451e2063b09220883591bd573957569b079cac48981e4",
+          "bytes": 8047670,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "b89d683eaa4a51a294600e4f9412d8216177c52147d9ae61684573209190274c",
+          "bytes": 8450770,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "8d1c17e687826d4b865b5b6bdde8496c73c795bcce80109f59bd03cf2387596d",
+          "bytes": 8668405,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 30.48,
+      "completed": "2026-11-30T03:38:19.831126"
+    },
+    "b52cefba": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "b639ad3b": {
+      "status": "review",
+      "title": "რა მოგდის, ქალავ?",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\b639ad3b_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\b639ad3b",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 23.433,
+          "speed": 1
+        },
+        {
+          "start": 177,
+          "duration": 25,
+          "speed": 1
+        },
+        {
+          "start": 212.267,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 23.433333,
+          "sha256": "edbd6cf5dc0b1aebd27acb6222618664c5ece5ca4d585698381dc820cac87e2a",
+          "bytes": 9340641,
+          "decode": "pass"
+        },
+        {
+          "duration": 25.0,
+          "sha256": "72cbb1a3dbe15da584564b8bed4fd62ca821e6b841a61b6ac6aff751cb33fde9",
+          "bytes": 10341789,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "f37f31309726d9aeb9a1da5841f0d1f61c931421222c7d935307f6636cb26544",
+          "bytes": 8189150,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "dbd972b09698ace490ce92985147eeef162479f3c0d6c47d6542e8741bc56ef3",
+          "bytes": 9047326,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 38.3,
+      "completed": "2026-11-30T03:42:43.925210"
+    },
+    "bb442c90": {
+      "status": "review",
+      "title": "ამოდის მთვარე",
+      "poet": "",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\bb442c90_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\bb442c90",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 157,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 212.816,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "6ca86a62b4b56ed5dbeabf39f877fd059f04c4346400bec78cb98c86e4d2b5cb",
+          "bytes": 8948381,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "35119a4e4dd1f1094ea29a7631f046656770330f1f091cd63ea114311e611388",
+          "bytes": 8585238,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "73d4137311044f2b5a7df91ece22bf804a8a2a91b5c8f8114f080783755ecb9c",
+          "bytes": 8771730,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "6eced842d084386a3a37f363cda44a574e6ded50bfba546198e51a88cc89939e",
+          "bytes": 8620630,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 31.81,
+      "completed": "2026-11-30T03:39:28.913162"
+    },
+    "bd94ca05": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "აბა ჩქარა!"
+    },
+    "be542946": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+      "title": "საფიცარი"
+    },
+    "c04bd2ed": {
+      "status": "review",
+      "title": "სპარსელ ასულს",
+      "poet": "ლადო ასათიანი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\c04bd2ed.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\c04bd2ed",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 260,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 329.625,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "24c47b26824858ed85af15dbdea53ad67f721997f25217f8dea2b0c7419f23d8",
+          "bytes": 8999712,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "8dcceee297cfa68a984507536a5d7af776ed531221e4693a13b8e2ff4946b792",
+          "bytes": 4175938,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "15f97ad36c6d7a80e4b3758c4fec382548497ab074ce936de12fed589f87ce58",
+          "bytes": 4921336,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "990c63b7dfe3d46648901432b00cc4677f89a435ddb1eef00592e584b675f319",
+          "bytes": 8914295,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 17.36,
+      "completed": "2026-11-30T03:43:01.292588"
+    },
+    "c47ce55a": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e537308f_FHD.mp4",
+      "title": "აქსიომა"
+    },
+    "c752bfee": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "c8d47f7b": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\b47ddaa3_FHD.mp4",
+      "title": "ნუღარ აკვნესებ მაგ ფანდურს"
+    },
+    "cffc2737": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+      "title": "საფიცარი"
+    },
+    "d5da100d": {
+      "status": "review",
+      "title": "მიზეზიანი ტრფობა",
+      "poet": "ვალერიან გაფრინდაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\d5da100d_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\d5da100d",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 142,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 225.573,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "653c12298fc18bcaf5a3caa3b0feca4a88ff0fc7f78ca3ae37a6a601ecf3e752",
+          "bytes": 8856359,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "ab7ea515bfa4fa0efb2414ffbd4617146a09af985a39bc06f6db61963ceb612d",
+          "bytes": 8989875,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "94bec013797956914574b67aade8ddd582e9224582b070693f78c6aef870b491",
+          "bytes": 8491764,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "46f17f84a8e1b63dacbb2af9582a19d8f4125d13f9a3285e3bd789ff88488502",
+          "bytes": 8971686,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 27.42,
+      "completed": "2026-11-30T03:40:14.028359"
+    },
+    "d8cf25ef": {
+      "status": "review",
+      "title": "ლეკის ქალი",
+      "poet": "რაფიელ ერისთავი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\d8cf25ef.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\d8cf25ef",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 139,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 163.125,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "ccb89d700066d53ec632daac20cca28ace68b2f572372d31e07d204924af800f",
+          "bytes": 8705995,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "397ef621610a0cd303fee63837cf5b1679546a9fc0291712baf25374230bcab0",
+          "bytes": 8658455,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "35448e86a1c60baf354fb392143b7b400f096f89edd441fe3e4477870a8e217d",
+          "bytes": 8423285,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "c8126bda6f92e9d7d25aea899bbb8ff8b672efd1082da0bae6df36abe390b3d4",
+          "bytes": 8921164,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 23.17,
+      "completed": "2026-11-30T03:40:37.197629"
+    },
+    "dbc08d9a": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f46627eb.mp4",
+      "title": "გხვდები"
+    },
+    "e281787d": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "e36f4af5": {
+      "status": "review",
+      "title": "Æз æррау дæ уарзтон, уæд",
+      "poet": "",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e36f4af5.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\e36f4af5",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 262,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 287.562,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "8384d2cdfc8a46ca208fff816cc62f264a594fe062248dfd7be8c6f4a4b4ad65",
+          "bytes": 9396010,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "c663c8e94cf6b0055de6a3e5b6c0285cf36144de66906f541b4027e8dccb3b0f",
+          "bytes": 8708386,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "6c36214d7e1acf1be8104d5dbb57087a0528f897815d6ce9fec84a81403a2e8e",
+          "bytes": 8853828,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "25e9a4f4d27de135a44b81ad797d6b49fbca1b546916bad457b19bc21e50027d",
+          "bytes": 9504755,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 23.31,
+      "completed": "2026-11-30T03:41:00.512098"
+    },
+    "e537308f": {
+      "status": "review",
+      "title": "აქსიომა",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e537308f_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\e537308f",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 282,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 359.567,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "b896f0463d0d01b96b0b57fe9b89ff6893eac0a97a030bfba9edb65fe12bf5ff",
+          "bytes": 9138889,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "33719370d062b002513a4d830855f1c1f132ce827c6ee610299b10c2677918db",
+          "bytes": 8399123,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "dff04586f96ff08107df9427b228a0c14d9b23f02e88fee8d48733c3e55cbb84",
+          "bytes": 8426513,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "2f5fc6d7c931d89209f127d0a5bd5199109958a59fa800f4c8d9c4f48a61e727",
+          "bytes": 9017882,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 32.36,
+      "completed": "2026-11-30T03:41:32.864017"
+    },
+    "e641eae4": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\af31dee1.mp4",
+      "title": "ჩვენ განვშორდებით"
+    },
+    "e99d4258": {
+      "status": "skipped-duplicate-song",
+      "preferred": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\a86ef08d.mp4",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ"
+    },
+    "f46627eb": {
+      "status": "review",
+      "title": "გხვდები",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f46627eb.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\f46627eb",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 207,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 231.562,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "8a6df28de472c0d8e58481d98ff292528b29188dbaa506580d1695bd027ee819",
+          "bytes": 9360854,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "32d72afed95bc43c606ae9e918e2cbf1b6a226ef520bd06a582f5ea23284b9a3",
+          "bytes": 9349918,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "9b71d2102fe3caf28cf0aed72111ccd1fa04e06ed7d1b45d1efd3e8e88e8efdd",
+          "bytes": 8563549,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "645418b8eb88f5d4e6aa60d81ed6ff350444b3d29d208ef226dc991813b14efc",
+          "bytes": 8768093,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 24.09,
+      "completed": "2026-11-30T03:43:25.432167"
+    },
+    "f7c41be9": {
+      "status": "review",
+      "title": "ჩემგან შორს არი",
+      "poet": "ბერდია ბერიაშვილი",
+      "source": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f7c41be9_FHD.mp4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\shorts\\f7c41be9",
+      "cuts": [
+        {
+          "start": 0,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 242,
+          "duration": 22,
+          "speed": 1
+        },
+        {
+          "start": 294.633,
+          "duration": 22.0,
+          "speed": 1
+        },
+        {
+          "start": 0,
+          "duration": 19.36,
+          "speed": 0.88
+        }
+      ],
+      "files": [
+        {
+          "duration": 22.0,
+          "sha256": "eccf49e857c9b06bbe8f8d9f22e0c9cb08d77009e880f5a9c09ae891ce8870e8",
+          "bytes": 8695263,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "8da1000a3e0789e37585f4e2127e7bcef6b7a87a67b09a38e324bf6c362fdfba",
+          "bytes": 8638533,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "031bd314da4ecee17804a6cab32f9898252ebe4a75e01bb67b4cb1e10798fb73",
+          "bytes": 9012958,
+          "decode": "pass"
+        },
+        {
+          "duration": 22.0,
+          "sha256": "55ae67c66abdb7143dba1bc277a4350ca2b656e1b5b76aa73752080f46a2c2f2",
+          "bytes": 8335043,
+          "decode": "pass"
+        }
+      ],
+      "seconds": 27.95,
+      "completed": "2026-11-30T03:42:00.827643"
+    },
+    "pirveli_tovli": {
+      "status": "skipped-kids",
+      "skip": "Listed in kids_plan.md",
+      "title": "პირველი თოვლი"
+    }
+  }
+}
