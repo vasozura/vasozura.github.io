@@ -24,7 +24,7 @@ Lyrics come from the existing `Library/lyrics_bank/0061_…txt` and `0059_…txt
 
 Use LTX-2.3 (`ltx2_22B_distilled_1_1`, eight steps, native 1280×704/24 fps); `wan22` remains the alternate. Keyframes use the installed Z-Image Base model at its configured 30 steps/CFG 4. No Georgian dress LoRA or culture injection. Each prompt contains one primary action, calm-camera and anti-morph instructions, and at most one anonymous adult seen from behind.
 
-Final paths (first verified, second rendering):
+Final paths (both verified):
 
 - `D:/Prog/MusicToVideo/Library/outputs/final/rotsa_dzalian_mogenatrebi_FHD.mp4`
 - `D:/Prog/MusicToVideo/Library/outputs/final/kheivantan_chaviare_FHD.mp4`
@@ -47,7 +47,7 @@ First-song run `6b6a88b9` completed 25/25 clips in 4,353 seconds, excluding the 
 
 The first FHD file passed full decode, 1920×1080, exact 30 fps, 5,623-frame and 187.44-second checks. No sustained black interval remains. Original MP3 packet SHA-256 matches byte-for-byte after muxing. The initial mux exposed six milliseconds of container-duration rounding; remuxing the retained encoded clips with explicit `N/30` segment durations fixed the strict frame-rate check. The rejected initial mux is retained locally. Nine samples across the final FHD output also passed visual review. Receipt: [first-song verification](ballad_clips/2026-11-27-first-song.json).
 
-Second-song run `55b15529` is active, with 28 clips planned. Both render/export helpers are saved under each project's `tools/` folder; the export helper uses CPU H.264 encoding, exact cumulative frame counts, edge-black checks and original MP3 stream copying. Final song timing remains listening-review material. Nothing uploaded or published.
+At the original checkpoint, second-song run `55b15529` was active with 28 clips planned; it later stopped. The completion below supersedes that runtime state. Both render/export helpers are saved under each project's `tools/` folder; the export helper uses CPU H.264 encoding, exact cumulative frame counts, edge-black checks and original MP3 stream copying. Final song timing remains listening-review material. Nothing uploaded or published.
 
 Repository validation: `pnpm typecheck`, all 456 tests and `pnpm build` pass. Test/build retried with normal subprocess access after sandbox `spawn EPERM`. No website/application source or manual installed-configuration edits.
 
@@ -66,3 +66,14 @@ Prepared [remaining 25-shot queue](ballad_clips/2026-11-28-second-song-resume.js
 Poll the returned run ID through `/wan/run/{run_id}`. Do not run the original 28-shot queue or press the generic build/generate button: these can regenerate completed clips or change the export contract. After all 28 native clips exist, review them and use the saved project `tools/export_ballad.py` CPU export recipe; full decode, 1080p30, duration, black-gap checks and original MP3 packet identity remain required. There is no verified FHD export button for this exact contract.
 
 Pinokio control-plane search failed with `AxiosError: connect ECONNREFUSED 192.168.1.19:42000`; its loopback path endpoint was also unreachable. MusicToVideo itself remains reachable at port 8000; no launch/restart, configuration change, process termination, upload or publication was performed. Task remains [~], blocked on the permitted night render window, followed by native review and FHD export. Repository changes are documentation and queue/receipt data only; no code changes, so pnpm code-change gates do not apply.
+
+
+## Second FHD completed ? 2026-11-29
+
+Resumed during the night window at 03:28 +04 through the running MusicToVideo API after its installed 60-second GPU idle/rival-runtime gate. Run `68dd32b2` used Maestro LTX-2.3 and completed all 25 missing shots in 5,238 seconds with no reported errors. The original three clips remain hash-identical. Pinokio control-plane search still returned `ECONNREFUSED 192.168.1.19:42000`; no app restart or configuration change was needed.
+
+All 28 native clips fully decode at 1280?704/24 fps. Opening, midpoint and ending samples of every clip passed visual review: anonymous adult back views, rain, moon, wet stone, distant house and indoor piano/lamp; no visible faces or text. Review sheets are in the local project's `review_2026-11-29/` folder. [Native decode receipt](ballad_clips/2026-11-29-native-decode.json).
+
+The saved CPU export helper created `D:/Prog/MusicToVideo/Library/outputs/final/kheivantan_chaviare_FHD.mp4`: H.264, 1920?1080, exact 30 fps, 6,598 frames, 219.936 seconds. Full decode, planned frame count/duration, no sustained black intervals, and original MP3 packet identity all pass. No black-edge trimming was needed for this song. Nine samples across the final export also passed visual review. [Final technical receipt](ballad_clips/2026-11-29-second-song.json). The source MP3 hash is unchanged, and the first FHD still matches its original receipt hash.
+
+Both requested FHD files are ready for the owner's review; no render/export button remains to be pressed. Stanza timing retains the earlier Whisper/beat-based review status, rather than claiming word-level alignment. Nothing uploaded or published. No production data, public portfolio/covers, OneDrive checkout, app source, installed configuration, models or packages changed. Repository changes are documentation and technical receipts only; pnpm code-change gates do not apply. Next: Claude prepares owner-approved release work; no second task was started in this run.
