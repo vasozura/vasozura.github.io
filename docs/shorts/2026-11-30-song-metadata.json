@@ -1,0 +1,52 @@
+{
+  "03813a32": {
+    "title": "გხვდები",
+    "poet": "ბერდია ბერიაშვილი",
+    "source_sha256": "86053f62d1df5f0ccf2bb9c1d448329667cd79a60dd97414325fa8e62904de6e",
+    "evidence": {
+      "source_audio": "D:\\Prog\\MusicToVideo\\Library\\audio\\გხვდები - ბერდია ბერიაშვილი - ისე ვით წინათ (2).mp3",
+      "first_45s_waveform_correlation": 0.9998953342437744,
+      "pcm_first_45s_equal_across_five_exports": true
+    }
+  },
+  "16f13eef": {
+    "title": "გხვდები",
+    "poet": "ბერდია ბერიაშვილი",
+    "source_sha256": "939080a23707effdcd58a920facf0815c81aca5f496c9a5fc6e91c30be6791a2",
+    "evidence": {
+      "source_audio": "D:\\Prog\\MusicToVideo\\Library\\audio\\გხვდები - ბერდია ბერიაშვილი - ისე ვით წინათ (2).mp3",
+      "first_45s_waveform_correlation": 0.9998953342437744,
+      "pcm_first_45s_equal_across_five_exports": true
+    }
+  },
+  "949dc006": {
+    "title": "გხვდები",
+    "poet": "ბერდია ბერიაშვილი",
+    "source_sha256": "01fe0774251e11583ab2a167f23b3fed141fea387470663644d80e9cca60f93f",
+    "evidence": {
+      "source_audio": "D:\\Prog\\MusicToVideo\\Library\\audio\\გხვდები - ბერდია ბერიაშვილი - ისე ვით წინათ (2).mp3",
+      "first_45s_waveform_correlation": 0.9998953342437744,
+      "pcm_first_45s_equal_across_five_exports": true
+    }
+  },
+  "dbc08d9a": {
+    "title": "გხვდები",
+    "poet": "ბერდია ბერიაშვილი",
+    "source_sha256": "9a1609fafc6d1fa5170969c4e12906d5beba35f01f6fc6287804eb93e72e404d",
+    "evidence": {
+      "source_audio": "D:\\Prog\\MusicToVideo\\Library\\audio\\გხვდები - ბერდია ბერიაშვილი - ისე ვით წინათ (2).mp3",
+      "first_45s_waveform_correlation": 0.9998953342437744,
+      "pcm_first_45s_equal_across_five_exports": true
+    }
+  },
+  "f46627eb": {
+    "title": "გხვდები",
+    "poet": "ბერდია ბერიაშვილი",
+    "source_sha256": "c157ae6ac3da2aaf9ac2ec97efa000ce63c9072f4d20dce5ca9406c9f1b0b885",
+    "evidence": {
+      "source_audio": "D:\\Prog\\MusicToVideo\\Library\\audio\\გხვდები - ბერდია ბერიაშვილი - ისე ვით წინათ (2).mp3",
+      "first_45s_waveform_correlation": 0.9998953342437744,
+      "pcm_first_45s_equal_across_five_exports": true
+    }
+  }
+}
