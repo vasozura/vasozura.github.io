@@ -67,21 +67,40 @@ export function renderVideos(portfolio: Portfolio | null, language: Language): s
   `;
 }
 
+/** The one inline YouTube player that may exist at a time; starting another one stops it. */
+let activePlayer: { iframe: HTMLIFrameElement; button: HTMLButtonElement } | null = null;
+
+/** Stops the playing clip by swapping its iframe back to the original play button. */
+export function stopActiveVideo(): void {
+  if (!activePlayer) return;
+  const { iframe, button } = activePlayer;
+  activePlayer = null;
+  if (iframe.isConnected) {
+    iframe.replaceWith(button);
+    bindPlayButton(button);
+  }
+}
+
+function bindPlayButton(button: HTMLButtonElement): void {
+  button.addEventListener("click", () => {
+    const id = button.dataset.videoPlay ?? "";
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+    stopActiveVideo();
+    document.querySelectorAll<HTMLMediaElement>("audio, video").forEach((media) => media.pause());
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+    iframe.title = button.dataset.videoTitle ?? "YouTube video";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    iframe.allowFullscreen = true;
+    iframe.className = "video-iframe";
+    button.replaceWith(iframe);
+    activePlayer = { iframe, button };
+  }, { once: true });
+}
+
 /** Click-to-load: the YouTube player is only created when a visitor presses play. */
 export function bindVideos(root: ParentNode = document): void {
-  root.querySelectorAll<HTMLButtonElement>("[data-video-play]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const id = button.dataset.videoPlay ?? "";
-      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
-      const iframe = document.createElement("iframe");
-      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
-      iframe.title = button.dataset.videoTitle ?? "YouTube video";
-      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
-      iframe.allowFullscreen = true;
-      iframe.className = "video-iframe";
-      button.replaceWith(iframe);
-    }, { once: true });
-  });
+  root.querySelectorAll<HTMLButtonElement>("[data-video-play]").forEach(bindPlayButton);
   const more = root.querySelector<HTMLButtonElement>("[data-videos-more]");
   more?.addEventListener("click", () => {
     const hidden = [...root.querySelectorAll<HTMLElement>("[data-video-more-item][hidden]")];
