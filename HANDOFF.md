@@ -338,3 +338,12 @@ PC3: 2026-12-01 — Stock queue complete (9b25e2e). Verified 80 receipts, 73 cli
 
 
 PC3: 2026-12-02 — Completed the KinoStudio narrator listening task (5032c4b). LISTEN.html and the verified Piper Natia MP3 are on PC3 under D:/ZuraWork/kino_voices/. F5-TTS lacked an eligible bundled reference and the MMS checkpoint could not be verified. The owner can open LISTEN.html on PC3 to hear the sample. Audio stayed local.
+
+
+## Codex five-song lead-sheet draft checkpoint (2026-12-02)
+
+Pulled 21f2920 and took only the first open laptop Codex task. Evidence/code commit `f0c36bb` adds pnpm export:leadsheet, conservative monophonic sixteenth-note MusicXML, instrument-MIDI triad/seventh estimates, Georgian syllabic lyrics and MuseScore 4 draft rendering. Five local MusicXML/MSCZ/DRAFT-PDF sets plus notes/source hashes/full lyrics and Georgian README are at D:/Prog/MusicToVideo/Library/_agent/sheets/. Exact five paths/counts: docs/LEADSHEET_DRAFTS_2026-12-02.md; public receipt docs/sheets/2026-12-02-drafts.json.
+
+Task remains [~], blocked on source/music alignment: Your Smile Is Far From Me, Axiom and Lightning Seeks the Tallest Trees have 2, 53 and 63 more lyric syllables than usable monophonic attacks. Remaining text is retained, no new melody invented. All files need metre/lyric alignment by listening: no MIDI has a metre event, 4/4 is explicitly provisional, lyric placement is ordinal rather than acoustic, and polyphony/octave/repeats/chords need composer correction. Owner correction is required before sale; no final scores claimed. Next: correct the three source/lyric gaps and review all five MSCZ files by hand, then export separate FINAL PDFs.
+
+All 19 final PDF pages rasterised and visually reviewed; overlapping title layout was fixed. Every-page DRAFT/credits/title checks, MusicXML bar totals, 43 source hashes against the read-only archive index and existing-output refusal pass. Typecheck, 463 tests and production build pass. Used an isolated temporary PDF rasterizer; the exporter needs only existing Node dependencies, Python standard library and installed MuseScore. No GPU, database writes, source moves/deletions, protected assets, release-JSON edits, OneDrive access, uploads or publication. Commits use [skip ci]. No second task started.
