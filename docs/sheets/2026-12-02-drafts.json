@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-02",
+  "status": "blocked-incomplete-source-alignment",
+  "verification": "All page totals, titles, credits, every-page DRAFT footer, source hashes and XML bar durations pass. Musical alignment is unverified.",
+  "songs": [
+    {
+      "title": "ჩემგან შორს არი (Your Smile Is Far From Me)",
+      "key": "F major",
+      "bpm": 120,
+      "meter": [
+        4,
+        4
+      ],
+      "meterSource": "provisional 4/4; MIDI has no metre event",
+      "bars": 157,
+      "sourceNotes": 556,
+      "melodyNotes": 550,
+      "discardedSimultaneousAttacks": 6,
+      "syllables": 552,
+      "assignedSyllables": 550,
+      "chordCount": 246,
+      "slug": "suno-2017ae41",
+      "output": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\suno-2017ae41",
+      "pages": 5,
+      "unassignedSyllables": 2,
+      "status": "review-incomplete",
+      "sourceHashChecks": 9,
+      "files": {
+        "leadsheet-input.json": {
+          "bytes": 2529,
+          "sha256": "f3ae2a146c9792b9dedab80b4ea63c445d5489eee9ec000c160612ae369b1e2f"
+        },
+        "leadsheet.mscz": {
+          "bytes": 139674,
+          "sha256": "b90cf784d285e17049e6f3720c1943de4e55161f0d089a676efe7d25181f87d9"
+        },
+        "leadsheet.musicxml": {
+          "bytes": 177016,
+          "sha256": "071666e195c597bc66fae145317862e7025d49437e76b07a2dcb0cfb087e3e42"
+        },
+        "leadsheet_DRAFT.pdf": {
+          "bytes": 117352,
+          "sha256": "0db78a9a7e8a79427578a26d30a4b48a7595a6406e9ee2b508ff7fea172f176e"
+        },
+        "lyrics-source.txt": {
+          "bytes": 4583,
+          "sha256": "65678146ecb7dd3cf4d6e5c6c4f140e8906c1f119d10839b304d2d00c87778a0"
+        },
+        "notes.md": {
+          "bytes": 1949,
+          "sha256": "0bf20e118b765da30e8758a151de4234a712aae9cef3c7bbe9bb8c5d0faf9fd5"
+        },
+        "review.json": {
+          "bytes": 1154,
+          "sha256": "675e74e499ac3a3171e073551f2acbc4e9b9389c51955467230304c94e170d40"
+        },
+        "source-hashes.json": {
+          "bytes": 3245,
+          "sha256": "a13007ac7a7f4bdd1b06bb83c5cbb99607731717773112f97ad1de8dfbc7fd33"
+        }
+      }
+    },
+    {
+      "title": "საფიცარი (My Sacred Oath)",
+      "key": "A minor",
+      "bpm": 97.72002885998185,
+      "meter": [
+        4,
+        4
+      ],
+      "meterSource": "provisional 4/4; MIDI has no metre event",
+      "bars": 130,
+      "sourceNotes": 1196,
+      "melodyNotes": 594,
+      "discardedSimultaneousAttacks": 602,
+      "syllables": 512,
+      "assignedSyllables": 512,
+      "chordCount": 243,
+      "slug": "suno-304f1b29",
+      "output": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\suno-304f1b29",
+      "pages": 5,
+      "unassignedSyllables": 0,
+      "status": "review",
+      "sourceHashChecks": 9,
+      "files": {
+        "leadsheet-input.json": {
+          "bytes": 2212,
+          "sha256": "b75a14443c848819ffcadba58c7dc9c973e02301e7cd248bcfb8614b63b4fae3"
+        },
+        "leadsheet.mscz": {
+          "bytes": 133872,
+          "sha256": "69ef06626f8bb03a71d50c839c947caaf661ce6177a41a1475c710e956505e62"
+        },
+        "leadsheet.musicxml": {
+          "bytes": 161001,
+          "sha256": "f9c9a3f005a4f37d8368d72f9d3b40506eed1ba83cb09a044260bf912125fd21"
+        },
+        "leadsheet_DRAFT.pdf": {
+          "bytes": 123243,
+          "sha256": "b8727422e7725f91787e63a05655413f8508f3f7d0f8e156bec285a50be4bc28"
+        },
+        "lyrics-source.txt": {
+          "bytes": 4041,
+          "sha256": "2aae03c1e5234a1b407654c4e95658011a30b80f53a47e27913a5083b3233d74"
+        },
+        "notes.md": {
+          "bytes": 2129,
+          "sha256": "e86f55285b23504c1266c810219c7dfc26570838e17e66c0461c1128f07673d3"
+        },
+        "review.json": {
+          "bytes": 1375,
+          "sha256": "3cb0a60b10c7288861ab7abb915db34b7e042da355cfbe7ff8ab39c1d52f258b"
+        },
+        "source-hashes.json": {
+          "bytes": 2956,
+          "sha256": "5535028778a7776e583ea2913f8739d5e9f9751dbcefaf47ac13ec73f02edcb3"
+        }
+      }
+    },
+    {
+      "title": "სიყვარული იწყებოდა ასე (Love Began Like This)",
+      "key": "F major",
+      "bpm": 91.72923364811749,
+      "meter": [
+        4,
+        4
+      ],
+      "meterSource": "provisional 4/4; MIDI has no metre event",
+      "bars": 99,
+      "sourceNotes": 563,
+      "melodyNotes": 340,
+      "discardedSimultaneousAttacks": 223,
+      "syllables": 270,
+      "assignedSyllables": 270,
+      "chordCount": 186,
+      "slug": "suno-4848401c",
+      "output": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\suno-4848401c",
+      "pages": 3,
+      "unassignedSyllables": 0,
+      "status": "review",
+      "sourceHashChecks": 7,
+      "files": {
+        "leadsheet-input.json": {
+          "bytes": 2274,
+          "sha256": "f4a2fd660667e2dba6739626949c2ed911da93ef3afa76d0309a69bff145fe6f"
+        },
+        "leadsheet.mscz": {
+          "bytes": 115780,
+          "sha256": "e804b7fb8bad87fc551d90684d3870e1772caeec684ce0164ab4bac6d26ee8dd"
+        },
+        "leadsheet.musicxml": {
+          "bytes": 108348,
+          "sha256": "d1632fd8762d2b1af1414487dfdec2ce16838270bf48043557c669a3fee4f44f"
+        },
+        "leadsheet_DRAFT.pdf": {
+          "bytes": 90739,
+          "sha256": "59a8c2e1669c178650e10c5420bd5f08c855a96fe9dde77ca6b53ca954baaf0d"
+        },
+        "lyrics-source.txt": {
+          "bytes": 2201,
+          "sha256": "0e9b84132139d7ad907bdbc21d596475b8da1d62fb904849ef8f9f43aa283e33"
+        },
+        "notes.md": {
+          "bytes": 2032,
+          "sha256": "02359dd2014da096fe8f50b406449bd4216eccf31d001733c330a7d330ec9e97"
+        },
+        "review.json": {
+          "bytes": 1179,
+          "sha256": "1fcf99093d123853d2e105d64c3c749007b9c31e612d563bbc3ec620592b0954"
+        },
+        "source-hashes.json": {
+          "bytes": 2772,
+          "sha256": "964eac878522853493a50a886f3c0337b909ce536126936ff4f45226d1841c84"
+        }
+      }
+    },
+    {
+      "title": "აქსიომა (Axiom)",
+      "key": "G minor",
+      "bpm": 75.91093117408907,
+      "meter": [
+        4,
+        4
+      ],
+      "meterSource": "provisional 4/4; MIDI has no metre event",
+      "bars": 119,
+      "sourceNotes": 693,
+      "melodyNotes": 441,
+      "discardedSimultaneousAttacks": 252,
+      "syllables": 494,
+      "assignedSyllables": 441,
+      "chordCount": 220,
+      "slug": "suno-af9a4bab",
+      "output": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\suno-af9a4bab",
+      "pages": 4,
+      "unassignedSyllables": 53,
+      "status": "review-incomplete",
+      "sourceHashChecks": 9,
+      "files": {
+        "leadsheet-input.json": {
+          "bytes": 2149,
+          "sha256": "660035c3c98addcd61b1d70c4b25727663bf7085e2f1366fa10f8fe4f390c524"
+        },
+        "leadsheet.mscz": {
+          "bytes": 123003,
+          "sha256": "c4f6fe94cd0ecc7e575b76520d5bb743efa87f43e6d088120640ab111224eb94"
+        },
+        "leadsheet.musicxml": {
+          "bytes": 143009,
+          "sha256": "4971d7b750e82edd6cf49c7521a5027ae3fae818084666925ff439acbb00777a"
+        },
+        "leadsheet_DRAFT.pdf": {
+          "bytes": 113744,
+          "sha256": "678664f1c0afe888436e230397583cd474de43d9aeca403b6c67f9c1926d0e75"
+        },
+        "lyrics-source.txt": {
+          "bytes": 3795,
+          "sha256": "24fac77cce45c68ac4d4e88c36b054dd3642a74b96be51b2309bf6857c2b0e00"
+        },
+        "notes.md": {
+          "bytes": 2136,
+          "sha256": "1bf26cdd63a311eda1ea6a8251dfa2224d2866aaad095b2e24a5ec9690ef15ec"
+        },
+        "review.json": {
+          "bytes": 4753,
+          "sha256": "bfd130f6b990b4552f898343979a8a2ca8f09d87c681450677644e2a5199d2ac"
+        },
+        "source-hashes.json": {
+          "bytes": 2905,
+          "sha256": "ac66c70ca6c778d9a669e6e926d351117763fd9b5b501ff1419bdf1ad753110d"
+        }
+      }
+    },
+    {
+      "title": "მეხი დიდ ხეებს ეძებს (Lightning Seeks the Tallest Trees)",
+      "key": "F major",
+      "bpm": 78.43137254901961,
+      "meter": [
+        4,
+        4
+      ],
+      "meterSource": "provisional 4/4; MIDI has no metre event",
+      "bars": 73,
+      "sourceNotes": 222,
+      "melodyNotes": 218,
+      "discardedSimultaneousAttacks": 4,
+      "syllables": 281,
+      "assignedSyllables": 218,
+      "chordCount": 135,
+      "slug": "youtube-pj-pbzkdlus",
+      "output": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\youtube-pj-pbzkdlus",
+      "pages": 2,
+      "unassignedSyllables": 63,
+      "status": "review-incomplete",
+      "sourceHashChecks": 9,
+      "files": {
+        "leadsheet-input.json": {
+          "bytes": 2810,
+          "sha256": "67943a6c82e34637a0c3a29430f59ee77108ad7d00d0f902a00131fc11d62499"
+        },
+        "leadsheet.mscz": {
+          "bytes": 107532,
+          "sha256": "2b16fad84abf9dcde5c9019705239521201b2b42a42b5d6161a224caf7abf576"
+        },
+        "leadsheet.musicxml": {
+          "bytes": 82409,
+          "sha256": "7990863cc75642baa7656dc6a9bb97d2a6d3244740dc4a71631d05efe2f01fbb"
+        },
+        "leadsheet_DRAFT.pdf": {
+          "bytes": 71156,
+          "sha256": "1eaf9867e9e5a35ab75c97d2aba9f0fdd8ff91bcca409bad50b86069655fa1f6"
+        },
+        "lyrics-source.txt": {
+          "bytes": 2410,
+          "sha256": "a64faad997b1f4a206003a2a2ddb543857fccfb7ca3a656280838bfe639530f8"
+        },
+        "notes.md": {
+          "bytes": 1963,
+          "sha256": "c6ec6c43a2a80f57dbb3fafa93c8d8d3c4a9124bcbe7cd86dde6a030e67a01c8"
+        },
+        "review.json": {
+          "bytes": 5073,
+          "sha256": "3a639a01f63fb98923fcfb4f466b093c8eb24f8bf8d3a2a9afc538cebd4f934c"
+        },
+        "source-hashes.json": {
+          "bytes": 3505,
+          "sha256": "c5ef6b218c4c751abf691a6aec1cdff1f912fa13d2e6fc0ad77ff3bf9abb4cb3"
+        }
+      }
+    }
+  ]
+}
