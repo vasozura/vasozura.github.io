@@ -18,3 +18,10 @@ Sources
 - [NMikka model card](https://huggingface.co/NMikka/F5-TTS-Georgian) and [file list](https://huggingface.co/NMikka/F5-TTS-Georgian/tree/main)
 - [tabluka90 model card](https://huggingface.co/tabluka90/georgian-f5-tts) and [file list](https://huggingface.co/tabluka90/georgian-f5-tts/tree/main)
 - [Meta MMS-TTS model card](https://huggingface.co/facebook/mms-tts)
+
+
+## PC3 closeout (2026-12-02)
+
+Open D:/ZuraWork/kino_voices/LISTEN.html on PC3 to play the local Piper Natia sample. A fresh FFmpeg decode passed and ffprobe confirmed 13.91 seconds, 22,050 Hz and 128 kb/s. The page uses a relative link to the MP3 in the same folder and lists each candidate's licence and timing status.
+
+Per Claude's 2026-11-27 update, F5-TTS was skipped because the approved checkpoints lack an eligible bundled reference. A fresh check of Meta's three endpoints returned 401 for the exact Hugging Face model API, 404 for the generator in the public collection, and 403 for Meta's direct archive. Georgian MMS-TTS was therefore skipped. The MMS licence is CC BY-NC 4.0, non-commercial — test only. The listening page and audio stay on PC3.
