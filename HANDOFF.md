@@ -335,3 +335,6 @@ All 88 files pass receipt/hash/stream/duration audits and full decode during ren
 
 
 PC3: 2026-12-01 — Stock queue complete (9b25e2e). Verified 80 receipts, 73 clips for owner review and seven held for probable faces. ZuraStockWorkerPC3 passed its interactive-logon and 30-minute schedule smoke test. The 832 × 480 trial plus 720p export took 340.7 s. Next: compare the trial's visual quality and wait for the next approved queue. Report: docs/PC3_STOCK_2026-11-27.md.
+
+
+PC3: 2026-12-02 — Completed the KinoStudio narrator listening task (5032c4b). LISTEN.html and the verified Piper Natia MP3 are on PC3 under D:/ZuraWork/kino_voices/. F5-TTS lacked an eligible bundled reference and the MMS checkpoint could not be verified. The owner can open LISTEN.html on PC3 to hear the sample. Audio stayed local.
