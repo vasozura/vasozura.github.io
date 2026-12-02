@@ -1,13 +1,18 @@
-# ClipChain — PC2, 2026-11-28
+# ClipChain — PC2, 2026-12-02
 
-EP1 საქაღალდის ინდექსი გადამოწმდა: ქეშში 14,354 კლიპია, შეცდომა არ დაფიქსირებულა. საცდელ 2,000 კლიპზე შეიქმნა 744 სცენა და 2,000 ჯაჭვი. კლიპები ჯერ Wan2GP-ის პრომპტებით ჯგუფდება, შემდეგ კი DINOv2-ის ვიზუალური მსგავსებით იყოფა სცენებად და ლაგდება. ხუთივე საქაღალდის დამუშავება ფონურ რეჟიმში გრძელდება. შედეგები იხსნება მხოლოდ PC2-ზე, პორტზე 8040. საწყისი ვიდეოები ხელუხლებელია.
+ხუთივე საქაღალდის დამუშავება დასრულდა. გადამოწმდა 27,707 კლიპი, 5,870 სცენა და 27,707 ერთკლიპიანი ჯაჭვი. კლიპები ჯერ Wan2GP-ის პრომპტებით ჯგუფდება, შემდეგ კი DINOv2-ის ვიზუალური მსგავსებით იყოფა სცენებად და ლაგდება. დადასტურებული გაგრძელების ბმულები არ ყოფილა. ხუთივე გვერდი იხსნება PC2-ზე, პორტზე 8040.
 
 ## Verified counts
 
 | Input | Indexed clips | Scenes | Chains | Prompt groups |
 | --- | ---: | ---: | ---: | ---: |
 | Existing pilot cache | 2,000 | 744 | 2,000 | 475 |
-| EP1 full index | 14,354 | Pending | Pending | Pending |
+| EP1 | 14,354 | 3,654 | 14,354 | 847 |
+| studio | 4,002 | 606 | 4,002 | 93 |
+| EP6 | 3,443 | 910 | 3,443 | 207 |
+| Salon | 3,039 | 305 | 3,039 | 34 |
+| MG | 2,869 | 395 | 2,869 | 236 |
+| **Full batch** | **27,707** | **5,870** | **27,707** | **1,417** |
 
 The pilot used zero confirmed continuation edges. A separate check verified that a supplied edge stays adjacent and directed even when its clips have different prompts. The worker accepts existing confirmed links at `D:/ClipChainWork/<folder>-reviewed-links.json`.
 
@@ -15,9 +20,9 @@ Prompt grouping uses Unicode normalization, unigram/bigram TF-IDF and connected 
 
 ## Detached worker and review
 
-Worker PID `108952` processes the ranked catalog folders in order with the existing metadata and DINOv2 caches. The local preview server on port 8040 returned HTTP 200 for the pilot and HTTP 404 for direct cache access. Each completed folder gets an `index.html` and `index.json` in the same directory.
+Worker PID `108952` finished the five ranked folders on 2026-11-28 at 15:56 local time. On 2026-12-02 all five HTML pages and JSON indexes returned HTTP 200 on port 8040. The clip, scene, chain and prompt group counts matched the worker log and the JSON entries. Each page contained the expected number of scene sections and embedded thumbnails. Indexing reported zero probe failures across the batch.
 
-| Source | Output directory | Preview when complete |
+| Source | Output directory | Local preview |
 | --- | --- | --- |
 | `F:/Epizods/EP1` | `D:/ClipChainWork/EP1` | [EP1](http://127.0.0.1:8040/EP1/index.html) |
 | `F:/Result/studio` | `D:/ClipChainWork/studio` | [studio](http://127.0.0.1:8040/studio/index.html) |
@@ -25,7 +30,7 @@ Worker PID `108952` processes the ranked catalog folders in order with the exist
 | `F:/Epizods/Salon` | `D:/ClipChainWork/Salon` | [Salon](http://127.0.0.1:8040/Salon/index.html) |
 | `F:/Epizods/TMP/MG` | `D:/ClipChainWork/MG` | [MG](http://127.0.0.1:8040/MG/index.html) |
 
-Check the process and output logs in PowerShell. A completed folder prints a JSON count line. After the queue finishes, verify each count against its index and refresh the task board.
+The completion log has one JSON count line per folder.
 
 ```powershell
 Get-Process -Id 108952 -ErrorAction SilentlyContinue
