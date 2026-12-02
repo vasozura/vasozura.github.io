@@ -375,3 +375,6 @@ PC3: 2026-12-02 — Installed the WanGP queue wrapper and kept the stock schedul
 
 
 PC3: 2026-12-03 — Confirmed all six expected WanGP 14B checkpoint files on D:. The queue remains in progress. Next: receive the exact laptop LoRA and 81-frame I2V job, measure the live render, and verify VPN access after elevated SMB setup.
+
+
+PC2: 2026-12-03 — ClipChain continuation calibration remains blocked on a known-chain sample for the 30-link review. Located local WanGP/Maestro first/last-frame presets. Next, obtain source-to-output pairs, the SigLIP taxonomy and a known-good settings export. No GPU jobs or film renders started.
