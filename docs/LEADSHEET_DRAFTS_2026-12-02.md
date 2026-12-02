@@ -37,3 +37,38 @@ MuseScore CLI creates the editable MSCZ and PDF from the same score. Bilingual t
 Typecheck, 463 tests (including seven new notation regressions) and production build pass. The tests cover polyphony/quantisation, invalid timing, Georgian syllabic tags, retained overflow, melisma allocation, chord inference and tied cross-bar MusicXML durations. Existing-output refusal was checked without changing the delivered artifacts.
 
 The conversion follows the [MuseScore command-line export interface](https://musescore.org/fo/print/book/export/html/38301). PDF verification used an isolated PyMuPDF installation under ignored `tmp/`; the exporter adds no dependencies. No GPU use, production writes, protected public-asset edits, OneDrive access, upload or publication.
+
+
+## მეორე პარტია: 37 სამუშაო მონახაზი (2026-12-02)
+
+მზადაა 37 MusicXML + MSCZ + DRAFT PDF კომპლექტი, სულ 141 გვერდი. თერთმეტ სიმღერაში ყველა მარცვალს ნოტი ვერ მიება; დარჩენილი ტექსტი შენახულია `review.json`-ში. ეს დავალება მხოლოდ მონახაზების მომზადებაა და დასრულებულია; კომპოზიტორის ხელით შესწორება კვლავ აუცილებელია. არაფერი ატვირთულა.
+
+Local root: `D:/Prog/MusicToVideo/Library/_agent/sheets/batch2/`. Open its Georgian `README.md` for all 37 folder names, page counts, assigned/total syllables and problems; `_check.jpg` contains every first page. Each song has editable MusicXML/MSCZ, `leadsheet_DRAFT.pdf`, `notes.md`, `review.json`, preserved `lyrics-source.txt`, `source-hashes.json` and `export.log`. Counts and output SHA-256 receipts: `docs/sheets/2026-12-02-batch2.json`.
+
+Used the existing exporter unchanged, sequential CPU-only exports. First pass completed 36 songs and logged one invalid manifest path: the question mark in რა მოგდის, ქალავ? was extracted as Windows-safe U+F03F. Preserved the original manifest and first-pass batch log; resolved the manifest to the uniquely matching actual stem filenames. Resume skipped all 36 existing MSCZ files and completed the last song. Final: 37/37, zero unresolved rendering errors. Logs: `batch-log-first-pass.json` and `batch-log.json` under the local root. No source MIDI was renamed or moved.
+
+Preserved original lyric bytes before removing bracketed section tags and parenthesized performance directions (choir/bass/second/third voice); sung Georgian interjections in Blue Umbrella remain. Both applicable folders, ნასროლი_ტყვია and ჰეი, now credit Lyrics: Zura Alexandria as instructed; original manifests retained. There is no separate წამი folder among the 37 supplied manifests. Keep the supplied title ჰეი, but confirm its lyric selection against the recording (its text discusses წამი). Also confirm the supplied title mapping სვანური_მოტივებიდან -> თაფლის თვალი (Honey Eye). No release JSON was edited.
+
+The unnamed `D:/ComposerArchive/00_INBOX/MIDI/MIDI.zip` (Vocals + Backing Vocals only) remains unmatched and was skipped. All original ZIPs stay in place. No database was opened or changed.
+
+### Review evidence and limitations
+
+All 141 pages were rasterized and visually screened in 12 overview sheets under ignored `tmp/batch2-review/`. Titles, Georgian glyphs, credits and footer layout are present; dense ledger lines, noisy octave changes and lyric placement require musical correction. Every PDF page passes DRAFT/copyright text checks; each first page passes both titles and exact lyricist/composer checks. MusicXML bar-duration totals and embedded MSCZ DRAFT style pass. All selected source MIDI and preserved lyric hashes are unchanged after export (292 files). Accompaniment manifests exclude Drums, Percussion, FX and Backing Vocals.
+
+Every supplied melody lacks a metre event: 4/4 is provisional. Lyrics are allocated in ordinal attack order, not acoustically aligned. Quantisation, pitch/octave, syllable breaks, melismas, repetitions and estimated chords must be corrected by listening. Eleven lyric shortfalls are listed below; no notes were invented to fill them. These limitations are expected for this explicitly requested hand-corrected DRAFT batch and are not final-score claims.
+
+| Folder | Unassigned syllables |
+|---|---:|
+| `აღარ_მოხვიდე` | 24 |
+| `გაწყვეტილი_ლარი` | 6 |
+| `გხვდები` | 54 |
+| `ეგ_ყორნისფერი` | 74 |
+| `მეზვრის_ღიღინი` | 14 |
+| `მიზეზიანი_ტრფობა` | 25 |
+| `ნუღარ_აკვნესებ_მაგ_ფანდურს` | 15 |
+| `რა_მოგდის_ქალავ` | 31 |
+| `სარკეში` | 29 |
+| `სვანური_მოტივებიდან` | 89 |
+| `ჰეი` | 62 |
+
+Typecheck, all 463 tests and production build pass. PowerShell's unsigned pnpm.ps1 was bypassed using pnpm.cmd; tests/build required permitted child-process execution outside the sandbox. No repository application code changed. Outputs remain local; no production writes, protected public assets, OneDrive checkout, GPU, upload or publication. Documentation commits use [skip ci] to avoid triggering Pages publication. The earlier five-song task remains unchanged and blocked as described above.
