@@ -370,3 +370,5 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
+
+PC3: 2026-12-02 — Installed the WanGP queue wrapper and kept the stock schedule. Smoke test passed and 14B model downloads started. Next: receive the laptop LoRA and exact 81-frame queue, measure the live render, and verify SMB after the owner runs the elevated share setup. See docs/PC3_QUEUE.md.

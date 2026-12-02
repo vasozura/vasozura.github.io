@@ -1,0 +1,31 @@
+﻿# PC3 render queue
+
+PC3-ზე რენდერის რიგი დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და WanGP-ის მოდელების ჩამოტვირთვის დასრულება. ქსელური გაზიარება მფლობელმა ადმინისტრატორის უფლებებით უნდა ჩართოს.
+
+| Item | Location or status |
+| --- | --- |
+| Local queue | `D:\ZuraQueue` |
+| Laptop share, after setup | `\\VASO-IT\ZuraQueue` |
+| WanGP and checkpoints | `D:\ZuraWork\wan2gp`, with checkpoints under `ckpts` |
+| Worker | `D:\ZuraQueue\worker.ps1`; existing `ZuraStockWorkerPC3` logon and 30-minute triggers |
+| LoRA collection | `D:\ZuraQueue\loras`, mapped to WanGP's `wan` collection via `--lora-config` |
+| Model download | WanGP downloader started for 14B I2V, T2V and the Enhanced Lightning SVI I2V variant. Logs are under `D:\ZuraQueue\model-logs`. Completion pending. |
+| 81-frame I2V render | Pending the laptop's exact LoRA file(s) and a saved queue with the agreed settings. Render time and VRAM are pending. |
+
+## Submit a job by hand
+
+1. Finish copying the job's LoRA files into `loras`.
+2. Create a new `inbox/<job_id>/` folder. Use a unique ID of up to 80 ASCII letters, digits, underscores or hyphens, starting with a letter or digit.
+3. Add the original WanGP `queue.zip` with bundled reference images. Add `job.json` with the same `job_id`, a `source` of `pipeline_studio` or `musictovideo`, an ISO-8601 `created` timestamp with timezone, and an integer `priority`. Optional project and shot IDs stay in the job.
+4. Write an empty `READY` file last. Larger priority numbers run first, with oldest first at equal priority.
+5. Fetch the clips when `outbox/<job_id>/DONE.json` appears. WanGP's output filenames are preserved. Logs are in `done/<job_id>/attempt-*/` or `failed/<job_id>/attempt-*/`.
+
+The worker uses WanGP's headless `--process` command, profile 4.5 and SDPA on the 12 GiB RTX 4070. It waits for 60 seconds of low GPU activity before starting a render. An interrupted render gets a fresh attempt folder, retaining previous logs and partial output. A completed outbox receipt allows the worker to close out a job after a reboot. Reported VRAM is the sampled whole-GPU maximum. Per-clip timings estimate intervals between output writes.
+
+## Enable the share
+
+Run `D:\ZuraQueue\SETUP_SHARE.ps1 -InterfaceAlias '<PC3 LAN or VPN interface>'` from an elevated PowerShell session under the PC3 owner account. Use `Get-NetConnectionProfile` to identify the interface. The script grants share access to that account and creates a dedicated inbound TCP 445 rule for the chosen interface and profile, scoped to LocalSubnet. If the VPN client is reached through a routed subnet, verify the laptop can connect and use the owner's actual VPN source range when configuring firewall scope. Use the printed IPv4 address if the VPN cannot resolve `VASO-IT`.
+
+## Verification on 2026-12-02
+
+PowerShell parsing and the isolated queue smoke test passed. The test exercised the READY gate, missing-archive failure receipt, recovery after an outbox receipt, and dispatch to a mock stock launcher. The scheduled action, both triggers and its single-instance setting were verified. The live render and SMB access still need verification.
