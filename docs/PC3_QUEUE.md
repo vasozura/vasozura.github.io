@@ -1,6 +1,6 @@
-﻿# PC3 render queue
+# PC3 render queue
 
-PC3-ზე რენდერის რიგი დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და WanGP-ის მოდელების ჩამოტვირთვის დასრულება. ქსელური გაზიარება მფლობელმა ადმინისტრატორის უფლებებით უნდა ჩართოს.
+PC3-ზე რენდერის რიგი დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და ზუსტი სატესტო რიგი. ქსელური გაზიარება მფლობელმა ადმინისტრატორის უფლებებით უნდა ჩართოს.
 
 | Item | Location or status |
 | --- | --- |
@@ -9,7 +9,7 @@ PC3-ზე რენდერის რიგი დაყენებული�
 | WanGP and checkpoints | `D:\ZuraWork\wan2gp`, with checkpoints under `ckpts` |
 | Worker | `D:\ZuraQueue\worker.ps1`; existing `ZuraStockWorkerPC3` logon and 30-minute triggers |
 | LoRA collection | `D:\ZuraQueue\loras`, mapped to WanGP's `wan` collection via `--lora-config` |
-| Model download | WanGP downloader started for 14B I2V, T2V and the Enhanced Lightning SVI I2V variant. Logs are under `D:\ZuraQueue\model-logs`. Completion pending. |
+| Model download | All six expected checkpoint files for 14B I2V, T2V and Enhanced Lightning SVI I2V were present on 2026-12-03. Logs are under `D:\ZuraQueue\model-logs`. Model loading awaits the live test. |
 | 81-frame I2V render | Pending the laptop's exact LoRA file(s) and a saved queue with the agreed settings. Render time and VRAM are pending. |
 
 ## Submit a job by hand
