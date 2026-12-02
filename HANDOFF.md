@@ -350,3 +350,23 @@ All 19 final PDF pages rasterised and visually reviewed; overlapping title layou
 
 
 PC2: 2026-12-02 — Completed ClipChain content grouping (47cc011). Verified all five storyboards and indexes on port 8040: 27,707 clips and 5,870 scenes. Review links are in docs/CLIPCHAIN_2026-11-27.md. Next: owner reviews the storyboards. No film rendered or published.
+
+
+## Codex lead-sheet batch 2 completed (2026-12-02)
+
+Completed only the first open laptop Codex task: 37/37 local DRAFT sets (MusicXML, MSCZ, PDF), 141 pages, Georgian README and first-page contact sheet in D:/Prog/MusicToVideo/Library/_agent/sheets/batch2/. Evidence commit `21f612e` is pushed. Report and SHA-256 receipts: docs/LEADSHEET_DRAFTS_2026-12-02.md and docs/sheets/2026-12-02-batch2.json. Original lyrics retained; performance directions stripped; requested Zura Alexandria lyric credits corrected in the two applicable manifests. One invalid prepared question-mark path fixed by resolving the actual U+F03F filename; original manifest/error log kept, 36 completed scores skipped on resume. No unresolved export errors. Unmatched MIDI.zip remains untouched.
+
+All 141 pages rasterized and visually screened; every-page DRAFT/copyright, first-page titles/credits, XML bar totals, embedded draft style and selected-source hash checks pass. Typecheck, 463 tests and production build pass. Eleven songs retain lyric overflow for hand correction; all metre/lyrics/chords/pitch remain provisional. Next: owner corrects MSCZ scores by listening; Claude checks supplied ჰეი lyric selection and სვანური_მოტივებიდან -> თაფლის თვალი title mapping. Earlier five-song blocked task unchanged. No second task started; concurrent new poetry task preserved. No application-code edits, database writes, protected assets, OneDrive access, GPU use, upload or publication. Commits use [skip ci].
+
+Initial push rejected by a concurrent remote update; git pull --rebase and retry succeeded (21f612e). Exact initial push error:
+
+```text
+To https://github.com/vasozura/vasozura.github.io.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/vasozura/vasozura.github.io.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
