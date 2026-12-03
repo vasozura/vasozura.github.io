@@ -1,11 +1,11 @@
 # PC3 render queue
 
-PC3-ზე რენდერის რიგი დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და ზუსტი სატესტო რიგი. ქსელური გაზიარება მფლობელმა ადმინისტრატორის უფლებებით უნდა ჩართოს.
+PC3-ზე რენდერის რიგი და ქსელური გაზიარება დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და სატესტო რიგი. VPN-ით წვდომა ლეპტოპიდან ჯერ შესამოწმებელია.
 
 | Item | Location or status |
 | --- | --- |
 | Local queue | `D:\ZuraQueue` |
-| Laptop share, after setup | `\\VASO-IT\ZuraQueue` |
+| Laptop share | `\\VASO-IT\ZuraQueue` or `\\172.16.0.162\ZuraQueue` over the VPN |
 | WanGP and checkpoints | `D:\ZuraWork\wan2gp`, with checkpoints under `ckpts` |
 | Worker | `D:\ZuraQueue\worker.ps1`; existing `ZuraStockWorkerPC3` logon and 30-minute triggers |
 | LoRA collection | `D:\ZuraQueue\loras`, mapped to WanGP's `wan` collection via `--lora-config` |
@@ -29,3 +29,7 @@ Run `D:\ZuraQueue\SETUP_SHARE.ps1 -InterfaceAlias '<PC3 LAN or VPN interface>'` 
 ## Verification on 2026-12-02
 
 PowerShell parsing and the isolated queue smoke test passed. The test exercised the READY gate, missing-archive failure receipt, recovery after an outbox receipt, and dispatch to a mock stock launcher. The scheduled action, both triggers and its single-instance setting were verified. The live render and SMB access still need verification.
+
+## Verification on 2026-12-03
+
+The owner reports running share setup on Ethernet. Windows lists ZuraQueue at D:/ZuraQueue. This session lacks elevated permission to inspect the share ACL or firewall scope. From the laptop over the VPN, check TCP 445 at 172.16.0.162 and open the share. PC3 found no jobs in inbox, running or outbox and no LoRA files. Render timing and peak VRAM await the laptop test job.

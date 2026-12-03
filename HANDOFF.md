@@ -392,3 +392,6 @@ PC3: 2026-12-03 — Scheduled recheck found no test job or LoRA files. The rende
 
 
 PC3: 2026-12-03 - Preserved the laptop send/fetch assignment during sync. The queue is still waiting for the exact laptop LoRA and READY-marked 81-frame I2V job. Windows lists the SMB share at D:/ZuraQueue. Next, verify the share permissions and firewall scope as administrator and test access from the laptop over the VPN.
+
+
+PC3: 2026-12-03 - Windows lists the ZuraQueue share after the owner ran setup. The inbox and LoRA folder are empty. Next, verify share access from the laptop over the VPN and send the exact LoRA and READY-marked 81-frame I2V queue to measure render time and peak VRAM.
