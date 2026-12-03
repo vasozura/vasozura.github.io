@@ -18,6 +18,8 @@ import { PlayerController } from "./player/player-controller";
 import { getSupabase, isPasswordRecovery } from "./lib/supabase";
 import { loadOwnerDraftPreview, loadPublishedSongBySlug, loadPublishedSongPage, type DraftPreviewResult } from "./data/song-repository";
 import { playbackCoordinator } from "./audio/playback-coordinator";
+import { loadPoetry, matchPoem, recordings, poetryUrl, type PoetryCatalog } from "./poetry/catalog";
+import { escapeHtml } from "./utils/escape-html";
 
 const appElement = document.querySelector<HTMLDivElement>("#app");
 if (!appElement) throw new Error("The application root was not found.");
@@ -38,6 +40,10 @@ let draftPreview: { slug: string; result: DraftPreviewResult | null; error: stri
 let catalogRequest: AbortController | null = null;
 let catalogTimer = 0;
 let portfolio: Portfolio | null = null;
+let poetry: PoetryCatalog = { poets: [], overrides: {} };
+const poetryViewsPromise = import("./poetry/pages");
+let poetryViews: Awaited<typeof poetryViewsPromise>;
+let poetryUnavailable = false;
 const loadingSongSlugs = new Set<string>();
 const missingSongSlugs = new Set<string>();
 
@@ -210,6 +216,21 @@ function render(): void {
   learningCleanup = null;
   karaokeCleanup?.();
   karaokeCleanup = null;
+  if (window.location.pathname === "/poetry" || window.location.pathname.startsWith("/poetry/")) {
+    const page = poetryViews.renderPoetry(poetry, window.location.pathname, language, recordings(songs, portfolio));
+    document.documentElement.lang = language;
+    document.title = `${page.title} — ZURA`;
+    updateRobots(page.found && !poetryUnavailable);
+    const setMeta = (selector: string, attribute: string, value: string): void => {
+      document.querySelector(selector)?.setAttribute(attribute, value);
+    };
+    setMeta('meta[name="description"]', "content", page.description);
+    poetryViews.updatePoetryMetadata(page);
+    app.innerHTML = `${renderHeader(language).replaceAll('href="#', 'href="/#')}${poetryUnavailable ? `<main id="main-content" class="poetry-page shell"><h1>${language === "ka" ? "პოეზია დროებით მიუწვდომელია" : "Poetry is temporarily unavailable"}</h1><a href="/poetry/">${language === "ka" ? "ხელახლა ცდა" : "Try again"}</a></main>` : page.html}${renderFooter(language)}`;
+    bindInteractions();
+    poetryViews.bindPoetryFilters(app);
+    return;
+  }
   const route = isPasswordRecovery() ? { name: "admin" as const } : parseRoute(window.location.hash);
   if (route.name !== "home") { catalogRequest?.abort(); catalogRequest = null; window.clearTimeout(catalogTimer); }
   const routeChanged = lastRenderedHash !== window.location.hash;
@@ -291,6 +312,13 @@ function render(): void {
     ${renderFooter(language)}
   `;
 
+  if (route.name === "home") app.querySelector("main")?.insertAdjacentHTML("beforeend", poetryViews.poetryTeaser(poetry, language));
+  if (selectedSong) {
+    const recording = recordings([selectedSong], portfolio).find(record => record.slug === selectedSong.slug);
+    const match = recording ? matchPoem(recording, poetry) : null;
+    if (match) app.querySelector("main")?.insertAdjacentHTML("beforeend", `<p class="poetry-song-link"><a href="${poetryUrl(match.poet.slug, match.poem.slug)}">${language === "ka" ? "ლექსი და პოეტი" : "Poem and poet"}: ${escapeHtml(match.poem.title)} · ${escapeHtml(match.poet.name[language])}</a></p>`);
+  }
+
   bindInteractions();
   if (route.name === "home") bindVideos(app);
   if (route.name === "home") {
@@ -327,10 +355,12 @@ getSupabase()?.auth.onAuthStateChange((event) => {
   if (parseRoute(window.location.hash).name === "admin-preview") render();
 });
 
-Promise.all([loadSongs(), loadPortfolio()])
-  .then(([loadedSongs, loadedPortfolio]) => {
+Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs(), loadPortfolio(), loadPoetry().catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])
+  .then(([loadedSongs, loadedPortfolio, loadedPoetry, loadedViews]) => {
     songs = loadedSongs;
     portfolio = loadedPortfolio;
+    poetry = loadedPoetry;
+    poetryViews = loadedViews;
     render();
   })
   .catch(renderLoadError);

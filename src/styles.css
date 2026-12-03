@@ -3559,3 +3559,23 @@ img {
     display: none;
   }
 }
+/* Poetry uses the archive's typography and colour tokens. */
+.poetry-page { padding-block: 7rem 5rem; min-height: 65vh; }
+.poetry-page h1 { font-size: clamp(2rem, 6vw, 4rem); max-width: 24ch; overflow-wrap: anywhere; }
+.poetry-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2rem; }
+.poetry-grid article { border-block-start: 1px solid currentColor; padding-block: 1.5rem; }
+.poetry-grid [hidden] { display: none; }
+.poetry-filters { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 2rem; }
+.poetry-filters label { display: grid; gap: .5rem; }
+.poetry-filters input, .poetry-filters select { font: inherit; padding: .75rem; max-width: 100%; }
+.poem-text, .poem-preview { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 2; }
+.poem-text { font-size: clamp(1rem, 2.5vw, 1.3rem); max-width: 48rem; padding-block: 2rem; }
+.poem-list { line-height: 2; padding-inline-start: 1.5rem; columns: 2 20rem; }
+.poem-list li { break-inside: avoid; }
+.poet-bio { max-width: 48rem; line-height: 1.9; }
+.poetry-teaser { padding-block: 3rem; }
+.poetry-recording { margin-block: 2rem; max-width: 42rem; }
+.poetry-recording audio { display: block; width: 100%; margin-block: 1rem; }
+.poetry-recording iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.poetry-recording a { display: inline-block; padding: .5rem; }
+.poetry-song-link { padding-block: 2rem; }

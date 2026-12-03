@@ -1,0 +1,2554 @@
+# Poetry intake review
+
+Requested cutoff: death year <= 1955. No legal clearance claim.
+
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ავდარია ქედებზე (იზას): Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — გულის სამარე: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — დააგვიანა მეტეხიდან მთვარემ ამოსვლა: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ზეზვას: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ივანე ჯავახიშვილს: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — მოგონება შორეული: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ოცდამეათე გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — უსათაურო („ეგ ყორნისფერი თვალები ღია...“): Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ღამე განშორებისა: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ჩემი მემკვიდრეობა: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ჩემი სიტყვა მარტინ იდენს: Unknown death year or outside requested year-71 cutoff
+- Adam_Bobghiashvili_Alvaneli_12_leqsi_gaertianebuli.docx — ძველი თუშური ნანა: Unknown death year or outside requested year-71 cutoff
+- Akaki_Margiani_1_leqsi_gaertianebuli.docx — არწივის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — აკაკის: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — აკაკის: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — აპრილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ატმის ყვავილები: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ატმის ყვავილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ახალ საქართველოს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ახალ საქართველოს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ბებიას: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ბებიაჩემი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — დაგვიანებული რითმა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — დათალხული ფირუზი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ვაჟა-ფშაველას სტრიქონები: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ვაჟაური: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ზამბახების ფოთლებში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — თოვლი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — იისფერი შუქი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ისევ აპრილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — კავშირი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მზე ამოდის: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მზე ჩადიოდა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მზიანი დღე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მზის ამოსვლა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მთვარიანი ღამე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მოქანცული თვალები: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — მწუხრის ფსალმუნი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ოქროს საწმისი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — პირველი სხივი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — პოეტის გული: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — რეალური პორტრეტის წყარო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — სიმღერა ბერიაზე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — სიცილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — სიცილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — სული ეული: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ტაძარში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ტაძარში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — უცნაური ამბავი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ფიქრები: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ქვის ირემი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ღამე ფანჯარასთან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — შავი თმა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — შემოღამდება, ბნელ ცაზე …: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ჩემო თბილისო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ჩრდილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ცისარტყელა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ცისარტყელა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — ცხრა წყარო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx — წერილი ნოე ჩხიკვაძეს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — გოგჩა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — გუთნის დედა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — გული წამართვი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — გული წამართვი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — დიდმარხვაში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — დუგა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ედემს რგულსა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ეღების კარი გაზაფხულისა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ეღების კარი გაზაფხულისა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ეჰა, ჩემო ოცნებავ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვამე შორს მყოფსა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვამე შორს მყოფსა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვარდის გაყრილსა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვარდო კოკობო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვაჰ, დრონი, დრონი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვაჰ, სოფელსა ამას: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ვისაც გსურთ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ისმინეთ, მსმენნო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — კავკასია: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მაისის ვარდმან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მე შენ არ გეტყვი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მეგრულ ფერხულზე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მიველ წალკოტს სანუგეშოთ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მიკვირს რად ჰსძრახვენ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მუხამბაზი ლათაიური: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — მშვენიერთა ხელმწიფავ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ოჰ, ვით გვემტყუნვა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ოჰ, საყვარელო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — რაა სიკვდილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — რეალური საარქივო პორტრეტის წყარო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — სიყვარულო, ძალსა შენსა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ქართული ლირიკა • 30 სრული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ღიმილმან კარი ლალისა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ჭმუნვის მახვილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ჰე, მთოვარეო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx — ჰხამს ტრფიალსა საყვარელი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — გამოუცდელს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — გლოვა მთიელთა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — გულგატეხილები: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — კარგის მოქმედი არ ჰყვირის: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — მე მთიელი ვარ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — მთვარეს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — მიყვარს მთა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — მოვა დრო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — მოკვდეს ვინცა თქვას: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — ნანა მიხეილ გიორგის ძე ყაზბეგზე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — სამშობლოვ: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — შამილს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — ჩემს კალამს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Kazbegi_14_leqsi_gaertianebuli.docx — ჩემს რვეულს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — ბაიათი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — ვერის სასაფლაო: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — თეჯლიში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — მოწვევა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — მოხუცებული ყმაწვილკაცს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — მშვენიერას ქართველას: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — საქართველოს გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — უეცარი შეხვედრა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Orbeliani_9_leqsi_gaertianebuli.docx — შორიდგან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — ანგელოზი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — ანგელოზი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — მე თქვენ მიყვარდით: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — მე თქვენ მიყვარდით: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — საქართველოს მთებზე: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — წინასწარმეტყველი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Pushkini_7_leqsi_gaertianebuli.docx — ჭეშმარიტება: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ავდარი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ახალი წელი კახელებთან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ახალი წელი კახელებთან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — დიდი ხმა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ზამთარი კახეთში: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — თოვლი თოვს: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — თოვლის ქალი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — თოვლის ქალი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — კაფია: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — პატარა კახი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — სვანური მოტივებიდან: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ქუხილი: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ცისარტყელა: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ძველი ჩონგური: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — ძველი ჩონგური: Unknown death year or outside requested year-71 cutoff
+- Aleksandre_Sajaia_16_leqsi_gaertianebuli.docx — წერილი: Unknown death year or outside requested year-71 cutoff
+- Alexander_Blok_1_leqsi_gaertianebuli.docx — კლეოპატრა: Unknown death year or outside requested year-71 cutoff
+- Andre_Chenier_1_leqsi_gaertianebuli.docx — * * * (ზღვათა მფლობელის...): Unknown death year or outside requested year-71 cutoff
+- Andria_Kreteli_Complete_Troparia_Georgian_Anthology.docx — No trusted Heading1/PoemTitle poem boundaries
+- Aneta_Dadeshkeliani_1872-1922_2_Verified_Full_Georgian_Poems.docx — გაზაფხული: Names and identity need review
+- Aneta_Dadeshkeliani_1872-1922_2_Verified_Full_Georgian_Poems.docx — ზამთარი: Names and identity need review
+- Anton_Purtseladze_1_leqsi_gaertianebuli.docx — ჩემს სანეტაროს: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ანბანთქება — სულხანის პასუხად: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ანბანთქება — „ა სულ ასულა“: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — იამბიკო ლექსები — „იცის ბრძენმან“: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ისტორიული პორტრეტის / ბიოგრაფიული წყარო: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — კაცს უთხარ: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 1: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 10: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 11: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 12: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 13: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 14: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 15: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 16: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 17: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 18: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 19: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 2: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 20: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 3: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 4: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 5: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 6: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 7: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 8: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსი 9: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — ლექსნი ასნი ორმუხლნი: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — სამიჯნურონი: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — სამიჯნურონი — ლექსი აქა-იქ ნათქვამი: Unknown death year or outside requested year-71 cutoff
+- Archil_Ii_29_leqsi_gaertianebuli.docx — საქართველოს ზნეობანი: Unknown death year or outside requested year-71 cutoff
+- Arthur_Rimbaud_2_leqsi_gaertianebuli.docx — მთვრალი ხომალდი: Unknown death year or outside requested year-71 cutoff
+- Arthur_Rimbaud_2_leqsi_gaertianebuli.docx — შეგრძნებანი: Unknown death year or outside requested year-71 cutoff
+- Avksenti_Tsagareli_1_leqsi_gaertianebuli.docx — ყარაჩუღელი ლოთი: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — დაბარებული: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — დილა მთაში: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — ვინა თქვა საქართველოზე: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — ვინა ჰთქვა საქართველოზე...: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — მერცხალს: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — მუდარა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — მუხა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — მუხა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიკვდილი აღარ მახსოვდა...: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიყვარულის სამეფოში: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიყვარულის სამეფოში: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — სიყვარულის სამეფოში: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — ფშაველი ქალის ტირილი: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — ძაღლი და ტურა: Unknown death year or outside requested year-71 cutoff
+- Bachana_Niko_Razikashvili_19_leqsi_gaertianebuli.docx — ძმის საძებნელად წამოველ: Unknown death year or outside requested year-71 cutoff
+- Balaam_7_Complete_Ancient_Georgian_Oracles.docx — No trusted Heading1/PoemTitle poem boundaries
+- Barbare_Jorjadze_3_leqsi_gaertianebuli.docx — არაგვი: Unknown death year or outside requested year-71 cutoff
+- Barbare_Jorjadze_3_leqsi_gaertianebuli.docx — კაცებს: Unknown death year or outside requested year-71 cutoff
+- Barbare_Jorjadze_3_leqsi_gaertianebuli.docx — შუამთის მონასტრის მწირი: Unknown death year or outside requested year-71 cutoff
+- Barbare_Kherkheulidze_1_leqsi_gaertianebuli.docx — პატარა სურათი ჩვენის ცხოვრებიდამ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ამ ცას, მშობლიურს …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — არ დაგავიწყდეს …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — არაფერი დამრჩა შენგან: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — აქსიომა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — გავეცლებოდი ამ ყოფას ბარემ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — გმირის სიკვდილი კრწანისზე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — გოლუაფირო: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — გუდიაშვილი მხატავდა გუშინ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — გული: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — დედა კი არა, დედაბოძია: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — დიდი ფოთოლცვენა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — დიდი ქალაქი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — დღეს მომესალმე და გამიღიმე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ემიგრანტი ანუ არ იყიდება დედის ალერსი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ეპიტაფია გალაკტიონის საფლავის ქვაზე …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ვაზი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ვერ დამაჯერებს …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ვით დავატყვევო ლაღი ნაივი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ვინ უფრო მეტად …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ვინც ჭეშმარიტად არის ქართველი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — თავს დააბრალე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ისე ვით წინათ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ისევ შენთან მოვდივარ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — იქნება ჩემი ზეცა კრიალა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — იყავ თავდები: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — იყოს ძალიან ცხელი დღეები …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მაინც ასრულდა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მე გამახსენდი გუშინ ისეთი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მე მუდამ სხვისი ცხოვრებით ვცხოვრობ: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მეთევზეები კასპიის პირას: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მთაზე კისკისით აიჭრა გოგო: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მიირწევა ბონდის ხიდი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — მწუხარე ქალი სახლში შევიდა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ნამდვილ მეგობარს თუ ვერსად შეხვდი …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ომმა გვასწავლა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ოცნების სახლი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — რა მოგდის ქალავ …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — რას მერჩოდი, რა გინდოდა …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — რას წუხხარ, გულო …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — რომ მაიძულონ როლის თამაში: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — როს სიგიჟემდის მიყვარდი, მაშინ …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — როცა ასეთი მშვიდია ღამე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — როცა ძალიან მოგენატრები: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — საფიცარი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — სიყვარული იწყებოდა ასე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ტირილი გაზაფხულზე: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ქართველი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ქართველი დედა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ქართველი დედა, ანუ და ვერ აღწევდა გულში ზამთარი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ქარი ბორჯომში: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ღია ფანჯრიდან ანუ ჩემი ნათელხილვები: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ღია ჭრილობა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — შენ კი არ მოკვდი …: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — შენ რომ დააკლდი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — შენ ხარ ვენახი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — შოთას საფლავი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ჩანახატი თვითმფრინავიდან: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ჩანახატი მატარებლიდან: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ჩემგან შორს არი: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ჩვენი მამები: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — ძველად და ახლა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — წიწამურში რონ იელვებს ელვა: Unknown death year or outside requested year-71 cutoff
+- Berdia_Beriashvili_63_leqsi_gaertianebuli.docx — „ქართლის ცხოვრების“ კითხვისას: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ამბავს ავწერ ადრინდელსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ან-ალვაო ტანადობით: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ანბანთ-ქება: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ანტონი კათალიკოსზედ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ასპინძისათვის: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — აღვახვამ ქებად ბაგესა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ბაიათი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ბედისადმი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ბულბული მოდის მწუხარებით: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ბულბულის შურსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — გაიოს არქიმანდრიტს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — გამტყორცა სოფელმა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — გიშრის ნავნი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — დავით სარდლისადმი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — დედოფალს ანაზედ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — დილას მთიებს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ეტლზედ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ეტრფის მთიებსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ვარდო სასურო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ვართ კარგის მგონე: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ვაშა მას დღეს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ვაჲ ესე დრონი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — იადონს ის ევარდა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ირაკლი მეფის ქება: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მამამან გფაროს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მე მივხვდი მაგა შენსა ბრალებსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მე მივხვდი მაგას შენსა ბრალებსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მე შენი მგონე: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მე შენმა ფიქრმა მიმარინდა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მზე-ჭაბუკ ორბელიანს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მირიან ბატონიშვილზედ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მნათობთადმი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მოგშორდი სულსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მოვედ აწ ძმაო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მოით მიჯნურნო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — მშვენიერთა ხელმწიფევ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ნარზედ ზმები: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — პირ ზამბახნი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — პირველ სიმდაბლეს აღეკარ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — რა გული დავაგე შენად სარებლად: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — რაც მიიწერა სოფელმან: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — როს განვიცადე ბედკრულმან: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — რხევით ნაზო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სევდის ბაღს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სევდის ბაღს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სევდის ბაღს შეველ: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სევდის ლაშქარი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სვისადმი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სოლომონ მეფის ეპიტაფია: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — სტვენს ბულბული: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ტანო ტატანო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ტანო ტატანო …: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — უწყლავსა ჭირსა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ყოვლად-წმიდის ქება: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — შავ გლახ გულო: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — შავნი შაშვნი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — შევკრთი, როს ვნახე: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — შემსვი ნუ ჰყოვნი შესმასა: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — შეყრილან ერთად მკრთოლვარენი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ცრემლთა ისარნი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ცრემლთა ისხარნი: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ცრემლთა მდინარე: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ჭადრაკზედ ზმები: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ხმა სირინოს: Unknown death year or outside requested year-71 cutoff
+- Besiki_65_leqsi_gaertianebuli.docx — ჰაერი ცივ-ნამიანი: Unknown death year or outside requested year-71 cutoff
+- Chakhrukhadze_Tamariani_13_Complete_Sections_Georgian.docx — No trusted Heading1/PoemTitle poem boundaries
+- Charles_Baudelaire_2_Complete_Georgian_Translations_Paolo_Iashvili_Shalva_Karmeli_3_leqsi_gaertianebuli.docx — ალბატროსი: Unknown death year or outside requested year-71 cutoff
+- Charles_Baudelaire_2_Complete_Georgian_Translations_Paolo_Iashvili_Shalva_Karmeli_3_leqsi_gaertianebuli.docx — საღამოს ჰარმონია: Unknown death year or outside requested year-71 cutoff
+- Charles_Baudelaire_2_Complete_Georgian_Translations_Paolo_Iashvili_Shalva_Karmeli_3_leqsi_gaertianebuli.docx — საღამოს ჰარმონია: Unknown death year or outside requested year-71 cutoff
+- Daria_Akhvlediani_4_leqsi_gaertianebuli.docx — ბავშვს: Unknown death year or outside requested year-71 cutoff
+- Daria_Akhvlediani_4_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Daria_Akhvlediani_4_leqsi_gaertianebuli.docx — ვედრება წმიდა ნინოსადმი: Unknown death year or outside requested year-71 cutoff
+- Daria_Akhvlediani_4_leqsi_gaertianebuli.docx — სახსოვრად გალაქტიონს: Unknown death year or outside requested year-71 cutoff
+- Davit_Givishvili_4_leqsi_gaertianebuli.docx — დავით გივიშვილი: Unknown death year or outside requested year-71 cutoff
+- Davit_Givishvili_4_leqsi_gaertianebuli.docx — მაჯამა: Unknown death year or outside requested year-71 cutoff
+- Davit_Givishvili_4_leqsi_gaertianebuli.docx — მითხარ, მითხარ, რას მემდური!: Unknown death year or outside requested year-71 cutoff
+- Davit_Givishvili_4_leqsi_gaertianebuli.docx — ღვინოვ, კახურო: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  გალობა. გალობა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კბ. ოდეს დავითს ტყვეობასა შინა სციოდა და მზე ღრუბლის გამო თვალით არა ჩნდა, იმაზე თქმული: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კგ. მზეთა-მზის ვედრება დავითისაგან, მზის თხოვნა დასათბობლად ტირილითა თუ სიმღერის ხმითა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კდ. მზეთა-მზის შესხმა და ჭეშმარიტის გზის თხოვნა დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კე. სვინიდისის მხილება დავითისა, ოდეს დატყოებულმან გამოპარვა გაივლო გულშია: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კვ. სწავლა თავის გაფრთხილებისა და შორს წასვლაზე მზად ყოფნისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კზ. ლოცვა, ოდეს დავითს ტყვეობასა შინა მოშივდა და ღმერთს პური სთხოვა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კთ. ძის ვედრება დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  კჱ. სამების ვედრება: გზის წარმართვის თხოვნა დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლ. თხოვნა გამლექსავისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლა. სიზმარი დავით გურამიშვილისა ტყვეობასა შინა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლბ. ტყვეობითგან გაპარვა დავითისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლგ. ოდეს დავით ავის დარისაგან შეწუხებული სვინიდისის მხილებით ელვისაგან გამოქობილი კლდე იპოვნა და იმას შაეფარა, იქიდამ გამოსულმან ილოცა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლდ. ვედრება ღვთის-მშობლისა და დავითისაგან, ოდეს იმ ზეით თქმულს ლოდ-გამოკვეთილს კლდეს შაეფარა ავის დრის მიზეზით: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლე. ოდეს ზეით ხსენებულის გამოქობილ კლდიდამ წამოსულს დავით გურამისშვილს უცხონი შეხვდენ და მათის შიშით მუხლი მოეჭრა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ·  ლვ. უცხოთ ნახვის შიშით მუხლთმოჭრის დროს დავითის ლოცვა და გალობა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ამ წიგნთა გამლექსავის გვარისა და სახელის გამოცხადება: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ამ წიგნის გამლექსავის სულის მოხსენება: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ამიცანა ზმიანი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ამიცანად იგავი, ასახსნელად ადვილი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ანბანზედ თქმული დავითისაგან პირველი თავიდგან და მეორე ბოლოდამ: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ანდერძი დავით გურამისშვილისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — არია — „ვა, რა მაქვს დიდი მოწყენა“: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — გალობა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — დავით გურამიშვილის ლეკთაგან დატყოება: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — დინარი — „პატარა ქალო თინაოს“ სანაცვლოდ სამღერალი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ეს კაცი ასე ილოცავს: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ვა, რამდენი ყვავის ზაფხულს ახალნი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ვედრება ღვთის-მშობლისა დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ზუბოვკა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — თხოვნა გამლექსავისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ლოცვა ტყვეობაში - პურის თხოვნა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — მეოთხე დავითის შესხმა და დავითნის ქების იგავი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — მზეთა-მზის ვედრება დავითისაგან, მზის თხოვნა დასათბობლად: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — მზეთა-მზის შესხმა და ჭეშმარიტის გზის თხოვნა დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — მოთქმა ხმითა, თავბოლო ერთი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — მღრდელთ ვედრება დავით გურამისშვილისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ოდეს დავით ავის დღისაგან შეწუხებული, სვინდისის მხილებით ელვისაგან გამოქობილი კლდე იპოვნა და იმას შეეფარა, იქიდამ გამოსულმან ილოცა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ოდეს დავითს ტყვეობასა შინა სციოდა და მზე ღრუბლის გამო თვალით არა ჩნდა, იმაზე თქმული: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ოდეს დატყოებულმან ურჯულოს ქვეყანას საყვარლის სახე და სურათი ვეღარ ნახა, იმისი მოთქმა დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ოდეს ზეით ხსენებულის გამოქობილ კლდიდამ წამოსულს დავით გურამიშვილს უცხონი შეხვდენ და მათის შიშით მუხლი მოეჭრა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — რეული - „კმარა, კმარა, ნუღარა სცოდავ“: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — რეული ახალი შემოღებული ქართულად: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სამების ვედრება: გზის წარმართვის თხოვნა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — საფლავის ქვაზედ დასაწერი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სვინდისის მხილება დავითისა, ოდეს დატყოებულმან გამოპარვა გაივლო გულშია: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიზმარი დავით გურამიშვილისა ტყვეობასა შინა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიმღერა - „დიდება, ღმერთო, შენდა“: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიმღერა ფერხისული - „აგერ მიღმარ ახოს“: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიმღერა ქალ-კახეთის ჯვარობას სანაცვლოდ სათქმელი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიმღერა — ვარდი და ბულბული: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სიმღერა — „საყვარელმან სიტყვა ავი მითხრა“: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სულის ამბავი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სწავლა თავის გაფრთხილებისა და შორს წასვლაზე მზად ყოფნისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — სწავლა მოსწავლეთა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ტყვეობითგან გაპარვა დავითისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — უკვდავების წყაროს იგავი: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — უცხოთ ნახვის შიშით მუხლთმოჭრის დროს დავითის ლოცვა და გალობა: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — შველა ღვთისაგან დავითისა, ტყვეობიდამ გამოსვლა სარუსეთოში: Unknown death year or outside requested year-71 cutoff
+- Davit_Guramishvili_61_leqsi_gaertianebuli.docx — ძის ვედრება დავითისაგან: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 01 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 02 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 04 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 05 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 06 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 07 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — გალობა 08 / 08: Unknown death year or outside requested year-71 cutoff
+- Davit_IV_Aghmashenebeli_8_leqsi_gaertianebuli.docx — მესმასა: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ალერსი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — დიდი პარასკები: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ვარდი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ვარდი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ლოცვა ტრფიალისა: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — პირველი მაისი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — პირველი მაისი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — რა ჰქნას გულმან, როს ჭმუნვა არ მოეხსნეს?: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — რა ჰქნას გულმან, როს ჭმუნვა არ მოეხსნეს?: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — სრული ქართული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — უმანკოება: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ქართლოს: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ჩემი ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ჩემი ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Davit_Machabeli_15_leqsi_gaertianebuli.docx — ჩემს მინერვას: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 2: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 3: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 5: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 6: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 7: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 8: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 10: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 11: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 12: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 13: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 14: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 15: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 18: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 19: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 20: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 22: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 23: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 25: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — ფსალმუნი 26: Unknown death year or outside requested year-71 cutoff
+- Davit_Mefsalmune_19_Full_Ancient_Georgian_Psalms.docx — წყაროები და დათარიღება: Unknown death year or outside requested year-71 cutoff
+- Davit_Turdospireli_1888-1948_Georgian_Poetry.docx — ჩვენ უბრძოლველად სამშობლოს...: Names and identity need review
+- Demetre_I_6_leqsi_gaertianebuli.docx — ღმრთისმშობელი და ყოვლად პატიოსანი: Unknown death year or outside requested year-71 cutoff
+- Demetre_I_6_leqsi_gaertianebuli.docx — ღმრთისმშობლისა  ·  I: Unknown death year or outside requested year-71 cutoff
+- Demetre_I_6_leqsi_gaertianebuli.docx — შენ ხარ ვენახი: Unknown death year or outside requested year-71 cutoff
+- Demetre_I_6_leqsi_gaertianebuli.docx — შენის დაფნისა იშიოებს ასურსა: Unknown death year or outside requested year-71 cutoff
+- Demetre_I_6_leqsi_gaertianebuli.docx — შიო მღვიმელისა  ·  I: Unknown death year or outside requested year-71 cutoff
+- Demetre_I_6_leqsi_gaertianebuli.docx — შიო მღვიმელისა  ·  II: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Kipiani_1814-1887_1_Complete_Georgian_Poem.docx — ძველი მეგობრის პასუხი: Names and identity need review
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — აღსდექ, მწერლობავ: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — დედას: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — ვედრება: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — მესტვირე: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — მოკლე და დასრულებული რვასტრიქონიანი ლირიკული მონოლოგი: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — ორი სურათი: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — ოჰ, რად არ მიეც გამჩენო: Unknown death year or outside requested year-71 cutoff
+- Dimitri_Machkhaneli_8_leqsi_gaertianebuli.docx — პოეტის ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ამოდის მთვარე: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — არა, არ ვსტირი: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — დილა: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — დილა არის... ტყე და ველი: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ევა: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ვნახე ლამაზი: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ვნახე ჭაბუკი უმწეოდ: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — თავად ნიკოლოზ ბარათაშვილს: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — რას ვაქნევ მეფეთ მეფობას: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ფიქრი იუდასი: Unknown death year or outside requested year-71 cutoff
+- Dominika_Eristavi_11_leqsi_gaertianebuli.docx — ჩადრი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ათი სრული ქართული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ბავშვები და მზე: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ბავშვები და მზე: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ბაყაყი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ბაყაყი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — გაჰქრა ოცნება!: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — გაჰქრა ოცნება!..: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — დიმიტრი ყიფიანს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — დიმიტრი ყიფიანს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ვერხვი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ვიდექ ზღვის პირას...: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ვიდექ ზღვის პირას…: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ვუძღვნი იაკობ გოგებაშვილს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — კალამს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — კალამს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — კრუზო: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ლომი და მელა: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მე პატარა ქართველი ვარ: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მთას: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მოთქმა: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მტარვალს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მუდო (თხუნელა) და ხვლიკი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — მუდო (თხუნელა) და ხვლიკი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ნ. ბარათაშვილს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ნ. ბარათაშვილს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ორი ვედრება: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ორი ვედრება: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — პასუხი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — პასუხი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — რეალური პორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — სამშობლოს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — სამშობლოს: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — სიყვარული: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — სიყვარული: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ღრუბლები და მთვარე: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ღრუბლები და მთვარე: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ყინული: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ყინული: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ჩემი ტაძარი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ჩემი ტაძარი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ცხრამეტთა წელთა: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ხუთი სურათი: Unknown death year or outside requested year-71 cutoff
+- Dutu_Megreli_43_leqsi_gaertianebuli.docx — ჯაფარა (ჩხიკვი): Unknown death year or outside requested year-71 cutoff
+- Edgar_Allan_Poe_3_leqsi_gaertianebuli.docx — ანაბელ ლი: Unknown death year or outside requested year-71 cutoff
+- Edgar_Allan_Poe_3_leqsi_gaertianebuli.docx — ყორანი: Unknown death year or outside requested year-71 cutoff
+- Edgar_Allan_Poe_3_leqsi_gaertianebuli.docx — ჭია მებატონე: Unknown death year or outside requested year-71 cutoff
+- Efrem_Mtsire_2_Verified_Complete_Georgian_Poems.docx — 1. იამბიკო: Unknown death year or outside requested year-71 cutoff
+- Efrem_Mtsire_2_Verified_Complete_Georgian_Poems.docx — 2. სახედ სიბრძნისა: Unknown death year or outside requested year-71 cutoff
+- Eugene_Pottier_1816-1887_Georgian_Translation.docx — ინტერნაციონალი: Names and identity need review
+- Francesco_Petrarch_61st_Sonnet_Giorgi_Eristavi_1852_Georgian_Public_Domain.docx — No trusted Heading1/PoemTitle poem boundaries
+- Friedrich_Ruckert_2_leqsi_gaertianebuli.docx — კართა თანა: Unknown death year or outside requested year-71 cutoff
+- Friedrich_Ruckert_2_leqsi_gaertianebuli.docx — ჩრდილნი მაღალ მთებისა: Unknown death year or outside requested year-71 cutoff
+- Friedrich_Schiller_1_leqsi_gaertianebuli.docx — ცრემლთა შინა ნუგეში: Unknown death year or outside requested year-71 cutoff
+- George_Gordon_Byron_2_leqsi_gaertianebuli.docx — სტიროდეთ!: Unknown death year or outside requested year-71 cutoff
+- George_Gordon_Byron_2_leqsi_gaertianebuli.docx — სტიროდეთ!: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ა, ბეჩავ, ჩვენებურებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აბავ, შენ, ბახალაურო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ადამიანის ძვალ-მანი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ადე და: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ათასად კაცი დაფასდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აიმ მთასა, თოვლიანსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აის დრო როდის მოგვივა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აის დრომც იყოს, ქალაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აკი გითხარ, დედამთილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ალმასის ფანჯარაშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამ ჩვენებიანთ ქალსაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამაყებაანთ ქებაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამბობენ კოლექტივებსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამბობენ, მაქართაშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამიარე, ჩამიარე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამიერ სოფელს გადავყევ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ამოჟიჟინდი, ნიავო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ანა ხარ ბროლი, ან ლალი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ანდუყაფარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ანეულობა, ფეტვობა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ანთებულ სანთელს გამსგავსე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არ გათეთრდება ყორანი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არ გათენდება სთვლის ღამე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არ ვიცი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არ მარგო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არ მინდა ფშავისჴევზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არაგვის ხეობაზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არალო დარეჯანასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არურუს ჩამომღეროდა დიასამიძის ქალიო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არშის კლდეს ვეფხი დავკოდე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — არწივო, მხარკვერიანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ატირდა კაი ყმის ცოლი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ატლასო საფრანგეთისა ატლასო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აქამდე სიყვარულისა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აქამდი სიყვარულისა დამცინარ ვიყავ სხვისაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აქედანა და შენამდე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აქეთ გორას წიხლსა ვკრავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აქითა გავხედ — შორია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აყვავებულა მინდორი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — აჩუ, აჩუ ცხენო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ახლა დილილმე, დილილმე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბაადურს, გუდანის ჯვარსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბაიაშვილ ავად გახდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბედიანასა მისცემენ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბევრ მონადირე მინახავს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბეთლემის კარზე ჰკიდია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბერი გიორგი მეც ვიყავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბერიკაცსა და უღონოს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბერუაი ყიდულობდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბეჩაო მამასახლისო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბიჭო, ვისი ხარ მალხაზი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბრალია, შაო ყორანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ბუთლაი, ბერონაშვილი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გაგვიძეხ, ბერო მინდიავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გადავიხედე გორასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გადაიარე, ღრუბელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გადამაგდე და დამკარგე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გადამავალო ყორანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გავხედე ყარაიასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გამაგრდით, არხოტიონნო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გამარჯვებულმა გუთანმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გამშორდი, მამაო მღვდელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გან ეგრე უნდა, ჯეილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გაფრინდი, შავო მერცხალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გაღმა-გამოღმა ბალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გაღმა-გამოღმა ყანაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გახედე, აიმ მთაზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გენაცვა, შავო კამეჩო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გენაცვა, შავო კამეჩო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გენაცვლე, ლურჯავ ფურაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გვწყალობდეს სალოცავები ჩვენი მთისა და ბარისა.: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გვწყალობდეს ყველა ხატები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გზა სიარულმა დალია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გლესავ და გლესავ, ნამგალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გუთანო, უფლის ნაკურთხო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გული მამიკლეს სევდებმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — გულსა მომაწვა ვარამი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დაგიღამდება: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დაგლევ, მაღაწლის წყაროო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დათოვნა არშისა მთანი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დალოცვილმა ქრისტე ღმერთმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დამყვა სიკვდილის ყორანი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დამწკრივებულან ქალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დაუკარ, ჩემო ჩონგურო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დაშლილთა ფეტვის მარცვალთა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დახედე ობლის ყანასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დედა ენაცვალოს შვილს გიორგის: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დედავ, ნუ მიმცემ ბასილასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დედაჩემო მზევინარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დედაც მიყვარს, მამაც მიყვარს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დევების მელანიაი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დიდი ვარ ლაშარის ჯვარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დიდია ჩვენი პირიმზე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დიდის პირიმზის კარზედაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დილაზე დილაობითა ჴარირემს დავკარ ისარი.: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — დღესამ დღეობა ვისია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ეკლის ადგილზე ამოსვლა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ერეკლე მეფე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ერთხელ ვიყავ ერობასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ერწოს დაიმკო ქერები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ეს ჩემი დარდი რა არი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ეს ჩვენებური ქალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ეჰა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ეჰეი, ცელო, გამასჭერ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაგიორქო მა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაზი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაზო, შვილივით ნაზარდო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაი, შე წუთისოფელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაიმე, დედის ამაგსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჟკაცო, ულვაშკოკობო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჟკაცსა გული რკინისა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჟკაცსა უნდა უყვარდეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვახ, სულიკოჯან, სულიკო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვახტანგ მეფე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჰ, გულო, ვაჰ, გუნებაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჰმე, რა ძნელი ყოფილხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვაჴსენოთ ღმერთი, ვაჴსენოთ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვერცხლისამც თასად მაქცია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვთოხნოთ და ვთოხნოთ სიმინდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვინ უფრო გიყვარს?: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვინცა საწუთროს ენდობა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვისაც რა უნდა, ისა თქვას: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვისია მწვანე კარავი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ვიწროდ გაგბანდავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ზენ ბაცალიგოს თოვლი თოვს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ზეცას ვიყავ, ზეცა ვნახე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თავ-ფარავნელი ჭაბუკი ასპანას ქალსა ჰყვარობდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ დედოფალი ვიყავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ მეფე და ხონთქარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ მეფევ, თამარე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ მეფეს (ათასი კაბა ყმა მყავდა): Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ მეფეს (დედის სიზმარი): Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამარ ქალი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თამრიკო კარი გამიღე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თებრონე მიდის წყალზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თვალი მიჭირავს შენზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თიბდა უბისთავ ბაჩანაიო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თოვლი დათოვა ოხერი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თოფის ხმა ჭიუხებშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თოფმა სთქვა: ჩემსა პატრონსა ჩემს უკეთესი რა ჰქონდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თუ მკითხავთ, კიდეც გიამბობთ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თუ მოყვარე ხარ, მიმოყვრე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თურსიეხ წყალო მდინარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თუში ტიროდა მთაზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თუშნო, ფშავნო და ხევსურნო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თქვენი რიგია, ახლებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თქვენი ჭირიმე, ყორნებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — თხას უთხრეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ია-მთაზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — იავნანა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — იმას დასჯერდი, კონია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ის ურჩევნია მამულსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ის შაიბრალეთ, ქალებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ისე გავლესე ჩემ ცელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ისევ იზრდება მგლის ლეკვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაი დრო მაშინ ყოფილა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაი ყმა ბეგთარს ჩაიცვამს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაი ყმა მაშინ კარგია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგ ყმას აჭმიე, დედაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგ ყმასა შურობს სოფელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგა ვიცი, ისევა დგას: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგა ქალა გაუზრდია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგი ვარ, იმას ნუ იტყვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგისა ყმისა ცოლობა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარგსა მონადირესაო თუ დაუთოვა მთანიაო.: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კარკუჩით წამაიყვანეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კასრას დასწყიეს ჯიხვებმა: — დაშრეს კირტიშოს ვეძაო.: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაცი ვარ და ქალასაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაცსა, ღვთისგან გაჩენილსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კაწალხევს გადავიარე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კიდევაც დაიზრდებიან: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კიდევაც დაიზრდებიან: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კლდემ გადასძახა კლდესაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კოპალავ, კარატიონო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კოპალამ კარატიონმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კოპალას მშვილდო, მშვენვარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კოჭნი არ დამჭრნა, საზიზღაროო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — კურდღლის სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლალე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლატალს მობრძანდა თამარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლაშარელაის ლურჯასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლეკებმა რომ დამიჭირეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლექსი ვეფხვისა და მოყმისა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლექსს მიაც ვიტყვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლილე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლომისას ჯაჭვი ჰკიდია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ლომო, შე ლომის მოკლულო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მაგრჩეს ოჴრადა, ცოლისდაოო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მათურის ძირას წისქვილნი მარილის გულებს შლიანო.: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მაკვდია, ბეჩავ იერემო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მამაძაღლი ჩვენი მღვდელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მამერევიან ტირილნი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მამულო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მანანის დედა ნანულობს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მარტო ვარ, მარტო ვიმღერი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მასპინძელ კარგად მასპინძლობს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მაღალო ახუნისგორო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მაღლაით მოვლენ ღრუბელნი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მაშინ იხარე, ლურჯაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე ბევრი მიტირებია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე ვაჟი მამწონს ისეთი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე ვერას ვხედავ აქედან: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე ვიყავ წმინდა გიორგი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე რა გავიგო ქალისა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე რომ დედა გამემაკოს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე სოფლის თავსა ვესახლე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე სოფლის თავსა ვესახლე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მე ფშავლის ქალმა გამზარდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მელია და მამალი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მეცა ვწოლილვარ ქალთანა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზე თუ ხარ, დაბლაც ჩამოდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზე შინა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზე შინა და მზე გარეთა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზე შინა და მზე გარეთა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზე — დედაა ჩემი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მზეო, ამოდი, ამოდი!: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მთაზეით: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მთასიქითელა ვაჟაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მთვარეო, მთვარის ნალეო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მთიელო, მთაში გაზრდილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მიამბობენ შენს ქებასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მიგრეხილო, მოგრეხილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მინდორ-მინდორ კოშკი დავდგი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მინდორთ რო სისხლის ტბა ბრუნავს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მინდორთა მამშვენებელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მინდორთა მაშვენებელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მკვეხარა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოდი ვნახოთ ვენახი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოკვეთილაზე დავდივარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოლოდინი სჯობს მოსვლასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მომკალი რასმე მოეკლა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მონადირე ირემს მაჰკლავს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მონადირეო, ბუჩაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოხევის ქალო, თინაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოხეური იავნანა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მოხისში ერთი მღვდელია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მუდამ სევდიან გულზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — მუმლი მუხასაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნამგალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავ თქვენ, ქურაზაშვილნო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავ თქვენ, შატილივნებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი ბრუტიანი მქნაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი დამიწუნებდეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი ვიყო მე ვარდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი ნამტირალევსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი ფრინვლად მაქცია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი ღრუბლად მაქცია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი შენა, მთვარეო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი შენა, მთვარეო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი შენა, წერილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი, ქალო, მე და შენ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტავი, შენი ჭირმე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტაი მამცა ჩონგური: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტაინ სული მამეგო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნეტამცაე მამკლამცაე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნისლი ძეს ლებაისკარსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნუ იამაყებ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ნუ იტყვი კარგო სტუმარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ომი ას ნაროვანზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ომში ჩავიდენ ახლები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ომში წასვლა მას უხარის: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ოროველა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ორშაბათ დილა გათენდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ორხევში მეცხვარეები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პავლემ თქვა, ჩიტუაშვილმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პატარა ქალის ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პატარა ხარ, მაგეთი ხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პატარუნა ქალაი ვარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პატარძეულის ციხესა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პეტრია-საზანდარი ვარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — პირველად ღმერთი ვაჴსენოთ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჟუჟუნა წვიმა მოვიდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რა ვქნა, რა ვუყო თავსაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რა ვქნისა ციხე ავაგე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რა იცის წუთისოფელმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რა ლამაზი ვარდის შტო ხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რაად კარგია კარგი ყმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რად მოგიწყინავთ, ვაჟებო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რაი კარგი ქალაია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რომელ ხარ ნიჩბელაშიგა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — რჯული აქვს როშკისგორზედა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სად წახვალ, სად დაემალვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სადრა-რა გძინავს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სანება ხკაზმებს ზერდაგსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სატიოზე ტივი შევკარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — საქმისთვის: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — საწნახელო, მადლიანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სახლ გვიდგა საგონებელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სერზე მიდის სამი მგელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სიკვდილო, სიცოცხლისადა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სიმღერა მამულზე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სოფლად ტირიან ქალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სოფლის ბოლოს ყანას ვმკიდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სტუმარო შორიელაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სულეთ რად არ შახვ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სულეთ შავიდა დავითი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სულეთ შავიდა წიქაი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — სულეთში ღულელთშვილები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტაბახმელელ პატარძლებმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტიალო წუთისოფელო (აკავანივით): Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტიალო წუთისოფელო (აუწყავ ქისასა): Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტიალო ხაჭო-წყალაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტურფა ბაღი და წალკოტი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტურფა ბაღი და წალკოტი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ტყის ზღაპარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უნდა მოლხენით ცხოვობდე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ურემო, ფერსომაღალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უსამართლოო, სიკვდილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უფალმა ღმერთმა შენ მოგცეს: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უფალმა ღმერთმა შენ მოგცეს ოჯახი საძირკვლიანი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უცხო თემს ქალი ლამაზი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — უწყლოდ, უპუროდ, უღვინოდ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ფანდურო, ცოლი მითხოვე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ფარჩის კაბას დავპირდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ფშაველს უყვარდა გარასა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ფშავლებსა ლაშარელაი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ფხოველი და შავანელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქადაგობს გაიდაური: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალ-ვაჟთა, მდომიარეთა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალაუ, შენმა მერდინმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალებს ჭრელებ კაბები სცოვ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალი ვარ და ჯარას ვართავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალმა თქვა, თამარ ნეფემა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალმა თქვა: „ქმარი არ მინდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალნი, ქართლით გადმოსულნი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალო კრულო, განა მზე ხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალს სილამაზე ხილადა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქალსა ვისმე ერქვა შრუშანა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქართველო, ხელი ხმალს იკარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქარი იყო და ხვიოდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქარო, დაღბერე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქარო, დაჰბერე, დაჰბერე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქაჯავეთ რად იარები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქვედრულა მოდიდებულა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქვეშ-ქვეშ შემოგცქერს, თვალს შეგყრის: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქორი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ქორის ერისთვის დისწულნო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ღმერთმა დაგწყევლოს, სიკვდილო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ღმერთო და ხატო ცხოველო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ღმერთო, ნუ იქამ ჩვენშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ღმერთო, ჰე, ღმერთო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყანა მკევ, დედის ნებიორაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყანა მშრალი სჯობს სამკალად: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყანაო ფათალიანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყანას უნდა ბაგა-ბუგი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყანებ აღარ მოგვივიდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყაყაჩოსა სიწითლითა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყეინიანთ მიხა არ ვარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყველი მაჭამე, ელიბო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყიყლიყო, მამალო!: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ყმაწვილო, არშის ციხესა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შავეთს რა გვიჭირს უკლოთა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შავი ხარ, შავსა ცხენს ზიხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შავლეგო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შე დალოცვილო ყანაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შევხედე, სვამდა ღვინოსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შევხედე, სვემდა ღვინოსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შემომეყარა ყივჩაღი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ გესვრი, ვაშლო წითელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ მონადირე იყავი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ მოხველ, მზეც ამოვიდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ რო გგონიორთ, ვაჟაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ რომ წიგნი მოგეწერა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ ქალო ლაღო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ, ბიჭო ანაგურელო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ, ჩემო გუთნისდედაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენ, ჩემო დიდო იმედო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენზე ფიქრებში, ლამაზო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენი ჭირიმე ჯიშშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენი ჭირიმე, გუთანო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენი ჭირიმე, ყამარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენმა მზემ, შენი სურვილი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შენმა სურვილმა დამლია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შვიდი წლის ქალი თამარი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შვიდი წლის ქალი მობრძანდა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შირაქის ველზე მივდივარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შორი გზიდან სატრფოს ველი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — შორით მესმა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩავალ, ჩავაგებ ციხესა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩავჯექ ხომალდში: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩაკრულო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩალუბანს ქალი მომკვდარა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩამოტიროდა ბაყაყი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩახსაკრავი ვარ ნაქსოვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩემ დაბარებულ უთხარით: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩემი ვირიმც გქნა, გიორგი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩემო უცეცხლოდ დამწველო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩემო ჩარგალო, ცოტინააო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩვენ თავად წყაროსთაველი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩიოდა მუშტათ ჭრელაი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჩონგურო, ცოლი მითხოვე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცარიელაიმც დაგხვდება: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელი ვლესე და ვერ გავლესე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელლამაზო და ცოლლამაზოო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელო, გადაყარ-გადმაყარეო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელო, გამიჭერ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელო, ლესვითა ნალევი ხარ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელო, მოუსვი ბალახსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცელცუდაო და ცოლცუდაო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცეცხლი ვთქვი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცივწყალი გადავიარე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ციხე ვერ გასტეხს ვაჟკაცსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ციხით ნარეცხნ გადმოვღვარენ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცხენ-კარგის დედას დავნატრი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცხენისა მამწონს ცხენობა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცხრანი ძმანია დევები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ცხრანი ძმანია დევებიო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წავიდა, გული წაიღო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წაიღო ჭკუა-გონება: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წამუედ მინდორშიითა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წამწამსა და წამწამს შუა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წითელათანა გაივსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წინწყარო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წისქვილის ამბავს თუ მკითხავ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წმინდა გიორგი ცხენზე ზის: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წმინდა გიორგივ, ცხოველო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წმინდა გიორგის მშვენება: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წუთისოფელი ასეა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წუთისოფელი რა არი?: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წუთისოფელი რა არი?: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წუთისოფლის სტუმრები ვართ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წუხელი სიზმარი ვნახე: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — წყალსა არ შავალ იორსა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჭალა-ჭალა შემოდიან: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჭარში გაკვირდენ ლეკები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჭერო მიმიცავ ყმათადა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჭიჩოს გათხოვდნენ ქალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჭიჩოს დათხოვდნენ ქალები: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხარ ვარდის ბუჩქი, დიაცო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხარმა სთქვა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხეი მიწვება-მაწვება: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხელსახოცსა გადმოგიგდებ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხელხვავია, ხელხვავია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხთის კარზე შავიყარენით: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხთის კარზე შავიყარენით: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხმა მამწონს თქვენის თოფისა: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხმალ, გასჭერ, თორო გაგყიდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხოგაის მინდი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ხომალდში ჩავჯექ, ზღვას გაველ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჯაბან წავიდა ტყეშია: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჯარჯი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჰა, ქალო, ვაშლი წითელი: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჰეი, დაჰბერე, ნიავო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჰოი, სიხარულო, თამარ დედოფალო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჴანდოს წვერის ანგელოზო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჴევსურეთისკე წამოვედ: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჴელეური და ულო: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Poetry_200_Verified_Complete_451_leqsi_gaertianebuli.docx — ჴმალაჩი ერთი ციხე დგას: Unknown death year or outside requested year-71 cutoff
+- Georgian_Folk_Songs_Volume_II_7_Multistanza_Texts.docx — No trusted Heading1/PoemTitle poem boundaries
+- Gion_Saganeli_1922_Unamdvilo_Portreti_1_Verified_Georgian_Poem.docx — უნამდვილო პორტრეტი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Chaladideli_4_leqsi_gaertianebuli.docx — მოგონება: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Chaladideli_4_leqsi_gaertianebuli.docx — სიმღერა გარდახვეწილისა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Chaladideli_4_leqsi_gaertianebuli.docx — ფაცხა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Chaladideli_4_leqsi_gaertianebuli.docx — ქება შრომას: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Dzigvashvili_1917-1942_3_Full_Georgian_Poems.docx — No trusted Heading1/PoemTitle poem boundaries
+- Giorgi_Eristavi_2_leqsi_gaertianebuli.docx — ერთი კაცი წვა სნეული...: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Eristavi_2_leqsi_gaertianebuli.docx — რეცეპტი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Gvazava_4_leqsi_gaertianebuli.docx — კაზაკი-რუსის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Gvazava_4_leqsi_gaertianebuli.docx — ფიქრი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Gvazava_4_leqsi_gaertianebuli.docx — ქართველი ქალი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Gvazava_4_leqsi_gaertianebuli.docx — წმინდა გიორგი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Kuchishvili_47_leqsi_gaertianebuli.docx — No trusted Heading1/PoemTitle poem boundaries
+- Giorgi_Mtatsmindeli_1065_Qebit_Didebai_1_Full_Georgian_Poem.docx — No trusted Heading1/PoemTitle poem boundaries
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — აკაკის სიკვდილი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ანდრია სინაურს: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ანდრია სინაურს: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ბარათი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ბარათი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ბარათი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ნახვამდის: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ნახვამდის: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ფადიმე: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ფადიმე: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Nafetvaridze_11_leqsi_gaertianebuli.docx — ფადიმე: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — გამოცემის შესახებ: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — გასათხოვარს: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ერთხელ ვიხილე, ჩემს სამშობლოში: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ვარადა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — კატო აბაშიძის ქალს: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — მამულს: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ნეტამც ვინმემ დამკლას დანით: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ოხ, რომ მცოდნოდა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ოჰ, ბუნებავ, შენ ძლიერო: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ჩემი ჩანგი: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ჩემს გიჟურს ოხვრებს, შენდა მიძღვნილსა: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ძირითადი გამოცემა:: Unknown death year or outside requested year-71 cutoff
+- Giorgi_Sharvashidze_14_leqsi_gaertianebuli.docx — ხელთ ვიღებ ბოკალს შენს სადღეგრძელოს: Unknown death year or outside requested year-71 cutoff
+- Gobron_Agareli_1899-1951_2_Georgian_Poems.docx — 1. პასტორალი: Names and identity need review
+- Gobron_Agareli_1899-1951_2_Georgian_Poems.docx — 2. არ მეძებოთ, ვერ მიპოვით!: Names and identity need review
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — გაზაფხულის ამო ძალა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — გახსოვს, მაცდურო, შენ ის საღამო: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — ვარდი ატირდა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — ზამთარი: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — კითხვა-მიგება: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — ლექსები: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — მთას: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — რას მიქვია მწუხარება: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — საამო მოგონება: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — სატრფოს: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — სიდგან მოფრინდი, სად, ვისთან?: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Abashidze_15_leqsi_gaertianebuli.docx — შემოდგომა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ალბომში: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ალბომში: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ალბომში გრაფინია ოპერმანისას: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — დავბერდი...: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — დიმიტ[რი] ონ[იკაშვილ]ის დარდები: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ე __ სა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ე __ სა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ეკატერინა ჭა[ვჭავაძ]ისას: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ვინცა გნახოს: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ვინცა გნახოს...: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — თამარ მეფის სახე ბეთანიის ეკლესიაში: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — იარალის: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — იმედო, ნუთუ ღმერთი ხარ..: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — კინტოს სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — კინტოს სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მისი სახელი კიცხვითა..: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მოგონება: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუშა ბოქულაძე: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი (1829): Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი (1833): Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი (1835): Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — არავისთვის მე დღეს არა მცალიან: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — „არავისთვის მე დღეს“: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — „გინდ მეძინოს“: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — „დიპლიპიტო დაჰკარ“: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — „ნუ მასმევ ღვინოს“: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — მუხამბაზი — „სულით ერთნო“: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ნ... დმი: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — პასუხი შვილთა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — რეალური ფოტოპორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — სავათნავას მიბაძვა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — სალომეს ბეჟანა მკერვალის მაგიერ: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — საღამო გამოსალმებისა: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — სო... ორ..: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ფსალმუნი: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ღამე: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ჩემი ეპიტაფია: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ჩემს დას ეფემიას: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ჰე, ივერიავ!: Unknown death year or outside requested year-71 cutoff
+- Grigol_Orbeliani_43_leqsi_gaertianebuli.docx — ჰე, ივერიავ!..: Unknown death year or outside requested year-71 cutoff
+- Grigol_Rcheulishvili_1_leqsi_gaertianebuli.docx — ახ, მთვარევ, მთვარევ…: Unknown death year or outside requested year-71 cutoff
+- Grigol_Volski_2_leqsi_gaertianebuli.docx — მართალია დღეს დიდი ზეიმი: Unknown death year or outside requested year-71 cutoff
+- Grigol_Volski_2_leqsi_gaertianebuli.docx — შენ გეტრფი მარად: Unknown death year or outside requested year-71 cutoff
+- Hazira_1845-1922_4_Georgian_Poems.docx — 1. აღსდექ, თამარ დედოფალო!: Names and identity need review
+- Hazira_1845-1922_4_Georgian_Poems.docx — 2. საქართველოს გზაზე დამიდგა ცხენი: Names and identity need review
+- Hazira_1845-1922_4_Georgian_Poems.docx — 3. მოდი, შვილო, ჩემთანა: Names and identity need review
+- Hazira_1845-1922_4_Georgian_Poems.docx — 4. შავი ზღვის ნაპირას ჩვენი ქვეყანა: Names and identity need review
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — ახ! ისევ ის თვალებია: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — ლოყით მოეპყარ ჩემსა ლოყასა: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — მწყემსი: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — როცა შევყურებ მე შენს თვალებსა: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — ტურფავ, ტურფავ!: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — შენ მთლად ბრწყინავ ალმას-მარგალიტებით: Unknown death year or outside requested year-71 cutoff
+- Heinrich_Heine_7_leqsi_gaertianebuli.docx — ძილში ვტიროდი, მე დამესიზმრა: Unknown death year or outside requested year-71 cutoff
+- Hilaire_Belloc_100_Poems_FINAL.docx — No trusted Heading1/PoemTitle poem boundaries
+- Iakob_Gogebashvili_1_leqsi_gaertianebuli.docx — მოწვევა სწავლაზე: Unknown death year or outside requested year-71 cutoff
+- Iakobi_Kurtkheva_Dabadeba_49_1_28_Dzvelkartuli.docx — იაკობი (ისრაელი): Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ამისთანა გამოცანა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ბრუნავს ქვეყანა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — გამარჯობა, ჩემო თბილის ქალაქო!: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — გამარჯობა, ჩემო თბილის ქალაქო!: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — გასწი, გამშორდი: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ედემისა ყვავილო: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ვინ დამწყევლა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ვინ დამწყევლა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ვინც რომ მიყვარს: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — თქვენ გიმღერით, მეგობრებო!: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — იეთიმ გურჯი შენ მოჰკალი: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — იეთიმ გურჯი შენ მოჰკალი: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — იეთიმ გურჯი შენ მოჰკალი — გაგრძელება: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — იმას შვილად ვერ მივიღებ: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — იმას შვილად ვერ მივიღებ: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — კაცი მეგონე: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ლამაზებზედ მეტად მიყვარს: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ლამაზებზედ მეტად მიყვარს — გაგრძელება: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ლამაზების პრეზიდენტო: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ლამაზების პრეზიდენტო: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — მთლად ქვეყანას მირჩევნიხარ: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ნეტავ ვიქცე კრიალოსნად: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ნეტავ ვიქცე კრიალოსნად: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ობოლი ქართველი: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — სად არის შოთას საფლავი: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — სამგლოვიარო სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — სიყვარულის მგოსანი ვარ: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ყველას თითო რამე უყვარს: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ყველას თითო რამე უყვარს: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — შენი სიყვარული მშივა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — შენი სიყვარული მშივა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — შუა წყალში გადამაგდე ნავიდან: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — შუა წყალში გადამაგდე ნავიდან: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ჩემ სიმღერას ვინ გაიგებს: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ჩემი ბაღი გადაშენდა: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — წერით, მღერით დავიღალე...: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — წინაპრებით ქართველი ვარ: Unknown death year or outside requested year-71 cutoff
+- Ietim_Gurji_39_leqsi_gaertianebuli.docx — ჯავრისაგან ავადა ვარ: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ალილო ღამეს: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ბარათი: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ბელადს: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — გალაკტიონს: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — დაბრუნებული დარები: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — დარდი ჩემს თავზე მუდამი: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — დოღში სწორებთან: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ლეკის ქალი: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — სოფელში: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ქალ-ვაჟიანი: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ქორწილი ჩვენ სოფელში: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ღამე გომბორზე: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ღამე ჩემს სოფელში: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ჩემი გზა ვრცელი: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ცხოვრების გზაზე: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ძველი რვეულიდან: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mosashvili_17_leqsi_gaertianebuli.docx — ძველი რვეულიდან: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mtibelashvili_3_leqsi_gaertianebuli.docx — *** (მოიდა ლეკის მთხრობელი...): Unknown death year or outside requested year-71 cutoff
+- Ilo_Mtibelashvili_3_leqsi_gaertianebuli.docx — სიცოცხლევ, ტანჯვის ნაჭოფო...: Unknown death year or outside requested year-71 cutoff
+- Ilo_Mtibelashvili_3_leqsi_gaertianebuli.docx — სიცოცხლეს ადნობს, მკერდს ანგრევს...: Unknown death year or outside requested year-71 cutoff
+- Ioane_Damaskeli_753_3_Verified_Georgian_Troparia.docx — No trusted Heading1/PoemTitle poem boundaries
+- Ioane_Minchkhi_X_Century_2_Complete_Georgian_Hymns_49_Stanzas.docx — No trusted Heading1/PoemTitle poem boundaries
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — აბდულმესიანი: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა I: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა III: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა IV: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა IX: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა V: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა VI: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა VII: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობა VIII: Unknown death year or outside requested year-71 cutoff
+- Ioane_Shavteli_10_leqsi_gaertianebuli.docx — გალობანი ვარძიისა ღმრთისმშობლისანი: Unknown death year or outside requested year-71 cutoff
+- Ioane_Zosime_X_Century_2_Complete_Georgian_Poetic_Works.docx — 01   ქებაჲ და დიდებაჲ ქართულისა ენისაჲ: Unknown death year or outside requested year-71 cutoff
+- Ioane_Zosime_X_Century_2_Complete_Georgian_Poetic_Works.docx — 02   გუნდნი იგი ზეცისანი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ალბომში: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ამაო სურვილი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — აღარც რწმენა და აღარც სასოება: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ბაღში: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — გამოხმობა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — გულდაწყვეტით ცაზედ ვეძებ: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ვითა ბრწყინვალე მზისა ამოსვლით: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — თუ გინდ ასტყდეს ქარიშხალი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — კუდ-ქიცინა ჩემსა ცუგოს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — მე ქართველი ვარ!: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — მოგილოცავთ ახალს წელსა!: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ნუ ჰკარგავ იმედს!: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — რას გვარგებს შენი იგავნი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — როდესაც გული კვნესას დამიწყებს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ს. მესხის გარდაცვალებაზედ: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — სავსე ფიალით, გულის ტრფიალით: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — სატრფოსადმი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — საღამოს სურათი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — სიმღერა მთესველისა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — სინიდისი, სიმართლის ტაძარია: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ტურფა ვარდად, დაუმჭკნარად: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — უანგარო სიყვარული: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ღამეა, სატრფოვ, მარტო ვარ: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — შენ სტირი და ღაწვებზედა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — შენა სტიროდი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — ჩემი სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Bakradze_29_leqsi_gaertianebuli.docx — წაღმა-უკუღმა აბრუნებს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — არქეოლოგები: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — არქეოლოგები: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ახალ მელექსეს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ახალ წლის მილოცვა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ახსნა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ბედის წყარო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ბედის წყარო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — გამოცანა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — გლეხის პასუხი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — დარიგება: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — დატვირთულ მუშას: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ენა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ზღაპარი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — თამარ დედოფლის ლექსი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — თხოვნა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — კალამს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — მიბაძვა დავით გურამიშვილისა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — მკათათვე: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — მკათათვე: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — მუშის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — მშობლებს სალამი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — რეალური საარქივო ფოტო-წყაროებით: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — სიმღერა ჩუქურთმის მჭრელისა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — სისაწყლე: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — უწინდელი ამბავი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ქართველ ქალებს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჩემი ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჩემი ტურფა საყვარელი...: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჩვენი დრო: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჩვენი ივერი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — წუთისოფელში ცხოვრება: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ხუთი სწავლა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჯეჯილი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx — ჯეჯილი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — და იმედები მიღორძინდება: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — დილა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — თავად რაფიელ ერისთავს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ილია ჭავჭავაძეს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ილია ჭავჭავაძეს     1896: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — მთვარეს: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — მოხუცი ნინიკა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — ტექსტის წყარო  ვიკიწყარო — სრული ტექსტი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Jughashvili_Soselo_14_leqsi_gaertianebuli.docx — შხამით აღსავსე ფიალა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Mchedlishvili_2_leqsi_gaertianebuli.docx — არ დაგვივიწყოთ (1921): Unknown death year or outside requested year-71 cutoff
+- Ioseb_Mchedlishvili_2_leqsi_gaertianebuli.docx — ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Tbileli_4_leqsi_gaertianebuli.docx — I. სიბრძნის სახლი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Tbileli_4_leqsi_gaertianebuli.docx — II. „დიდმოურავიანი“ — პროლოგი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Tbileli_4_leqsi_gaertianebuli.docx — III. „დიდმოურავიანი“ — კარი პირველი: Unknown death year or outside requested year-71 cutoff
+- Ioseb_Tbileli_4_leqsi_gaertianebuli.docx — ტექსტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ადამიანი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ადამიანი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ამონაკვნესი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ამონაკვნესი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ახალი წელი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გავჩუმდე?!: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გავჩუმდე?!: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გაზაფხულის პირი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გამომშვიდობება გადასახლებისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გამომშვიდობება გადასახლებისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — განთიადი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — განთიადი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — გლეხის ფიქრები: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — დღიურს: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ზამთრის პირი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ზამთრის პირი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — თვით ჩემი მუზაც ვეღარ იცლის, რომ...: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — თოვლაობა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ლამაზმა ქალმა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მეგობრებს: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მეზვრის ღიღინი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მეზვრის ღიღინი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მეტეხის ციხე: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მეტეხის ციხე: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მოღლილს: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მუზა და მუშა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მუშა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მჭედელი პეტრე: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მხოლოდ ნაღველი სამუდამოა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — მხოლოდ ნაღველი სამუდამოა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — პირსისიხლიანო ყორანო: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — რა ვიტაძარო?: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — რას შესცქერ, ძმაო: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — რას შესცქერ, ძმაო...: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სიმღერა ასოთამწყობისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სიმღერა ტუსაღისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სკოლისაკენ ჰერი, ჰერი!: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სრული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — სრული ქართული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ტექსტური წყაროები: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — უკანასკნელი დღე სიკვდილ მისჯილისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — უკანასკნელი დღე სიკვდილით მისჯილისა: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ურმული: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ქარიშხალი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ქარიშხალი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ყორნის ბრალია: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩამოწყვეტილი ფოთოლი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩონგურზე: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩონგურზე: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩონგურს: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩონგურს: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩურჩხელების ჩხუბი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ჩურჩხელების ჩხუბი: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ციხეში: Unknown death year or outside requested year-71 cutoff
+- Irodion_Evdoshvili_60_leqsi_gaertianebuli.docx — ციხეში: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ბაყაყი და ხარი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ბუ და ვირი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ბუზი და ლომი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გამვლელები და ძაღლები: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გედი, კალმახი და კიბო: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გველი და კრავი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გლეხი და გველი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გლეხი და ცხვარი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გუგული და მამალი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — გულკეთილი მელა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — დათვის წვეულება: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — დიდებული: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ვირი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ვირი და ბულბული: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — თაგვი და ვირთხა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — თავადი და ბრძენი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — კაპარჭინა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — კატა და ბულბული: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — კვარტეტი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — კნუტის კნუტი და შოშია: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — კურდღელი ნადირობაში: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ლომი და თაგვი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მათხოვარი და ბედი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მაიმუნი და სათვალე: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მამალი და მარგალიტი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მგელი და კრავი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მგელი და მისი ლეკვი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მელა და ვირი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მელა და მაჩვი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მელა და ყურძენი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მეფუტკრე დათვი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მომდურავი ბაყაყი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მწყემსი და კოღო: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — მწყერი და მტრედი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ორბი და გუგული: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ორი ძაღლი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ორი ჭკუა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — პეპელა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — სარკე და მაიმუნი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — სვია: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — სპილო და ფინია: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ფესვები და ფოთლები: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ქვაბი და ქოთანი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ღორი მუხის ქვეშ: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ყვავი და მელა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ყმაწვილი და ლანდი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — შევარდენი და მატლი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — შოშია: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ცეცხლი და ეწერი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ძაღლი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ძუნწი და დედალი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ჭრიჭინა და ჭიანჭველა: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ხარი და ძაღლი: Unknown death year or outside requested year-71 cutoff
+- Ivan_Krylov_54_leqsi_gaertianebuli.docx — ხურო მელია: Unknown death year or outside requested year-71 cutoff
+- Ivane_Ivi_Kipiani_3_leqsi_gaertianebuli.docx — ანაზდეულად: Unknown death year or outside requested year-71 cutoff
+- Ivane_Ivi_Kipiani_3_leqsi_gaertianebuli.docx — ზამთარი: Unknown death year or outside requested year-71 cutoff
+- Ivane_Ivi_Kipiani_3_leqsi_gaertianebuli.docx — სხვა საქართველო სად არი!: Unknown death year or outside requested year-71 cutoff
+- Ivane_Kereselidze_1892_3_Verified_Full_Georgian_Poems.docx — 01   სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Ivane_Kereselidze_1892_3_Verified_Full_Georgian_Poems.docx — 02   ვ... გ... ისას: Unknown death year or outside requested year-71 cutoff
+- Ivane_Kereselidze_1892_3_Verified_Full_Georgian_Poems.docx — 03   ერთია კაცი ბუნებისათვის: Unknown death year or outside requested year-71 cutoff
+- Johann_Wolfgang_Goethe_3_leqsi_gaertianebuli.docx — მთანი მაღალნი: Unknown death year or outside requested year-71 cutoff
+- Johann_Wolfgang_Goethe_3_leqsi_gaertianebuli.docx — მთანი მაღალნი: Unknown death year or outside requested year-71 cutoff
+- Johann_Wolfgang_Goethe_3_leqsi_gaertianebuli.docx — მთანი მაღალნი: Unknown death year or outside requested year-71 cutoff
+- Kato_Mikeladze_1878-1942_Poem.docx — უსათაურო ექსპრომტი (1938): Names and identity need review
+- Ketevan_Batonishvili_1764-1840_Hoi_Vitar_Vstqva_Verified_Full_Poem.docx — No trusted Heading1/PoemTitle poem boundaries
+- Kikna_Pshavela_1889-1916_2_Georgian_Poems.docx — 1. შავი მონასტერი: Names and identity need review
+- Kikna_Pshavela_1889-1916_2_Georgian_Poems.docx — 2. უკანასკნელი ლექსი: Names and identity need review
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — Panta rei: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ამირანი: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ახალგაზრდა პოეტებს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ახალგაზრდობას: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — გამიშრნენ ცრემლები...: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — გაჰქრა კვალი!: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — გაჰქრა კვალი!: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — დეციმა: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — თამარ მეფეს, თამარ წმინდას, თამარ მშვენიერს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — იცი, რა?: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — იცი, რა?: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — მარადი ცეცხლი ვარ მე...: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — მაროს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — მაროს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — რომანსერო: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — რომანსი: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — სამება: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ღმერთები: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ჩასწყდა სიმი: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ჩემს ვაჟს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ჩემს ვაჟს: Unknown death year or outside requested year-71 cutoff
+- Kote_Makashvili_22_leqsi_gaertianebuli.docx — ჯამბაზი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ა. ვ.-ს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — აბასთუმანი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — აბასთუმანში პატარა გალია: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ალბომიდან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ამ ხეივანში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ამ ხეივანში ის ძალზე ხშირად: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ანდერძი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ანიკო ვაჩნაძეს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — არ ვიცი, ასე რამ შემაყვარა!: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ასპინძა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ბაბუაჩემი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ბარდნალა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ბარდნალა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გაიფიქრებ და გაგიხარდება: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გაიფიქრებ და გაგიხარდება: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გალაკტიონს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გზაში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გთხოვ არ გაიგოთ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გიმზერ და მჯერა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გიმზერ და მჯერა, რომ ქართველობა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გულბაათ ჭავჭავაძე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — გურამიშვილის ჩივილი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — დასვენების დღე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ვაჟა-ფშაველას ნაამბობი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ვერიკო ანჯაფარიძეს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ვიდრე სიკვდილი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ვიდრე სიკვდილი გამახვევდეს ბნელ მოსასხამში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ზევით ცა მხურავს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — თქვენ გეუბნებით, ძმებო მგოსნებო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ილიასადმი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — იმ სილამაზეს წარსულს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — იმ სილამაზის წარსულს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — კალმახები სასოფლო-სამეურნეო გამოფენაზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — კაფე რიონის პირად: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — კაფე რიონის პირად: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — კრწანისის ყაყაჩოები: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ლეჩხუმური შემოდგომის სურათები: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ლხინი კახელებთან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ლხინი კახელებთან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — მანანა ორბელიანის სურათზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — მე მიყვარს, როცა ყანაში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — მე მიყვარს, როცა ყანაში გახვალ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ნადირობის შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ნაკაშურის წისქვილები: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ნიკოლოზ ბარათაშვილს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ნუ მათქმევინებ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ნუ მათქმევინებ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ოთხი უსათაურო — I: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ოთხი უსათაურო — II: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ოთხი უსათაურო — III: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ოთხი უსათაურო — IV: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ორი საახალწლო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — პაპიჩემის ლექსებიდან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — პირველი მჭედლები: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — რეალური საარქივო პორტრეტები: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — როგორ არ მინდა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — როგორ არ მინდა, ძლიერო სენო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — რუსთველის პროსპექტზე სიარული: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — რუსთველის პროსპექტზე სიარული: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — რუსთველის პროსპექტი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — რუსთველის სამარე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სალაღობო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სალაღობო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სარწყული: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სასაფლაო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — საქართველო იყო მათი საოცნებო სახელი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — საქართველოში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — საქართველოში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სიზმარი (ბალადა ვანო სარაჯიშვილზე): Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სიზმრადნახული: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სოფლისაკენ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სპარსელ ასულს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სპარსელ ასულს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — სუმბული: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ტერენტი გრანელს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — უცნობი პოეტის რვეულიდან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ფიროსმანის დუქანი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ფიროსმანის დუქანი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ფიროსმანის მეგობრებთან: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ფშავური ბალადა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქართველ ცხენოსანს: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქართველი ოქროსმაძიებლების სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქართლის გზაზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქართლის გზაზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქართული ენა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ქარო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ყაყაჩო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — შევჩენკოს სამშობლოში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — შემოდგომა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ჩემი სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ჩემი ქვეყნის ოქროყანავ: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ცაგერის ბაზრობა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ციხის სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ცხრა ძმა ხერხეულიძე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ძველი და ახალი ქუთაისი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ძველი დღისათვის: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ძველი დღისათვის: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — წარწერა ერთი სამარის ქვისა: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — წარწერა სურათზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — წარწერა წიგნზე: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — წვიმაში: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — წისქვილი: Unknown death year or outside requested year-71 cutoff
+- Lado_Asatiani_103_leqsi_gaertianebuli.docx — ხალხური: Unknown death year or outside requested year-71 cutoff
+- Lado_Machavariani_3_leqsi_gaertianebuli.docx — სონეტი: Unknown death year or outside requested year-71 cutoff
+- Lado_Machavariani_3_leqsi_gaertianebuli.docx — ტრიოლეტი: Unknown death year or outside requested year-71 cutoff
+- Lado_Machavariani_3_leqsi_gaertianebuli.docx — ქუთაისი: Unknown death year or outside requested year-71 cutoff
+- Lameqi_Galoba_Dabadeba_4_23-24_Dzvelkartuli.docx — შურისძიების გალობა: Unknown death year or outside requested year-71 cutoff
+- Mamia_Gurieli_4_leqsi_gaertianebuli.docx — ადამიანი: Unknown death year or outside requested year-71 cutoff
+- Mamia_Gurieli_4_leqsi_gaertianebuli.docx — ადამიანი: Unknown death year or outside requested year-71 cutoff
+- Mamia_Gurieli_4_leqsi_gaertianebuli.docx — კითხვა: Unknown death year or outside requested year-71 cutoff
+- Mamia_Gurieli_4_leqsi_gaertianebuli.docx — ჩემს შვილს კახაბერს: Unknown death year or outside requested year-71 cutoff
+- Mariam_Batonishvili_1755-1829_3_Verified_Complete_Georgian_Poems.docx — No trusted Heading1/PoemTitle poem boundaries
+- Meliton_Gobechia_1_leqsi_gaertianebuli.docx — ვიქტორ ჰიუგოს სახლ-მუზეუმში: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ავი სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — არც წვერს მოვიპარსავ ..: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ბუნება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — დედას: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — დედის სიკვდილზედ: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — დროთ გაიარეს: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ვედრება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ვედრება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ზმანება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ზმანება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — იესო ქრისტესათვის: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — იმედი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — იმედი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ლაშარის ჯვარი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ლექსი ალექსი მისრიაშვილზედ: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ლექსო ამოგთქომ: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ლექსო, ამოგთქომ, ოხერო: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — მთაზე… მაღალზე: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — მიწისგანა ვარ შობილი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — მოვქუჩდეთ დედაქალაქსა: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — რეალური პორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — როდისღა უნდა გათენდეს ..: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — როსნამდის?!: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — საოხუნჯო: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — სატრფიალო: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — საღამოს მოგონება: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — სიკვდილს მოველი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — სურათი ახალ ქრისტესი: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ფიქრები ცივ-გომბორის მთაზედ: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ფიქრნო ოხერნო!: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ქართველნო ქალნო: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ქაქუცა ჩოლოყაშვილს: Unknown death year or outside requested year-71 cutoff
+- Mikha_Khelashvili_33_leqsi_gaertianebuli.docx — ღმერთო: Unknown death year or outside requested year-71 cutoff
+- Mikhail_Lermontov_5_leqsi_gaertianebuli.docx — სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Mikhail_Lermontov_5_leqsi_gaertianebuli.docx — ციცაბი კლდე: Unknown death year or outside requested year-71 cutoff
+- Mikhail_Lermontov_5_leqsi_gaertianebuli.docx — ციცაბი კლდე: Unknown death year or outside requested year-71 cutoff
+- Mikhail_Lermontov_5_leqsi_gaertianebuli.docx — წინასწარმეტყველი: Unknown death year or outside requested year-71 cutoff
+- Mikhail_Lermontov_5_leqsi_gaertianebuli.docx — წინასწარმეტყველი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — არ უხდებოდა ვაჟის ხალათი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ასე წავიდა ღამე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ახლაც, შუა ღამეში, შენი ნახვა მომინდა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — აჰა, უცქირე ცა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — აჰა, უცქირე ცა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ბეღურული გული: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — გალაკტიონ ტაბიძეს: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — განშორება: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — გმირობას მისას: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დადგება მხრებთან: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დადგება მხრებთან..: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დაითენთა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დამაცადე, ნატყვიარში: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დამიწდეს გული: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დამშვიდება: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დასაწვავი კალმახი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დაღლილი ფრინველი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დედამიწა შეიმოსა თეთრი სამოსელით: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — დედას: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ერთი ღამე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ეს იყო წელი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ექსპრომტი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — თვით-გამართლება: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — თოვლი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — თოვლი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — თქვენ ღვინოს ნუ სვამთ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ისევ გზაში ვარ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — იქ, სადაც სხვები ქვებს დაემსგავსნენ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — იყოს ეს ლექსი უკანასკნელი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ლეგენდა ციხეზე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ლექსი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მათე ზალკას: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მასკარადი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მასკარადი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მახსოვს, ჭიუხში...: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მე არ ვარ გმირი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მე ეს გრიგალი ვერ წამაქცევდა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მე თქვენ გიგონებთ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მე მინდოდა იავნანა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მე მხოლოდ მახსოვს: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მეგობარ პოეტს (გ. ძ-ს): Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მელოდე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მთაწმინდიდან სმოლენსკამდე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მოხუცი მიამბობდა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — მწყემსის მუქარა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ნაგვიანევი სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ნუ მწერ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ო, მაპატიეთ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ოი, ბავშვობის დღეები: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — როგორც იფნები: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — როგორც იფნები..: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — როგორც ყოველთვის: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — სადგურზე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — საუბრისას: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — საღამონი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — სახეში გვათოვს: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — სურათი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — სუსტი ზარები: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — სხივების ქრობა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ფანდური: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ფოთოლი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ქართლის მიწავ, უტკბილესო: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ქარიანი ღამე: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — შენ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — შენს შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — შენს შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — შეხვედრა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — შეხვედრისას ქარი ჰქროდა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ჩემი ლექსები: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ჩემს მიწურ ქოხში: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ჩემს მიწურ ქოხში: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ჩვენ განვშორდებით: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ცას შეასწორებს უცნობი ხელი: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ცხრაკარა: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ძმათა საფლავთან: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ჭიამაია: Unknown death year or outside requested year-71 cutoff
+- Mirza_Gelovani_77_leqsi_gaertianebuli.docx — ხევსურული ნანა: Unknown death year or outside requested year-71 cutoff
+- Mose_4_Ancient_Georgian_Poetic_Texts.docx — No trusted Heading1/PoemTitle poem boundaries
+- Niko_Lomouri_2_leqsi_gaertianebuli.docx — ვედრება პატარა გლეხისა: Unknown death year or outside requested year-71 cutoff
+- Niko_Lomouri_2_leqsi_gaertianebuli.docx — ყინვა და პატარა მოწაფე: Unknown death year or outside requested year-71 cutoff
+- Nikolay_Nekrasov_2_leqsi_gaertianebuli.docx — ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Nikolay_Nekrasov_2_leqsi_gaertianebuli.docx — სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ატორტმანებული სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ატორტმანებული სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — გაზაფხულის შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — გამოთხოვება: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — განწირული სტრიქონები: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — გრიგოლ რობაქიძეს, პაოლო იაშვილს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — გული: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — გქონდა სამშობლო საყვარელი და - მიატოვე: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — დეკემბრის აგონია: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — დეკემბრის აგონია: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — დღეს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ვითვლი კბილებს ჩაცვენილს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ვის უნახავს სამშობლო საქართველოში: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ვის უნახავს სამშობლო საქართველოში: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — თვალები მტვერში: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — თვალები მტვერში: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — მე ავაშენე სიყვარულის უცხო ტაძარი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — მე ავაშენე სიყვარულის უცხო ტაძარი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — მოგონება: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — რეალური ფოტოებისა და პორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — როგორც ეპიტაფია: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — სამშობლოს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — სამშობლოს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — საქართველოს მზიან სერებზე: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — საქართველოს მზიან სერებზე: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — სიყვარულს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — სიყვარულს: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — სონეტი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ტექსტების წყარო: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — უეცრად გამოღვიძება: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — უცხო ასული: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — უცხო ასული: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ფანტასტიკური ქორწინება: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ფანტასტიკური ქორწინება: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ქვრივ ოთახებში მაშინებს ღამე …: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ღრუბლიანი დღე: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — შავი ვარსკვლავი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — შავი ვარსკვლავი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ჩემი მწევრები: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ჩემი მწევრები: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ჩვენ — ცისფერი ყანწები: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ჩიბის: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ძველი ლირიკა: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — წაგებული ბიოგრაფია: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — წაგებული ბიოგრაფია: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — წითელი გველი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — წმინდანიანი: Unknown death year or outside requested year-71 cutoff
+- Nikolo_Mitsishvili_48_leqsi_gaertianebuli.docx — ჰაჯი მურატის მოჭრილი თავი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — (კნიაზს მ... კ... ძეს ბარატაევს): Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ...ნა ფორტეპიანოზედ მომღერალი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — არ უკიჟინო, სატრფოო, შენსა მგოსანსა გულის-თქმა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — აღმოხდა მნათი აღმოსავალს, მზეებრ ცხოველი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ბულბული ვარდზედ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — დამქროლა ქარმან სასტიკმან, თან წარმიტანა ყვავილი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — დამქროლა ქარმან სასტიკმან, თან წარმიტანა ყვავილი...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ვლოცავ დღეს ჩემის გაჩენის: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ვპოვე ტაძარი შესაფარი, უდაბნოდ მდგარი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ვპოვე ტაძარი შესაფარი, უდაბნოდ მდგარი...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — თავადის ჭ...ძის ასულს, ეკ...ნას: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — თავადის ჭ...ძის ასულს, ეკ...ნას: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ივანე (ივი) ყიფიანი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — კნიაზ ბარათაევის აზარფეშაზედ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მადლი შენს გამჩენს, ლამაზო, ქალო შავ-თვალებიანო: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მადლი შენს გამჩენს, ლამაზო, ქალო შავ-თვალებიანო...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მერანი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მიყვარს თვალები მიბნედილები: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მიყვარს თვალები მიბნედილები...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მწირი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მწირი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — მწირი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ნა ფორტეპიანოზედ მომღერალი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ნაპოლეონ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ომი საქართველოს თავად-აზნაურ-გლეხთა პირისპირ დაღისტნისა და ჩეჩნელთა, წელსა 1844-ს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — პორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — რად ჰყვედრი კაცსა, ბანოვანო, პირუმტკიცობას?: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — როს ბედნიერ ვარ შენთან ყოფნითა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — როს ბედნიერ ვარ შენთან ყოფნითა...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სატრფოვ, მახსოვს თვალნი შენნი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სატრფოვ, მახსოვს თვალნი შენნი...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — საფლავი მეფის ირაკლისა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — საყურე: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — საყურე: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სული ობოლი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სული ობოლი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სულო ბოროტო, ვინ მოგიხმო ჩემად წინამძღვრად: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სულო ბოროტო, ვინ მოგიხმო ჩემად წინამძღვრად...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სუმბული: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სუმბული: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სუმბული: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სუმბული და მწირი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — სუმბული და მწირი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ფიქრნი მტკვრის პირას: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ქეთევან: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ღამე ყაბახზედ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — შევიშრობ ცრემლსა, ჭირთ მანელებელს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — შევიშრობთ ცრემლსა, ჭირთ მანელებელს...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — შემოღამება მთაწმიდაზედ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — შენნი დალალნი ყრილობენ გველად: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — შენნი დალალნი ყრილობენ გველად...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩემთ მეგობართ: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩემი ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩემი ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩემს ვარსკვლავს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩემს ვარსკვლავს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩვილი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩვილი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩინარი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩონგურს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ჩონგურს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ცისა ფერს, ლურჯსა ფერს: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ცისა ფერს, ლურჯსა ფერს...: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ძია გ...სთან: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ძია გ...სთან: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx — ხმა იდუმალი: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Shengelaia_5_leqsi_gaertianebuli.docx — ბიმურზოლა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Shengelaia_5_leqsi_gaertianebuli.docx — გაგრძელება: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Shengelaia_5_leqsi_gaertianebuli.docx — მზის ჩასვლა: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Shengelaia_5_leqsi_gaertianebuli.docx — მონადირე: Unknown death year or outside requested year-71 cutoff
+- Nikoloz_Shengelaia_5_leqsi_gaertianebuli.docx — ნეგატივი: Unknown death year or outside requested year-71 cutoff
+- Nino_Abashidze_Orbeliani_3_leqsi_gaertianebuli.docx — გაწყდა სიმი ჩემი ჩანგის ჟღერისა: Unknown death year or outside requested year-71 cutoff
+- Nino_Abashidze_Orbeliani_3_leqsi_gaertianebuli.docx — მთვარეს: Unknown death year or outside requested year-71 cutoff
+- Nino_Abashidze_Orbeliani_3_leqsi_gaertianebuli.docx — მხედართა გასაცილებლად: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — ბოგანო: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — გედის ყივილი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — დაუმთავრებელი ლექსი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — დიდება: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — ვინ მკითხულობს: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — იმღერე, მუზავ, გევედრები, კიდევ იმღერე: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — ლოთი მგოსანი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — მე მოველ და მოვიტანე სიმღერების კონა: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — მჭედელი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — შავი მონასტერი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — შრომის ფსალმუნი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — შრომის ჰანგი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — ცირას ცრემლი: Unknown death year or outside requested year-71 cutoff
+- Noe_Chkhikvadze_14_leqsi_gaertianebuli.docx — №-ს: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — |  რობაი: Unknown death year or outside requested year-71 cutoff
+- Omar_Khayyam_52_leqsi_gaertianebuli.docx — ათი რუბაი: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — ახალი წელი: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — ბებია და მისი შვილიშვილები: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — ილია ჭავჭავაძეს: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — მკერავი გოგუცუნების სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — მძინარე დედა: Unknown death year or outside requested year-71 cutoff
+- Parmen_Tsakheli_6_leqsi_gaertianebuli.docx — ჩემს შვილს თამარს: Unknown death year or outside requested year-71 cutoff
+- Paul_Verlaine_1_leqsi_gaertianebuli.docx — განთიადის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Pavle_Nozadze_1906-1937_2_Verified_Georgian_Poems.docx — 1. დადა და ქინძისთავი: Names and identity need review
+- Pavle_Nozadze_1906-1937_2_Verified_Georgian_Poems.docx — 2. მელანხოლია მეცამეტეჯერ: Names and identity need review
+- Pierre_Jean_de_Beranger_1780-1857_Georgian_Translation.docx — განდეგილი: Names and identity need review
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — Memento Mori: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — Momento mori: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ავტოპორტრეტი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — გული: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — გული: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — დამქვრალი სანთლები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — დამქვრალი სანთლები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — დატეხილი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — დატეხილი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ელამი სარკე: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ელამი სარკე: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ვირები მარხილში: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ვირები მარხილში: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ვირის ნალი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მანიფესტი ვირებს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მანიფესტი ვირებს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მარო მაყაშვილს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მარო მაყაშვილს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მდაბიო: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მესტები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — მესტები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ონინ: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — რევმაი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — რევმაჲ: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — რევმაჲ: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სასაფლაო და ყვავები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — საფირონის ნატეხები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — საფირონის ნატეხები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სევდის Фარმანდი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სევდის ფარმანდი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სევდის ფარმანდი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სონეტი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სონეტი მამია ფაზელს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სონეტი მამია ფაზელს: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სოფელში აღდგომას: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — სოფელში აღდგომას: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ტრიოლეტი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ღაზო–სონეტი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ყველას ვემდური!: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ყვითელი სტრიქონები: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ჩემი ბავშვობა სოფელში: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ჩემი ბავშვობა სოფელში: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ჩოჩორი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ჩოჩორი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — წარსული სიყვარული, ავადმყოფობა და გარდაუვალი დასასრული დიდ ემოციურ რკალს ქმნის; რთული, მაგრამ ძლიერი მასალაა …: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — წერილი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — წერილი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ხავერდის ქალი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ხავერდის ქალი: Unknown death year or outside requested year-71 cutoff
+- Razden_Gvetadze_50_leqsi_gaertianebuli.docx — ხარბ მუხამბაზებს,: Unknown death year or outside requested year-71 cutoff
+- Sapo_Mgeladze_27_leqsi_gaertianebuli.docx — No trusted Heading1/PoemTitle poem boundaries
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — ბაღი ბულბულით ავსილა: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — გიხდება ზარი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — დამეხსენი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — დამეხსენი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — დამიჯერე: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — ზოგ-ზოგი კაცი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — ზღვას ვით გააშრობს ვარსკვლავის სხივი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — მეზობელზედ რა კაცს თვალი უჭირავს: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — მოდი საყვარელო: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — მტკვარო ამღვრეულო, არაზიანო: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — რა ზარბაბი: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — სამართალი მიყავ: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — სამოთხიდან გამოსული ვარდი ხარ: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — საყვარლის ბაღშია: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — შე საწყალო, ჩემო თავო, რა იქენ: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — შუაღამის ვარსკვლავივით: Unknown death year or outside requested year-71 cutoff
+- Sayat_Nova_17_leqsi_gaertianebuli.docx — ხარ ტურფა: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — მე და არწივა: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — ნახვამდის: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — რიონი: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — სამშობლო: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — სამშობლოსადმი: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — საყვედური ჩემს საათს: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — სიყვარულის შემოპარვა: Unknown death year or outside requested year-71 cutoff
+- Severian_Isiani_8_leqsi_gaertianebuli.docx — ჩემს ლურჯას: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — გმირი რაინდი როლანდი: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — გღვიძავს, თუ დაგიძინია: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ვინც სხვა მისცა თავის საზრდო: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ვინც ცბიერსა მელასა: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ვისაც კი თავში უჭყავის: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — თუ კაცი თავს არას დასდევს: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — თუნდა იყოს მეძებარი: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ის ბატონი, ვინც გირჩია: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — მამას ღარიბსა, ღატაკსა: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — მაშინ იმათ ატირებდა: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — რაც რამა გაქვს, სჯობს, რომ იმას ჰფარვიდე: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — როს მღვდელი ლოცვის მაგიერ: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — სონეტი 18: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ფლიდი ბრძენი სარფისათვის მსახურებს: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — ჩიტსა, გუგულის მზრდელსაო: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — წელს ხუმარებს ლილახანა წაუხდათ: Unknown death year or outside requested year-71 cutoff
+- Shakespeare_17_leqsi_gaertianebuli.docx — წმინდა ვიტოლდმა ღელე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ალბომში ლაურას: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ანტიანაკრეონტი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — გესმის ხმა დაირისა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — გესმის ხმა დაირისა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — დამოწმებანი:: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვ.(ერიკო) ა.(ნჯაფარიძეს): Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვ.(ერიკო) ა.(ნჯაფარიძეს): Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვ.ფ: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვ.ფ.: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვერიკოს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ვერიკოს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — კოტე აფხაზის სიკვდილზე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — კოტე აფხაზის სიკვდილზე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მამულს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მანანა ორბელიანი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მანანა ორბელიანი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მიყვარდა თქვენი შლეიფი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მიყვარდა თქვენი შლეიფი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — მშვიდობით, მწვანე კიკეთო: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ნ. ამირეჯიბის ასულს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ნ. ამირეჯიბის ასულს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — სახე დამინაოჭდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — სახე დამინაოჭდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — სახე დამინაოჭდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ჰაზალი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Amirejibi_26_leqsi_gaertianebuli.docx — ჰაზალი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — Ego vi amo: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ავტოპორტრეტი პროფილში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — აპოკალიპსის ცხენები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — არტემიდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — არტემიდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — აღდგომის ტრიოლეტი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ბოდლერის ოფორტი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — გამოთხოვება სულთან ავადმყოფ სხეულის: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — გამოცემის შესახებ: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — გედის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — გიჟი და ბაყაყები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — დარდი ვაგზლების: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — დიფირამბი ჰეტერას: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — დუელი ქვეყანასთან: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ედგარ პოეს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ერანის სარკეში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ერთი დღე ტყეში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ეს როდის იყო: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ექსპრომტი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ვარდი შენ და ია მე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ვერდის: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ინფანტას მთვარეულს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — კარმელის გზაზე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ლოცვა ხანჯლებით: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მარტოობა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მასკები კარნავალში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მეფის ქალნი ტრაურში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მეფის ქალნი ტრაურში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მთაწმინდას: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მთვრალი თვალები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — მკვლელობა სონეტში: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ნემეზიდა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — პოლ ვერლენს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სალარნაკო მელოდია: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სანბენიტო: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სანბენიტო: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სემირამიდას ბაღი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სემირამიდის ბაღი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სიყვარული სონეტს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სონეტი მუნასიბად სანთიობასთან: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სონეტი ნინოს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სულიკოს!: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — სულის ლეგენდა!: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — უხილავს: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ფეერიული ქუჩები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ფირუზისფერი აბაჟურით ჩაქრა შანდალი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ქარაგმები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ქუთაისი-მკვდარი ბრიუგე: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ყვითელი მესსა: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — შენი თვალები: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — შეხერეზადეს ზღაპარი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ხავერდის ქალი: Unknown death year or outside requested year-71 cutoff
+- Shalva_Karmeli_54_leqsi_gaertianebuli.docx — ჯეირნები პეიზაჟებში: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ახალი წელი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ახალი წელი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ბიჭო, ნუ იჭერ პეპელას: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — გაზაფხულდა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — გაზაფხული — მარტი გავიდა, გათბა დღე: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — გაზაფხული — ყინული დადნა, იღვიძებს: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — დედის სიყვარული: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ვედრება: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ზამთარი და ნიბლია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ზამთარი — ბუნებამ ფერი იცვალა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ზამთარი — თეთრად ქათქათებს მინდორი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — კოწო და კუწო: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — კურდღლის ჩივილი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მამალი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მამალი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მაშინა ვარ ბედნიერი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მერცხალი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მერცხალი (1898, პოემა): Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მერცხალს: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მთხოვარი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მკაში: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — მუხა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ნაბია და წკიპა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ნაბია და წკიპა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ნაკადული: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ობოლი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ოქროს თავთავი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ოჯახის გამხარებელი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — პატარა მკითხველებს: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — პაწია მერცხალი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — პირველი გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — რეალური პორტრეტების წყაროები: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — რთველი — ადე, პირი დაიბანე: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — რთველი — ენკენისთვე გაიწურა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — სალამი ყვავილებს: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — საქართველოა ლამაზი: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — საყვედური: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — სიმღერა მეომრისა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — შავი მელა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — შემოდგომა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — შოშია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — შოშია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩემი დედოფალა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩემი ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩემო ტკბილო საქართველოვ: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩემს ცელქებს: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩიტი და ილა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩიტი და ილა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ჩიტი მზეწვია: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ცელქები: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ციგაობა: Unknown death year or outside requested year-71 cutoff
+- Shio_Mghvimeli_56_leqsi_gaertianebuli.docx — ცხენობანა: Unknown death year or outside requested year-71 cutoff
+- Silovan_Khundadze_4_leqsi_gaertianebuli.docx — გამოცემის შესახებ: Unknown death year or outside requested year-71 cutoff
+- Silovan_Khundadze_4_leqsi_gaertianebuli.docx — დედა და შვილი: Unknown death year or outside requested year-71 cutoff
+- Silovan_Khundadze_4_leqsi_gaertianebuli.docx — მგოსანო, ბედმა ჩვენს ერსა: Unknown death year or outside requested year-71 cutoff
+- Silovan_Khundadze_4_leqsi_gaertianebuli.docx — ნამდვილ გმირს: Unknown death year or outside requested year-71 cutoff
+- Simon_Berezhiani_1942_10_Georgian_Poems.docx — No trusted Heading1/PoemTitle poem boundaries
+- Simon_Gugunava_3_leqsi_gaertianebuli.docx — დედა ენა: Unknown death year or outside requested year-71 cutoff
+- Simon_Gugunava_3_leqsi_gaertianebuli.docx — მომეწყინა ცხოვრებაში: Unknown death year or outside requested year-71 cutoff
+- Simon_Gugunava_3_leqsi_gaertianebuli.docx — მოხუცის ანდერძი: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — ვარდი: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — თექვსმეტი წლის ქალის ალბომში: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — იდინე, წვიმავ, იდინე ღვარად: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — მამულს: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — რისთვის მარტოებ დაღონებული?: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — სოფელს: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — სრული ლექსი: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — უსამართლოა მართლა ბუნება: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — ღამეს უვიან მთიებნი ნაზნი: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — ღრუბელი სცვარავს, ველი სველია: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — შენა გფერობს სპარსთა ქება მაღალიო…: Unknown death year or outside requested year-71 cutoff
+- Solomon_Razmadze_12_leqsi_gaertianebuli.docx — წელსა 1846: Unknown death year or outside requested year-71 cutoff
+- Stephane_Mallarme_1_leqsi_gaertianebuli.docx — გედი: Unknown death year or outside requested year-71 cutoff
+- Sulkhan_Saba_Orbeliani_2_leqsi_gaertianebuli.docx — ანდერძი: Unknown death year or outside requested year-71 cutoff
+- Sulkhan_Saba_Orbeliani_2_leqsi_gaertianebuli.docx — სალექსო ტექსტები: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — არ გზარავს: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — არყი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — გ. წერეთელის გარდაცვალების გამო: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — გამხნევდით: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ელეგია: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ვაი თუ ისევ სოფელმა: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ვაჟკაცის სიკვდილი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ილიას გარდაცვალების გამო: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — მგოსანი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — მუხის ლოდინი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — პატარა მთიელის ნატვრა: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ქეიფი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ქეიფი: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — შორს წამსვლელს ძმას: Unknown death year or outside requested year-71 cutoff
+- Tedo_Razikashvili_16_leqsi_gaertianebuli.docx — ძმასთან მიწერილი: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — გაბაასება ღვინისა და ბაგისა: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — გამოცემისა და ტექსტის შენიშვნები: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — გრემის სასახლეზე: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — თამარის სახე დავით გარეჯას: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მაჯამა — I. მზე ცუდ მაშვრალობს: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მაჯამა — II. შენთვის ხელმან: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მაჯამა — III. მზე უნათლე ჰქმენ: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მაჯამა — V. გაბაასება ღვინისა და ბაგისა: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მაჯამა — VI. მზესა შესწრფა მისგან შუქი: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მზე უნათლე ჰქმენ: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — მზე ცუდ მაშვრალობს: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_I_12_leqsi_gaertianebuli.docx — სოფლის სამდურავი: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — ანბანთქება: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — ბიჟინას სიკვდილზე: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — გაბაასება რუსთველთან: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — თავგადასავალი: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — კიდურწერილობა: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — ქება სრისა: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — ყუმარზედ ზმა ლექსად თქმული: Unknown death year or outside requested year-71 cutoff
+- Teimuraz_Ii_8_leqsi_gaertianebuli.docx — ხილთა ქება: Unknown death year or outside requested year-71 cutoff
+- Tekle_Batonishvili_1_leqsi_gaertianebuli.docx — პასუხი ქეთევან ბატონიშვილს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — 1921 *: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — MARGUERITE: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — MEMENTO MORI: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — SILENTIUM: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ადგილი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აკაკი ანდრიაშვილს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ალბათ მოვა დრო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ალბათ წვიმას ქარიშხალი დაძლევს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ალლიდი ოტტო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამ ფიქრის გარდა კარია ახლო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამ ფიქრის გარდა კარია ახლო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამ ხალხის ქება არ მიხარია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამდენ წამების და გლოვის შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამნაირ ბედზე ვნაღვლობ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ამოდის მთვარე და მაღლა იწევს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ანგელოზი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ ვხედავ ღრუბელს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ მახსოვს გუშინ რა გამიხარდა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ მახსოვს, მაშინ ვის დავუძახე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ მგონი, ჩემში ცეცხლი რომ დაქრეს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ მიგრძვნია ჩემი დედის ძუძუ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ მინდა საგნის დასახელება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არ შემიძლია და მე ავად ვარ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არა ვარ, მინდა გამოცოცხლება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არა მყავს ტოლი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არავინ არის, გული დაობლდა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — არავინ მოდის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ასე თავდება ჩემი ცხოვრება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ასე თეთრია ეს ჩემი ფიქრი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ასე მძიმეა შიში სიკვდილის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ასეთი წყრომა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აქ ყვავილებიც მოიპოვება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აქ წუხელ ღამე იწვა მინაზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აღსარება ქუთაისს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აწეწილი ბედი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა არ ვდარდობ და ვიღიმები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა არ ვდარდობ, გათავდა, მორჩა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ასეა, რა იყო წინათ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ერთია გლოვა და ზარი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ეს ბაღი უფრო წყნარია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ეს გრძნობა უფრო ნელია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ეს ფიქრი შენსკენ არ მოდის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ვიცი, სად ხარ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა მარტო ვარ და მე ვსაუბრობ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა მძიმეა ეს ბედისწერა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა სადღაც შორს ქრიან ქარები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა საღამო ხომ ცისფერია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ღამეა, - სისხლის გაშრობა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ღამეა, თენდება ისევ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა შორიდან ვიგონებ ქუჩებს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლა ჩემს ირგვლივ მეტი ხალხია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლაც ვიგონებ მეგობრის საფლავს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ახლაც მახსოვს ზოზია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — აჰა მგოსნებო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბავშვების ხმაური ავადმყოფობის დროს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბარათი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბარათი ცისკენ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბარათი — მეორე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბაქო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბაღია ამ სილურჯეში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბაღში ელვარებს ეს დღე მზიანი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბაღში ქარია ისევ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბედს გავურბოდი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბლაგოსლოვაკის სასაფლაო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბნელი ბინა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბნელია სივრცე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბორჯომი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ბუნება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გადარჩება? — ექიმებს ეკითხება ზოზია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გავიდა კვირა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაზაფხული — მეორე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაზაფხული — მესამე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაზაფხული — პირველი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაზაფხულის საღამო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაზაფხულის საღამო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გათავდა, მორჩა, მიწაზე ვრჩები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გათენდა, ვაღებ დაკეტილ კარებს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გალაკტიონი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გალაკტიონი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გალაკტიონს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გამგზავრება თბილისიდან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გამოღვიძება გარდაცვალების შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — განშორების ლოდები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — განშორების შემდეგ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გარინდება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გარშემო დგება მზიანი სივრცე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გარშემო ზამთრის თეთრი არეა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გაქრება ისევ სიზმარი ღამის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გემი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გიტარა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გრიგალს მიაქვს ხელები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული დარდისგან დაითენთება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული თბილისისათვის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული ისეა, გული ასეა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული მტკივა და ოცნებას მივსდევ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული მტკივა და ოცნებას მივსდევ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გული ქარისკენ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გულს სევდა ჩრდილავს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გულში დარდია და სულში წვიმა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — გუშინ ცხელოდა, დღეს სიცივეა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — და ეს ველი ქარისგან განადგურდა სრულიად: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — და იყო მეტი გამოცოცხლება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაბრუნება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაბრუნება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაბრუნება სოფელში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაბრუნება ცხოვრებასთან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დადგა ამინდი ცუდი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დადგა სეზონი ყვავილის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დადგება ამინდი ცუდი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დათოვლილი სანთელი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დამაგვიანდა, მორჩა, არ მოვალ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დამწვა საკუთარ ალმა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაო, არ ვიცი რისთვის მებრძვიან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დატანჯულია მართლა პოეტი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დაღონებული და მარად სუსტი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დგას აკაცია, ახლოა ნუშიც: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დგას ღამეების შავი წერტილი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დილა მთაზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დღე მდუმარეა, მე შენ მოგელი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დღეს გუშინდელი ფიქრი დავშალე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — დღეს იმედები ისევ ქრებიან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს გრძნობა უფრო აგიზგიზდება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს დღე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს დღე შორს წავა, ეს დღე მოკვდება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს მთები ისევ დგანან მეფურად: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს ოცნება სარკესავით ელავს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ეს ფიქრები ქრიან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ვარსებობ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ვედრება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ვედრება უფალთან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ვიგონებ ალერსს და დღეებს განვლილს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ზამთრის არია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ზამთრის მოახლოება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ზარები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — თვალები ისევ ენთება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — თოვლი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — იდუმალი ქალი ლენორა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ირას: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — კვირის ნისლები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ლენორას: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ლექსი თოვლზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ლოდინი ბედის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ლოცვა გაფრენისათვის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მარადისობის ლაჟვარდები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მგლოვიარე სერაფიმები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მდუმარება მთელ სამყაროს იცავს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მე ცას მივმართავ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მთვარე დღის სამ საათზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მთვარე ფანჯარასთან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მთვარე ფოთლებიდან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მთვარე ციხიდან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მთვარე, მე და მატარებელი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მივალ, სხვა დღეა, გულს ამოვიტან: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მონოლოგი უდაბნოს ყვავილზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მოსამსახურე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მოსჩანს ბაღში ყვავილები ცოტა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მოწმეა რბევის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მწუხარე მელოდია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — მწყურია ღამე და მოსვენება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ნავთლუღი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — პოეზია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — პოეტი არის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სადღაც შორს, ნაპრალს ნისლი ეწვია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სამშობლოს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — საქართველო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სიმარტოვე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სიცოცხლე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სონეტი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — სოფელი მოგონებებში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ტერენტი გრანელის რეალური ფოტოები — საარქივო წყაროები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — უკვე გაყვითლდა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — უმანკო ცრემლი დამეცა გულზე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ფერისცვალება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქალი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქალი მატარებელში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქალის აგონია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქარები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქართველ ახალგაზრდობას: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ქარში ერია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ღამე ვაკეში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ღამე თვალებში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ღამეა, ქარი, ჩემი ოცნება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ღმერთი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ყაზარმაში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შემოდგომა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენ მიცქერ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენ ტირილს ისმენ: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენთვის მზე ჩაქრა, შენთვის ქარია: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენს მოლოდინში: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენსკენ მოჰქრიან ეს ჩემი გზები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შენსკენ მოჰქრიან ეს ჩემი გზები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — შეშლილი ცრემლები: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ჩემი ბედი: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ჩემს დებს (მაშოს და ზოზიას): Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ცა - ლაჟვარდი, დედამიწა - კუბო: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ცისფერი სინათლე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ცისფერი სიშორე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ცრემლი შუაღამის: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ძვირფას ქალს: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — წალენჯიხა: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — წვიმიანი დღე: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ხან წუხილია, ხან დაღამება: Unknown death year or outside requested year-71 cutoff
+- Terenti_Graneli_207_leqsi_gaertianebuli.docx — ხე შორეული ისევ იქ იცდის: Unknown death year or outside requested year-71 cutoff
+- Thomas_Moore_1_leqsi_gaertianebuli.docx — ირლანდიისადმი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — არის ადგილი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — ბულბული: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — გალია: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — გამოსალმება: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — გრიგოლ ზურაბის ძის ჯამბაკურიან-ორბელიანის გარდაცვალებაზედ: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — დიდ მარხვის ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — დიდის კარის წინ: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — იმედი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — კაცი ის არის: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — კახეთს: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — კახეთს: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — ობოლი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — ორი სიზმარი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — ორი შენობა: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — პოეტს: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Orbeliani_16_leqsi_gaertianebuli.docx — ჯოხზე დაწერილი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ანბანთ-ქება  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ვაი, რა მწარედ იწოდა ნაწლევნი მარიამისა  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ვაი, სიკვდილო: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — კაეშანი  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ლექს–ამბავი  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — მაჯამა  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ნაცვლად ჩემთა სიკეთეთა: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — რანი და, მოვაკანი ..  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — სულხან-საბა ორბელიანზედ  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ყველის ქება  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — შეგონება  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — შვიდთა მთიებთა ბუნება  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ჯოხზე დაწერილი: Unknown death year or outside requested year-71 cutoff
+- Vakhtang_Vi_14_leqsi_gaertianebuli.docx — ჯუფთ არს არა ვის ..  [წყარო]: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — Divagation: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — FATA: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — FATA – MORGANA: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — FATA – MORGANA: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — INTERIEUR — მეორე: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — INTERIEUR — პირველი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — აგვისტო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — აუქციონი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — აშორდია: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ბოჰემის მონოლოგი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — გასეირნება ტაშისკარში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დაისი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დაისი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დელფინი და მედუზა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დელფინი და მედუზა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დუელი ორეულთან: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — დუელი ორეულთან: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ვარ მოწყენილი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ვერის კიბე: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ზამთარი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ზამთარი — თოვლი მობრძანდა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ზამთარი — ჩვენ რომ გვეძინა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ზღვა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ზღვა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — თეთრი საცოლო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — თეთრი საცოლო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — თიკო თუმანიშვილს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — თიკო თუმანიშვილს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — იავნანა სამგლოვიარო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — იავნანა სამგლოვიარო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ივანე მაჩაბელს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ისეთი ლექსი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — კაკადუ-მისანი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — კაკლის ხე: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ლოცვა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები — I: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები — II: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები — IV: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები — V: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მაისის ტრიოლეტები — VI: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მარტოობის დედოფალი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მარტოობის დედოფალი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მე სარკეში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მე სარკეში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მზესუმზირას გამყიდველი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მზესუმზირას გამყიდველი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მიზეზიანი ტრფობა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მიზეზიანი ტრფობა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მისტიური მარულა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მორიალი და სოპრანო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მხეცები და ჯ.იოკანდა ხელოვნების სასახლეში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — მხეცები და ჯიოკონდა ხელოვნების სასახლეში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ნაფტალინის დედოფალი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ნაფტალინის დედოფალი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ოთახი-ბალდახინი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ოთხი პოეტის შეხვედრა ზღვასთან: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ორსულ ქალს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ოფელია და გედები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ოფელია და გედები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ოფელიას დღესასწაული: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პარასკევი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პარასკევი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პირველი თოვლი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პირველი თოვლი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პოეტების კუდი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პროვინციური გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — პროვინციური გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — საფირონი და კორდელია: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — საფირონი-აშორდია: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — სენტიმენტალური ტრიოლეტი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — სონეტი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — სოფლისაკენ: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — სოფლისაკენ: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ტიციან ტაბიძე: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ტყეს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ტყეს: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ფანტასტიკური სურდო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ფანტასტიკური სურდო: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ქალს ჩაჯენილ თვალით: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ქუთაისი ქარში: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ღამის სტუმრები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ღამის სტუმრები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ღამის ფოთლები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ღამის ფოთლები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ყელსახვევის პოეტიკა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ყრუ სონეტი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ყრუ სონეტი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შემოდგომა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შემოდგომა — მე მინდა გითხრა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შემოდგომა — ოქტომბრის წვიმა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შემოდგომა — ყვითელი სახე: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შემოდგომა — „ის რეცხავს ზანტი...“: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შექსპირი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — შოთას: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ჩიბის: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ცირკის ამორძალი (ექსპრომტი): Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ძაღლის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — ძაღლის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — წვიმის პროფილი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — წვიმის პროფილი: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — წითელი ბატონები: Unknown death year or outside requested year-71 cutoff
+- Valerian_Gaprindashvili_105_leqsi_gaertianebuli.docx — წუმწუმების სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — გადამტყდარი რკალი: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — გულის მწვერვალი ცას მივაბჯინე: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — ინტიმური საღამო: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — მთვარის ცრემლები: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — მჭადივით მთვარე: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — მხოლოდ განცდა: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — სონეტი თხილი ფოთლებში დახეულ მზეზე: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — სტრიქონები გულიდან: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — სურვილები მშიერ ვეფხვებივით: Unknown death year or outside requested year-71 cutoff
+- Vanler_Daiseli_10_leqsi_gaertianebuli.docx — ქალწულები მწვერვალიდან: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ამონაკვნესი: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ან კი რად მოვიწყინო?: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — გაზაფხული: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ეს მაშინ მოხდა: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ვანო სარაჯიშვილს: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — მიწავ, დაგვნებდი!: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — მწყემსის სიმღერა: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ნაკადული: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ნიავს: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — პატარა საქართველო: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — რკინის კანონი: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ქალაქის სამკაული: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ქუჩის ბავშვს: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ღამემ სული დალია: Unknown death year or outside requested year-71 cutoff
+- Varlam_Rukhadze_15_leqsi_gaertianebuli.docx — ცხოვრება: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — აფხაზის ქალი: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ბულბულიანი: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — გადაფრენა: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — გაიშრიალებს ფრონტზე ფარაჯა: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — გამოღვიძება: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — დაბრუნებისას: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ლამაზ ასულზე: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — მამის კერასთან: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — მარიხი: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — მიძღვნა: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — მყინვარი: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ნანა: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ნაქალაქევში: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ნაცნობი მინდვრების რომანტიკა: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — პოეტი: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — რთველი და მებაღე: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — როგორც კაკაბი შემღერის ირემს: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ტირიფის ჩრდილქვეშ: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — უსათაურო (ღამით შემოგვპარვია): Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ღამით შემოგვპარვია: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — ღელვას ბობოქარს: Unknown death year or outside requested year-71 cutoff
+- Vladimer_Ubilava_22_leqsi_gaertianebuli.docx — შემოდგომა სოფლად: Unknown death year or outside requested year-71 cutoff
+- Walter_Scott_1771-1832_Georgian_Translation.docx — No trusted Heading1/PoemTitle poem boundaries
+- Yakov_Polonsky_1_leqsi_gaertianebuli.docx — ბედა მქადაგებელი: Unknown death year or outside requested year-71 cutoff
+- ანტონ_განჯისკარელი_1_leqsi_gaertianebuli.docx — ჰოი, უფალო!: Unknown death year or outside requested year-71 cutoff
+- გერცელ_ბააზოვი_1_leqsi_gaertianebuli.docx — იუდეელი: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — აკაკი: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — აკაკი სხვიტორში: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — დღიური: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — ლექსის დაბადება: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — მადლობა: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — მამია გურიელი: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — მოხუცის ნუგეში: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — მჭედელი: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — პატარა გიგლა: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — საახალწლო სურათი: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — საბრალო გული: Unknown death year or outside requested year-71 cutoff
+- დომენტი_თომაშვილი_12_leqsi_gaertianebuli.docx — სიბერეშიც!: Unknown death year or outside requested year-71 cutoff
+- ლადო_ახობაძე_1_leqsi_gaertianebuli.docx — NOCTURNE (ფრაგმენტები): Unknown death year or outside requested year-71 cutoff
+- ნიკო_ლორთქიფანიძე_1_leqsi_gaertianebuli.docx — ხარ მოელვარე ვით სატევარი …: Unknown death year or outside requested year-71 cutoff
+- ნოე_ზომლეთელი_2_leqsi_gaertianebuli.docx — საქართველო (მოზაიკური სურათი): Unknown death year or outside requested year-71 cutoff
+- ნოე_ზომლეთელი_2_leqsi_gaertianebuli.docx — ხალხური: Unknown death year or outside requested year-71 cutoff
+- საადი_1_leqsi_gaertianebuli.docx — წვეთის ამბავი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — N O C T U R N E: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — NATURE MORTE: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — S P L E E N: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — ე პ ი ლ ო გ ი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — ზამთრის ქიმერა: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — კ ე ნ ტ ი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — ლ ა ჲ ა: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — მოზაიკის ღვთისმშობელი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — პ ე ი ზ ა ჟ ი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — რ ო მ ა ნ ი: Unknown death year or outside requested year-71 cutoff
+- სანდრო_ცირეკიძე_11_leqsi_gaertianebuli.docx — სონეტი პროზით: Unknown death year or outside requested year-71 cutoff
+- სერგეი_ესენინი_1_leqsi_gaertianebuli.docx — არყის ხე: Unknown death year or outside requested year-71 cutoff
+- სოლომონ_გოშაძე_1_leqsi_gaertianebuli.docx — უსათაურო („შეკრთა სუსხი...“): Unknown death year or outside requested year-71 cutoff
+- შანდორ_პეტეფი_1_leqsi_gaertianebuli.docx — თავისუფლება, სიყვარული!: Unknown death year or outside requested year-71 cutoff
+- შოთა_რუსთაველი_1_leqsi_gaertianebuli.docx — XII–XIII სს: Unknown death year or outside requested year-71 cutoff
+- ჯალალ_ედ-დინ_რუმი_1_leqsi_gaertianebuli.docx — საყვარელი: Unknown death year or outside requested year-71 cutoff
+- ჰაფეზი_1_leqsi_gaertianebuli.docx — XLIII: Unknown death year or outside requested year-71 cutoff

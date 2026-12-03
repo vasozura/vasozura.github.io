@@ -1,0 +1,44 @@
+{
+  "rafiel-eristavi": {
+    "nameKa": "რაფიელ ერისთავი", "nameEn": "Rafiel Eristavi", "birthYear": 1824, "deathYear": 1901,
+    "translationStatus": "original",
+    "bioKa": "რაფიელ ერისთავი ქართველი პოეტი, დრამატურგი და ეთნოგრაფი იყო. მისი საქმიანობა მოიცავდა ლექსიკოგრაფიასა და პუბლიცისტიკას.",
+    "bioEn": "Rafiel Eristavi was a Georgian poet, playwright and ethnographer. His work also included lexicography and journalism.",
+    "sources": ["https://www.nplg.gov.ge/ilia/ka/00001081"]
+  },
+  "paolo-iashvili": {
+    "nameKa": "პაოლო იაშვილი", "nameEn": "Paolo Iashvili", "birthYear": 1894, "deathYear": 1937,
+    "translationStatus": "original",
+    "bioKa": "პაოლო იაშვილი ქართველი პოეტი, მთარგმნელი და ესეისტი იყო. მისი თაოსნობით ქუთაისში გამოიცა ჟურნალები „ოქროს ვერძი“ და „ცისფერი ყანწები“.",
+    "bioEn": "Paolo Iashvili was a Georgian poet, translator and essayist. He helped publish the journals Golden Fleece and Blue Horns in Kutaisi.",
+    "sources": ["https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"]
+  },
+  "titsian-tabidze": {
+    "nameKa": "ტიციან ტაბიძე", "nameEn": "Titsian Tabidze", "birthYear": 1895, "deathYear": 1937,
+    "translationStatus": "original",
+    "bioKa": "ტიციან ტაბიძე ქართველი პოეტი და მწერალი იყო. ის „ცისფერყანწელთა“ ლიტერატურული ჯგუფის ერთ-ერთი დამფუძნებელი იყო.",
+    "bioEn": "Titsian Tabidze was a Georgian poet and writer. He was one of the founders of the Blue Horns literary circle.",
+    "sources": ["https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"]
+  },
+  "akaki-tsereteli": {
+    "nameKa": "აკაკი წერეთელი", "nameEn": "Akaki Tsereteli", "birthYear": 1840, "deathYear": 1915,
+    "translationStatus": "original",
+    "bioKa": "აკაკი წერეთელი ქართველი პოეტი, მწერალი და საზოგადო მოღვაწე იყო. ილია ჭავჭავაძესთან ერთად მონაწილეობდა საქართველოს ეროვნულ მოძრაობაში.",
+    "bioEn": "Akaki Tsereteli was a Georgian poet, writer and public figure. He participated in the Georgian national movement alongside Ilia Chavchavadze.",
+    "sources": ["https://dlab.ug.edu.ge/authors/detail/3104"]
+  },
+  "ilia-chavchavadze": {
+    "nameKa": "ილია ჭავჭავაძე", "nameEn": "Ilia Chavchavadze", "birthYear": 1837, "deathYear": 1907,
+    "translationStatus": "original",
+    "bioKa": "ილია ჭავჭავაძე ქართველი მწერალი, პუბლიცისტი და საზოგადო მოღვაწე იყო. მის შემოქმედებასა და საზოგადოებრივ საქმიანობას საქართველოს ეროვნული მოძრაობის ისტორიაში მნიშვნელოვანი ადგილი უკავია.",
+    "bioEn": "Ilia Chavchavadze was a Georgian writer, journalist and public figure. His writing and public work played a significant role in Georgia's national movement.",
+    "sources": ["https://www.nplg.gov.ge/greenstone3/library/collection/ilia_FH/document/HASH01fc3913a82ba5dbaef73def"]
+  },
+  "vazha-pshavela": {
+    "nameKa": "ვაჟა-ფშაველა", "nameEn": "Vazha-Pshavela", "birthYear": 1861, "deathYear": 1915,
+    "translationStatus": "original",
+    "bioKa": "ვაჟა-ფშაველა (ლუკა რაზიკაშვილი) ქართველი პოეტი, პროზაიკოსი და დრამატურგი იყო. 1888 წლიდან ჩარგალში ცხოვრობდა და ლიტერატურულ საქმიანობას ეწეოდა.",
+    "bioEn": "Vazha-Pshavela (Luka Razikashvili) was a Georgian poet, prose writer and playwright. From 1888 he lived and wrote in Chargali.",
+    "sources": ["https://www.nplg.gov.ge/bios/ka/00000741"]
+  }
+}

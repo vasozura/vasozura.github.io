@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zuraalexandria.com/sitemap.xml
+Sitemap: https://zuraalexandria.com/poetry-sitemap.xml
