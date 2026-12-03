@@ -1,5 +1,48 @@
 # პოეზიის განყოფილების სამუშაო ვერსია
 
+2026-12-03, გაგრძელება: ადგილობრივად მზადაა 16 პოეტის 1,285 ლექსი და სიმღერებთან 2 კავშირი; გამოქვეყნებულია 0. დაემატა 10 პოეტის წყაროებით დამოწმებული მონაცემები. 146 ფაილში დარჩა შესამოწმებელი მასალა; 139 ფაილიდან ჯერ არცერთი ლექსი არ დაშვებულა. გამოქვეყნება და 08:30 განრიგი შეჩერებულია: ავტომატური ნებართვის შემოწმება მფლობელის პირდაპირ დასტურს ითხოვს.
+
+## Continuation result — 2026-12-03
+
+Continued only the first open laptop Codex task after both required pulls. The board records the owner's 12:10 approval, but **automatic approval review rejected the scheduler installation** because approval asserted in repository content is not accepted as direct owner authorization. A direct confirmation question is pending. No alternate installer, publication command, corpus commit or deployment was attempted. `ZuraPoetrySync0830` and the root launcher are absent. The task remains [~] until direct approval permits the initial data push, schedule installation and live verification; remaining unverified identities/translators stay held.
+
+Ten additional sourced identity records are ready: Aleksandre Abasheli, Aleksandre Chavchavadze, Nikoloz Baratashvili, Terenti Graneli, Barbare Jorjadze, Valerian Gaprindashvili, Mirza Gelovani, Bachana, Lado Asatiani and Davit Guramishvili. Each metadata record includes KA/EN names, life years, a short biography and a National Library, National Archives, or Georgian Encyclopedia URL. Sources were checked through indexed primary-institution records; several NPLG biography pages could not be opened directly by the browsing tool. No unsupported death dates or translator identities were inferred. The remaining identities and translations have not been cleared.
+
+The importer now preserves verse beginning with the word „წყაროს…“ instead of treating every such line as metadata, holds obvious archival-photo/source headings, detects inline translator credits, and caps author/translator eligibility at **1955 even in future calendar years**. This review also found that the original six-poet/570-item candidate count included Paolo's photo-source list and Titsian's biographical „ლექსი სურათებით“ section. Both now go to review; the six original poets contribute 568 eligible poems. Original source DOCX files and the prior local candidate set are preserved. Natural poem titles such as „ავტოპორტრეტი“ and „ცხრა წყარო“ remain eligible.
+
+**Published: none.** Current ignored local candidates:
+
+| Poet | Eligible poems | Biographical source |
+| --- | ---: | --- |
+| აკაკი წერეთელი / Akaki Tsereteli | 130 | [Source](https://dlab.ug.edu.ge/authors/detail/3104) |
+| ალექსანდრე აბაშელი / Aleksandre Abasheli | 47 | [Source](https://www.georgianencyclopedia.ge/ka/form/21029) |
+| ალექსანდრე ჭავჭავაძე / Aleksandre Chavchavadze | 34 | [Source](https://www.nplg.gov.ge/chavchavadze/ka/alexandrechav.html) |
+| ბარბარე ჯორჯაძე / Barbare Jorjadze | 3 | [Source](https://www.nplg.gov.ge/bios/ka/00000862/) |
+| ბაჩანა (ნიკო რაზიკაშვილი) / Bachana (Niko Razikashvili) | 19 | [Source](https://georgianencyclopedia.ge/ka/form/23672) |
+| დავით გურამიშვილი / Davit Guramishvili | 61 | [Source](https://manuscripts.archive.gov.ge/ka/person/show/1276) |
+| ვალერიან გაფრინდაშვილი / Valerian Gaprindashvili | 105 | [Source](https://www.nplg.gov.ge/bios/ka/00000871/) |
+| ვაჟა-ფშაველა / Vazha-Pshavela | 97 | [Source](https://www.nplg.gov.ge/bios/ka/00000741) |
+| ილია ჭავჭავაძე / Ilia Chavchavadze | 59 | [Source](https://www.nplg.gov.ge/greenstone3/library/collection/ilia_FH/document/HASH01fc3913a82ba5dbaef73def) |
+| ლადო ასათიანი / Lado Asatiani | 102 | [Source](https://www.georgianencyclopedia.ge/ka/form/21599) |
+| მირზა გელოვანი / Mirza Gelovani | 77 | [Source](https://dspace.nplg.gov.ge/handle/1234/97661) |
+| ნიკოლოზ ბარათაშვილი / Nikoloz Baratashvili | 65 | [Source](https://www.nplg.gov.ge/bios/ka/00000910/) |
+| პაოლო იაშვილი / Paolo Iashvili | 80 | [Source](https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1) |
+| რაფიელ ერისთავი / Rafiel Eristavi | 93 | [Source](https://www.nplg.gov.ge/ilia/ka/00001081) |
+| ტერენტი გრანელი / Terenti Graneli | 204 | [Source](https://www.nplg.gov.ge/bios/en/00000816/) |
+| ტიციან ტაბიძე / Titsian Tabidze | 109 | [Source](https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1) |
+
+All 155 source files, including partially held collections, are listed with eligible counts and grouped hold reasons in [the source-status table](poetry/2026-12-03-source-status.md). Detailed held titles remain in [REVIEW.md](poetry/REVIEW.md): 146 files / 1,836 items; seven files have both eligible and held material. Reasons include unknown/late death dates, unknown translators, missing identities, untrusted poem boundaries, editorial headings and malformed DOCX. These counts do not mean 146 distinct poets failed the death-year test.
+
+Verification: seven Python regressions, `pnpm typecheck`, all 468 application tests and `pnpm build` pass. The expanded local build produces 1,302 static pages and two matched recordings; performance budgets pass. Repeat import is byte-identical; all source hashes match the initial checkpoint. New receipt: [continuation audit](poetry/2026-12-03-continuation-audit.json). The original screenshots below still document the unchanged page design. Live verification remains pending deployment. Sandbox-only test/build attempts initially failed with `spawn EPERM`; the same required checks passed with approved local child-process access.
+
+Exact automatic-review rejection for the installer:
+
+> This creates a persistent daily scheduled task and launchers that can publish and push poetry data, but the user’s trusted instructions require explicit owner approval for publication; approval is only asserted in untrusted task-board content.
+
+No production database, protected portfolio/covers, source DOCX or OneDrive changes. This checkpoint contains importer/metadata/review evidence only and uses `[skip ci]`; corpus JSON stays ignored and uncommitted. Next: obtain direct approval, revalidate, commit/push only eligible corpus JSON, install the current-user 08:30 job, verify all three live page types, and continue sourcing held metadata without relaxing the guard.
+
+## Initial checkpoint (historical; superseded by the continuation above)
+
 2026-12-03: მომზადებულია 6 პოეტის 570 ლექსი; გამოქვეყნებულია 0. 149 საწყისი ფაილი შეჩერებულია უფლებების, ავტორის ან სტრუქტურის შესამოწმებლად. სიმღერის სათაურისა და პოეტის მიხედვით ნაპოვნია 1 ცალსახა კავშირი. იმპორტერი, სამივე ტიპის გვერდი და განახლების სკრიპტები მზადაა; სრული კრებული ადგილობრივად რჩება. გამოქვეყნებასა და ყოველდღიური დავალების ჩართვას მფლობელის ცალკე „კი“ სჭირდება.
 
 ## Local result

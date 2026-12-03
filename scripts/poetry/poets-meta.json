@@ -1,44 +1,194 @@
 {
   "rafiel-eristavi": {
-    "nameKa": "რაფიელ ერისთავი", "nameEn": "Rafiel Eristavi", "birthYear": 1824, "deathYear": 1901,
+    "nameKa": "რაფიელ ერისთავი",
+    "nameEn": "Rafiel Eristavi",
+    "birthYear": 1824,
+    "deathYear": 1901,
     "translationStatus": "original",
     "bioKa": "რაფიელ ერისთავი ქართველი პოეტი, დრამატურგი და ეთნოგრაფი იყო. მისი საქმიანობა მოიცავდა ლექსიკოგრაფიასა და პუბლიცისტიკას.",
     "bioEn": "Rafiel Eristavi was a Georgian poet, playwright and ethnographer. His work also included lexicography and journalism.",
-    "sources": ["https://www.nplg.gov.ge/ilia/ka/00001081"]
+    "sources": [
+      "https://www.nplg.gov.ge/ilia/ka/00001081"
+    ]
   },
   "paolo-iashvili": {
-    "nameKa": "პაოლო იაშვილი", "nameEn": "Paolo Iashvili", "birthYear": 1894, "deathYear": 1937,
+    "nameKa": "პაოლო იაშვილი",
+    "nameEn": "Paolo Iashvili",
+    "birthYear": 1894,
+    "deathYear": 1937,
     "translationStatus": "original",
     "bioKa": "პაოლო იაშვილი ქართველი პოეტი, მთარგმნელი და ესეისტი იყო. მისი თაოსნობით ქუთაისში გამოიცა ჟურნალები „ოქროს ვერძი“ და „ცისფერი ყანწები“.",
     "bioEn": "Paolo Iashvili was a Georgian poet, translator and essayist. He helped publish the journals Golden Fleece and Blue Horns in Kutaisi.",
-    "sources": ["https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"]
+    "sources": [
+      "https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"
+    ]
   },
   "titsian-tabidze": {
-    "nameKa": "ტიციან ტაბიძე", "nameEn": "Titsian Tabidze", "birthYear": 1895, "deathYear": 1937,
+    "nameKa": "ტიციან ტაბიძე",
+    "nameEn": "Titsian Tabidze",
+    "birthYear": 1895,
+    "deathYear": 1937,
     "translationStatus": "original",
     "bioKa": "ტიციან ტაბიძე ქართველი პოეტი და მწერალი იყო. ის „ცისფერყანწელთა“ ლიტერატურული ჯგუფის ერთ-ერთი დამფუძნებელი იყო.",
     "bioEn": "Titsian Tabidze was a Georgian poet and writer. He was one of the founders of the Blue Horns literary circle.",
-    "sources": ["https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"]
+    "sources": [
+      "https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"
+    ]
   },
   "akaki-tsereteli": {
-    "nameKa": "აკაკი წერეთელი", "nameEn": "Akaki Tsereteli", "birthYear": 1840, "deathYear": 1915,
+    "nameKa": "აკაკი წერეთელი",
+    "nameEn": "Akaki Tsereteli",
+    "birthYear": 1840,
+    "deathYear": 1915,
     "translationStatus": "original",
     "bioKa": "აკაკი წერეთელი ქართველი პოეტი, მწერალი და საზოგადო მოღვაწე იყო. ილია ჭავჭავაძესთან ერთად მონაწილეობდა საქართველოს ეროვნულ მოძრაობაში.",
     "bioEn": "Akaki Tsereteli was a Georgian poet, writer and public figure. He participated in the Georgian national movement alongside Ilia Chavchavadze.",
-    "sources": ["https://dlab.ug.edu.ge/authors/detail/3104"]
+    "sources": [
+      "https://dlab.ug.edu.ge/authors/detail/3104"
+    ]
   },
   "ilia-chavchavadze": {
-    "nameKa": "ილია ჭავჭავაძე", "nameEn": "Ilia Chavchavadze", "birthYear": 1837, "deathYear": 1907,
+    "nameKa": "ილია ჭავჭავაძე",
+    "nameEn": "Ilia Chavchavadze",
+    "birthYear": 1837,
+    "deathYear": 1907,
     "translationStatus": "original",
     "bioKa": "ილია ჭავჭავაძე ქართველი მწერალი, პუბლიცისტი და საზოგადო მოღვაწე იყო. მის შემოქმედებასა და საზოგადოებრივ საქმიანობას საქართველოს ეროვნული მოძრაობის ისტორიაში მნიშვნელოვანი ადგილი უკავია.",
     "bioEn": "Ilia Chavchavadze was a Georgian writer, journalist and public figure. His writing and public work played a significant role in Georgia's national movement.",
-    "sources": ["https://www.nplg.gov.ge/greenstone3/library/collection/ilia_FH/document/HASH01fc3913a82ba5dbaef73def"]
+    "sources": [
+      "https://www.nplg.gov.ge/greenstone3/library/collection/ilia_FH/document/HASH01fc3913a82ba5dbaef73def"
+    ]
   },
   "vazha-pshavela": {
-    "nameKa": "ვაჟა-ფშაველა", "nameEn": "Vazha-Pshavela", "birthYear": 1861, "deathYear": 1915,
+    "nameKa": "ვაჟა-ფშაველა",
+    "nameEn": "Vazha-Pshavela",
+    "birthYear": 1861,
+    "deathYear": 1915,
     "translationStatus": "original",
     "bioKa": "ვაჟა-ფშაველა (ლუკა რაზიკაშვილი) ქართველი პოეტი, პროზაიკოსი და დრამატურგი იყო. 1888 წლიდან ჩარგალში ცხოვრობდა და ლიტერატურულ საქმიანობას ეწეოდა.",
     "bioEn": "Vazha-Pshavela (Luka Razikashvili) was a Georgian poet, prose writer and playwright. From 1888 he lived and wrote in Chargali.",
-    "sources": ["https://www.nplg.gov.ge/bios/ka/00000741"]
+    "sources": [
+      "https://www.nplg.gov.ge/bios/ka/00000741"
+    ]
+  },
+  "aleksandre-abasheli": {
+    "nameKa": "ალექსანდრე აბაშელი",
+    "nameEn": "Aleksandre Abasheli",
+    "birthYear": 1884,
+    "deathYear": 1954,
+    "translationStatus": "original",
+    "bioKa": "ალექსანდრე აბაშელი ქართველი პოეტი იყო, რომლის ნამდვილი გვარი ჩოჩიაა. მისი პირველი პოეტური კრებული „მზის სიცილი“ 1913 წელს გამოიცა.",
+    "bioEn": "Aleksandre Abasheli was a Georgian poet whose family name was Chochia. His first poetry collection, The Laughter of the Sun, appeared in 1913.",
+    "sources": [
+      "https://www.georgianencyclopedia.ge/ka/form/21029"
+    ]
+  },
+  "aleksandre-chavchavadze": {
+    "nameKa": "ალექსანდრე ჭავჭავაძე",
+    "nameEn": "Aleksandre Chavchavadze",
+    "birthYear": 1786,
+    "deathYear": 1846,
+    "translationStatus": "original",
+    "bioKa": "ალექსანდრე ჭავჭავაძე ქართველი პოეტი და მთარგმნელი იყო. იგი ქართული რომანტიზმის ერთ-ერთ ფუძემდებლად ითვლება.",
+    "bioEn": "Aleksandre Chavchavadze was a Georgian poet and translator. He is regarded as one of the founders of Georgian Romanticism.",
+    "sources": [
+      "https://www.nplg.gov.ge/chavchavadze/ka/alexandrechav.html"
+    ]
+  },
+  "nikoloz-baratashvili": {
+    "nameKa": "ნიკოლოზ ბარათაშვილი",
+    "nameEn": "Nikoloz Baratashvili",
+    "birthYear": 1817,
+    "deathYear": 1845,
+    "translationStatus": "original",
+    "bioKa": "ნიკოლოზ ბარათაშვილი ქართველი რომანტიკოსი პოეტი იყო. მის ნაწარმოებებს შორისაა „მერანი“ და პოემა „ბედი ქართლისა“.",
+    "bioEn": "Nikoloz Baratashvili was a Georgian Romantic poet. His works include Merani and the narrative poem The Fate of Kartli.",
+    "sources": [
+      "https://www.nplg.gov.ge/bios/ka/00000910/"
+    ]
+  },
+  "terenti-graneli": {
+    "nameKa": "ტერენტი გრანელი",
+    "nameEn": "Terenti Graneli",
+    "birthYear": 1897,
+    "deathYear": 1934,
+    "translationStatus": "original",
+    "bioKa": "ტერენტი გრანელი ქართველი პოეტი იყო, რომლის ნამდვილი გვარია კვირკველია. მის კრებულებს შორისაა „სამგლოვიარო ხაზები“ და „Memento mori“.",
+    "bioEn": "Terenti Graneli was a Georgian poet whose family name was Kvirkvelia. His collections include Mourning Lines and Memento Mori.",
+    "sources": [
+      "https://www.nplg.gov.ge/bios/en/00000816/"
+    ]
+  },
+  "barbare-jorjadze": {
+    "nameKa": "ბარბარე ჯორჯაძე",
+    "nameEn": "Barbare Jorjadze",
+    "birthYear": 1833,
+    "deathYear": 1895,
+    "translationStatus": "original",
+    "bioKa": "ბარბარე ჯორჯაძე ქართველი მწერალი და საზოგადო მოღვაწე იყო. წერდა ლექსებს, პიესებსა და პუბლიცისტურ ტექსტებს.",
+    "bioEn": "Barbare Jorjadze was a Georgian writer and public figure. She wrote poetry, plays and journalistic prose.",
+    "sources": [
+      "https://www.nplg.gov.ge/bios/ka/00000862/"
+    ]
+  },
+  "valerian-gaprindashvili": {
+    "nameKa": "ვალერიან გაფრინდაშვილი",
+    "nameEn": "Valerian Gaprindashvili",
+    "birthYear": 1889,
+    "deathYear": 1941,
+    "translationStatus": "original",
+    "bioKa": "ვალერიან გაფრინდაშვილი ქართველი პოეტი იყო. 1919–1924 წლებში რედაქტორობდა ჟურნალ „მეოცნებე ნიამორებს“.",
+    "bioEn": "Valerian Gaprindashvili was a Georgian poet. He edited the journal Meotsnebe Niamorebi from 1919 to 1924.",
+    "sources": [
+      "https://www.nplg.gov.ge/bios/ka/00000871/"
+    ]
+  },
+  "mirza-gelovani": {
+    "nameKa": "მირზა გელოვანი",
+    "nameEn": "Mirza Gelovani",
+    "birthYear": 1917,
+    "deathYear": 1944,
+    "translationStatus": "original",
+    "bioKa": "მირზა გელოვანი ქართველი პოეტი იყო. მისი ლექსები 1935 წლიდან იბეჭდებოდა ქართულ ჟურნალ-გაზეთებში; მეორე მსოფლიო ომში დაიღუპა.",
+    "bioEn": "Mirza Gelovani was a Georgian poet. His poems appeared in Georgian periodicals from 1935; he died during the Second World War.",
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/97661"
+    ]
+  },
+  "bachana-niko-razikashvili": {
+    "nameKa": "ბაჩანა (ნიკო რაზიკაშვილი)",
+    "nameEn": "Bachana (Niko Razikashvili)",
+    "birthYear": 1866,
+    "deathYear": 1928,
+    "translationStatus": "original",
+    "bioKa": "ბაჩანა ქართველი პოეტი იყო, რომლის ნამდვილი სახელი და გვარია ნიკო რაზიკაშვილი. გორის საოსტატო სემინარიის დამთავრების შემდეგ საქართველოს სხვადასხვა სოფლის სკოლაში ასწავლიდა.",
+    "bioEn": "Bachana was a Georgian poet whose real name was Niko Razikashvili. After graduating from the Gori teachers’ seminary, he taught in village schools in Georgia.",
+    "sources": [
+      "https://georgianencyclopedia.ge/ka/form/23672"
+    ]
+  },
+  "lado-asatiani": {
+    "nameKa": "ლადო ასათიანი",
+    "nameEn": "Lado Asatiani",
+    "birthYear": 1917,
+    "deathYear": 1943,
+    "translationStatus": "original",
+    "bioKa": "ლადო ასათიანი ქართველი პოეტი იყო. მის შემოქმედებაში მნიშვნელოვანი ადგილი უკავია სამშობლოსა და საქართველოს ისტორიის თემებს.",
+    "bioEn": "Lado Asatiani was a Georgian poet. His poetry frequently explores Georgia and its history.",
+    "sources": [
+      "https://www.georgianencyclopedia.ge/ka/form/21599"
+    ]
+  },
+  "davit-guramishvili": {
+    "nameKa": "დავით გურამიშვილი",
+    "nameEn": "Davit Guramishvili",
+    "birthYear": 1705,
+    "deathYear": 1792,
+    "translationStatus": "original",
+    "bioKa": "დავით გურამიშვილი XVIII საუკუნის ქართველი პოეტი იყო. მისი პოეზია კრებულ „დავითიანშია“ გაერთიანებული.",
+    "bioEn": "Davit Guramishvili was an eighteenth-century Georgian poet. His poetry is collected in Davitiani.",
+    "sources": [
+      "https://manuscripts.archive.gov.ge/ka/person/show/1276"
+    ]
   }
 }

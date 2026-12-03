@@ -12,8 +12,9 @@ from zipfile import ZipFile, BadZipFile
 NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
 W = "{" + NS["w"] + "}"
 ROOT = Path(__file__).resolve().parents[2]
-META_LINE = re.compile(r"^(ფაილი:|წყარო|ტექსტის წყარო|შენიშვნა|თარგმ|მთარგმნ|https?://|©)", re.I)
+META_LINE = re.compile(r"^(?:(?:ფაილი|წყარო(?:ები|ს სათაური)?|ტექსტის წყარო|შენიშვნა|თარგმანი|მთარგმნელი)\s*[:—–·-]|https?://|©)", re.I)
 TRANSLATION = re.compile(r"თარგმ|მთარგმნ|translat", re.I)
+MAX_DEATH_YEAR = 1955  # Owner's explicit publication ceiling, including future daily runs.
 
 
 def normalize(text):
@@ -88,16 +89,20 @@ def rights_reason(meta, filename, poem, year):
     if dates and meta.get("deathYear") is not None and death != meta["deathYear"]:
         return "Conflicting death years"
     exempt = meta.get("category") in ("folk", "anonymous", "ancient")
-    if not exempt and (not isinstance(death, int) or death > year - 71):
+    if not exempt and (not isinstance(death, int) or death > min(year - 71, MAX_DEATH_YEAR)):
         return "Unknown death year or outside requested year-71 cutoff"
     if not meta.get("nameKa") or not meta.get("nameEn"):
         return "Names and identity need review"
     if meta.get("translationStatus") not in ("original", "translation"):
         return "Original/translation status unverified"
-    translated = meta.get("translationStatus") == "translation" or poem.get("translation") or bool(TRANSLATION.search(filename))
+    if re.search(r"პორტრეტ.*წყარო|რეალური.*(?:ფოტო|პორტრეტ)|ფოტო-წყარო|ბიოგრაფიული წყარო|ტექსტის წყარო|ქართული ლირიკა.*სრული ლექსი|^ლექსი სურათებით$", poem["title"], re.I):
+        return "Heading appears to be editorial/source material; manual review required"
+    translated = (meta.get("translationStatus") == "translation" or poem.get("translation")
+                  or bool(TRANSLATION.search(filename))
+                  or bool(re.search(r"თარგმნა|მთარგმნელი|ქართული თარგმანი", poem.get("text", ""), re.I)))
     if translated:
         translator = meta.get("translatorsByPoem", {}).get(poem["title"], meta.get("translator", {}))
-        if not translator.get("name") or not isinstance(translator.get("deathYear"), int) or translator["deathYear"] > year - 71:
+        if not translator.get("name") or not isinstance(translator.get("deathYear"), int) or translator["deathYear"] > min(year - 71, MAX_DEATH_YEAR):
             return "Translation needs identified translator and eligible death year"
     return None
 
@@ -153,9 +158,9 @@ def run(source, output, metadata, review, year):
     index.sort(key=lambda p: p["name"]["ka"])
     write_json(output / "poets.json", index)
     review.parent.mkdir(parents=True, exist_ok=True)
-    review.write_text("# Poetry intake review\n\nRequested cutoff: death year <= " + str(year - 71) + ". No legal clearance claim.\n\n" + "\n".join("- " + f + " — " + reason for f, reason in held) + "\n", encoding="utf-8")
+    review.write_text("# Poetry intake review\n\nRequested cutoff: death year <= " + str(min(year - 71, MAX_DEATH_YEAR)) + ". No legal clearance claim.\n\n" + "\n".join("- " + f + " — " + reason for f, reason in held) + "\n", encoding="utf-8")
     summary = {"sourceFiles": len(inputs), "eligiblePoets": len(index), "eligiblePoems": sum(p["poemCount"] for p in index),
-               "heldFiles": len({f for f, _ in held}), "heldItems": len(held), "cutoff": year - 71}
+               "heldFiles": len({f for f, _ in held}), "heldItems": len(held), "cutoff": min(year - 71, MAX_DEATH_YEAR)}
     print(json.dumps(summary))
     return summary
 

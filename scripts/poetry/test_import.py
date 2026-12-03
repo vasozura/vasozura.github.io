@@ -66,6 +66,26 @@ class IntakeTests(unittest.TestCase):
         self.assertIsNone(module.rights_reason({**m, "translator": {"name": "B", "deathYear": 1937}}, "file.docx", p, 2026))
         self.assertIsNotNone(module.rights_reason({**m, "translator": {"name": "B", "deathYear": 1970}}, "file.docx", p, 2026))
 
+    def test_source_word_in_verse_is_not_a_source_label(self):
+        rows = [("ლექსი", "Heading1"), ("წყაროს ჩხრიალი დაუცხრომელი,", ""),
+                ("წყარო: წიგნი", ""), ("ტექსტის წყარო — არქივი", "")]
+        poem = module.parse_poems(rows, "test.docx")[0]
+        self.assertEqual(poem["text"], "წყაროს ჩხრიალი დაუცხრომელი,")
+        self.assertEqual(len(poem["sourceNotes"]), 2)
+
+    def test_owner_ceiling_survives_future_sync_and_inline_translation(self):
+        m = {"nameKa": "ა", "nameEn": "A", "deathYear": 1956, "translationStatus": "original"}
+        p = {"title": "ლექსი"}
+        self.assertIsNotNone(module.rights_reason(m, "file.docx", p, 2030))
+        m["deathYear"] = 1900
+        self.assertIsNotNone(module.rights_reason(m, "file.docx", {**p, "text": "თარგმნა უცნობმა"}, 2026))
+        self.assertIsNotNone(module.rights_reason({**m, "translationStatus": "translation",
+            "translator": {"name": "B", "deathYear": 1956}}, "file.docx", p, 2030))
+        self.assertIsNotNone(module.rights_reason(m, "file.docx", {"title": "რეალური საარქივო პორტრეტის წყარო"}, 2026))
+        self.assertIsNotNone(module.rights_reason(m, "file.docx", {"title": "რეალური ფოტო-წყაროები"}, 2026))
+        self.assertIsNone(module.rights_reason(m, "file.docx", {"title": "ავტოპორტრეტი"}, 2026))
+        self.assertIsNone(module.rights_reason(m, "file.docx", {"title": "ცხრა წყარო"}, 2026))
+
 
 if __name__ == "__main__":
     unittest.main()
