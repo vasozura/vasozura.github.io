@@ -414,3 +414,6 @@ Documentation only; no code changes, so pnpm typecheck/test/build were not requi
 
 
 PC3: 2026-12-04 - Opened the ZuraQueue UNC path from PC3 at its current Ethernet IP, 172.16.0.162. The laptop reached TCP 445 but its UNC lookup failed. Next, verify SMB access under the laptop account over the VPN and send the exact LoRA and READY-marked 81-frame I2V job. The queue and LoRA folders were empty.
+
+
+PC2: 2026-12-04 — The ZuraCodexPC2 schedule change is blocked. Exact error from Set-ScheduledTask: The user name or password is incorrect. (HRESULT 0x8007052e,Set-ScheduledTask). The task uses Password logon for vazin. Verified NextRunTime 2026-12-05 03:10 local and ExecutionTimeLimit PT4H. Next: owner updates the existing task to 01:10 with no time limit and confirms its stored credentials. ClipChain step 3 was deferred to a separate run.
