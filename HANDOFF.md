@@ -389,3 +389,6 @@ Typecheck, 71 test files / 468 tests, five Python regressions, source/candidate 
 
 
 PC3: 2026-12-03 — Scheduled recheck found no test job or LoRA files. The render queue stays in progress. Next: receive the exact 81-frame I2V job and LoRA, measure render time and peak VRAM, and verify laptop VPN access after the owner runs elevated SMB setup.
+
+
+PC3: 2026-12-03 - Preserved the laptop send/fetch assignment during sync. The queue is still waiting for the exact laptop LoRA and READY-marked 81-frame I2V job. Windows lists the SMB share at D:/ZuraQueue. Next, verify the share permissions and firewall scope as administrator and test access from the laptop over the VPN.
