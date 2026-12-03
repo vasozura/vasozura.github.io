@@ -411,3 +411,6 @@ Typecheck, all 468 application tests, seven Python regressions, expanded 1,302-p
 Pulled with --ff-only and --rebase (already up to date), skipped the explicitly owner-held mymusic5 task, and took only the first eligible laptop Codex task: Send render jobs to PC3 and bring the clips back. Marked it [~]. D:/Prog/pipeline_studio is absent; docs/PC2_SETUP.md lists that app on PC2. MusicToVideo exists and was inspected read-only. TCP 445 at 172.16.0.162 connected, but an approved unsandboxed read of the documented SMB share failed with PathNotFound. Report: docs/PC3_CLIENT_2026-12-03.md. Next: supply/correct the pipeline_studio source location and confirm the current PC3 share/access, then implement and test the client integration. No second task started.
 
 Documentation only; no code changes, so pnpm typecheck/test/build were not required. No app edits, scheduler, credentials changes, transfers, render jobs, production database writes, protected assets, OneDrive access or publication. Commit uses [skip ci].
+
+
+PC3: 2026-12-04 - Opened the ZuraQueue UNC path from PC3 at its current Ethernet IP, 172.16.0.162. The laptop reached TCP 445 but its UNC lookup failed. Next, verify SMB access under the laptop account over the VPN and send the exact LoRA and READY-marked 81-frame I2V job. The queue and LoRA folders were empty.
