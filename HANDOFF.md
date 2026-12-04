@@ -420,3 +420,10 @@ PC2: 2026-12-04 — The ZuraCodexPC2 schedule change is blocked. Exact error fro
 
 
 PC2: 2026-12-04 ? Started the detached Salon pilot and verified CPU processing. Installed current-user Startup resume. 0/3 scenes and 0 bridges at handoff. Check D:/ClipChainWork/Salon/pilot/progress.json and the latest step3 logs under D:/ClipChainWork/_tools. The GPU gate requires an empty process table for 60 seconds. Next, verify the first bridge, then confirm all three MP4s and the Georgian README before closing the task.
+
+
+## Codex daily poetry illustrations completed (2026-12-04)
+
+Pulled --ff-only and --rebase, then completed only the first open laptop Codex task. Code commit `e41a6d1` adds validated daily selections using the Asia/Tbilisi date, no-cache loading with missing/invalid/offline fallback to the existing rotation, responsive home/index illustrations with reserved dimensions and bilingual Listen links, and poem-page illustrations with absolute OG/Twitter JPG metadata. Recording covers retain metadata priority. Daily data/image loading is split from the main chunk to preserve the existing 450 KB budget.
+
+Typecheck, 71 test files / 473 tests, 1,302 static-page build and all performance budgets pass. An isolated headless Chrome fixture passed 1280px and 390px placement/overflow checks; both screenshots visually reviewed (local tmp/daily-preview-*.png). The fixture used a local SVG placeholder; Claude's daily file currently has no entries. Sync inspection confirms its write/stage scope is public/data/poetry only, outside both daily-owned paths. Initial sandbox Git/test access failed; approved Git metadata/child-process access succeeded. No protected portfolio/covers, daily JSON/images, poetry corpus, production database or OneDrive edits. Commits use [skip ci]; no publication. Next: Claude supplies the first daily entry/images and handles deployment after owner approval. No second task started.
