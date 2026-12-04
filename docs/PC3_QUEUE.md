@@ -1,6 +1,6 @@
 # PC3 render queue
 
-PC3-ზე რენდერის რიგი და ქსელური გაზიარება დაყენებულია. ზუსტი 81-კადრიანი ტესტისთვის საჭიროა ლეპტოპიდან LoRA ფაილები და სატესტო რიგი. VPN-ით წვდომა ლეპტოპიდან ჯერ შესამოწმებელია.
+PC3-ზე ლეპტოპიდან გამოგზავნილი 81-კადრიანი ტესტი დარენდერდა. ვიდეო და DONE.json მზადაა outbox-ში. რენდერის დროა 31 წუთი და 4 წამი. ვიდეომ გაიარა დეკოდირების შემოწმება. VRAM-ის პიკური მოხმარება ამ გაშვებაზე ვერ დაფიქსირდა.
 
 | Item | Location or status |
 | --- | --- |
@@ -10,7 +10,7 @@ PC3-ზე რენდერის რიგი და ქსელური �
 | Worker | `D:\ZuraQueue\worker.ps1`; existing `ZuraStockWorkerPC3` logon and 30-minute triggers |
 | LoRA collection | `D:\ZuraQueue\loras`, mapped to WanGP's `wan` collection via `--lora-config` |
 | Model download | All six expected checkpoint files for 14B I2V, T2V and Enhanced Lightning SVI I2V were present on 2026-12-03. Logs are under `D:\ZuraQueue\model-logs`. Model loading awaits the live test. |
-| 81-frame I2V render | Pending the laptop's exact LoRA file(s) and a saved queue with the agreed settings. Render time and VRAM are pending. |
+| 81-frame I2V render | WanGP completed the laptop test in 31m 04s. The verified video and DONE.json are in outbox. Peak VRAM and laptop fetch acknowledgement are pending. |
 
 ## Submit a job by hand
 
@@ -33,3 +33,24 @@ PowerShell parsing and the isolated queue smoke test passed. The test exercised 
 ## Verification on 2026-12-03
 
 The owner reports running share setup on Ethernet. Windows lists ZuraQueue at D:/ZuraQueue. This session lacks elevated permission to inspect the share ACL or firewall scope. From the laptop over the VPN, check TCP 445 at 172.16.0.162 and open the share. PC3 found no jobs in inbox, running or outbox and no LoRA files. Render timing and peak VRAM await the laptop test job.
+
+## Verification on 2026-12-05
+
+The laptop submitted `laptop_i2v_test_20261204_1720` over SMB. PC3 verified the
+queue ZIP against the laptop's SHA-256. Both inherited SVI Pro LoRAs are present
+in the queue's configured LoRA collection and WanGP's default LoRA folder. The
+existing partial upload was left in place.
+
+WanGP logged 1/1 tasks in 31m 04s. The interval from stdout log creation to the
+video write was 1,927.6 seconds including startup. FFmpeg decoded the complete
+H.264 clip. It contains 81 frames at 832×480 and 16 fps (5.0625 seconds), using
+the submitted WanStudio defaults with no FPS override.
+
+The worker had classified the successful render as failed because PowerShell
+returned a blank process exit code. The worker now retains the process handle
+before waiting. A redirected subprocess returned its expected nonzero exit code
+with the same wait pattern. The recovered MP4 matches the original SHA-256, and
+the outbox now contains DONE.json. The original clip, logs and FAILED.json are
+retained under done. Peak VRAM is null in the receipt because the first attempt
+did not persist its samples. The laptop can fetch the existing ID using its
+original client state. A measured run is still needed for peak VRAM.
