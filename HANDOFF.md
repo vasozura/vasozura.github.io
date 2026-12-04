@@ -417,3 +417,6 @@ PC3: 2026-12-04 - Opened the ZuraQueue UNC path from PC3 at its current Ethernet
 
 
 PC2: 2026-12-04 — The ZuraCodexPC2 schedule change is blocked. Exact error from Set-ScheduledTask: The user name or password is incorrect. (HRESULT 0x8007052e,Set-ScheduledTask). The task uses Password logon for vazin. Verified NextRunTime 2026-12-05 03:10 local and ExecutionTimeLimit PT4H. Next: owner updates the existing task to 01:10 with no time limit and confirms its stored credentials. ClipChain step 3 was deferred to a separate run.
+
+
+PC2: 2026-12-04 ? Started the detached Salon pilot and verified CPU processing. Installed current-user Startup resume. 0/3 scenes and 0 bridges at handoff. Check D:/ClipChainWork/Salon/pilot/progress.json and the latest step3 logs under D:/ClipChainWork/_tools. The GPU gate requires an empty process table for 60 seconds. Next, verify the first bridge, then confirm all three MP4s and the Georgian README before closing the task.
