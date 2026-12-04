@@ -1,13 +1,16 @@
 {
-  "updated": "2026-12-05T03:30:55+04:00",
+  "updated": "2026-12-05T03:50:20+04:00",
   "pid": 29836,
-  "last_log": [],
+  "last_log": [
+    "Waiting for 60 seconds of GPU idle for scene-0-junction-0135",
+    "Bridge checkpoint for scene 0, junction 135: ready"
+  ],
   "gpu_busy_wait_min": 0.0,
   "running": true,
-  "stage": "bridges",
+  "stage": "assembly",
   "scenes_done": 2,
   "scenes_total": 3,
-  "bridges_done": 25,
+  "bridges_done": 26,
   "bridges_total": 26,
   "eta_hours": null,
   "error": null
