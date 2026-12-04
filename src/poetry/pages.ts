@@ -1,11 +1,15 @@
 import type { Language } from "../i18n";
 import { escapeHtml as e } from "../utils/escape-html";
 import { safeHttpUrl as safeUrl } from "../utils/safe-url";
-import { dailyPoem, matchPoem, poetryUrl, type PoetryCatalog, type Recording } from "./catalog";
+import { dailyPoem, matchPoem, poetryUrl, type PoetryCatalog, type Recording, type DailyEntry } from "./catalog";
 
-export function poetryTeaser(catalog: PoetryCatalog, language: Language): string {
+function dailyImage(entry: DailyEntry | undefined, home = false): string {
+  return entry ? `<img class="poetry-daily-image" src="${e(entry.image)}" alt="${e(entry.alt)}" width="1200" height="800"${home ? "" : ' loading="lazy"'}>` : "";
+}
+
+export function poetryTeaser(catalog: PoetryCatalog, language: Language, home = false): string {
   const entry = dailyPoem(catalog);
-  return entry ? `<section class="poetry-teaser shell"><p class="num">${language === "ka" ? "დღის ლექსი" : "Poem of the day"}</p><h2><a href="${poetryUrl(entry.poet.slug, entry.poem.slug)}">${e(entry.poem.title)}</a></h2><p>${e(entry.poet.name[language])}</p><p class="poem-preview" lang="ka">${e(entry.poem.text.split("\n").slice(0, 4).join("\n"))}</p><a href="/poetry/">${language === "ka" ? "პოეზიის კატალოგი →" : "Explore poetry →"}</a></section>` : "";
+  return entry ? `<section class="poetry-teaser shell${entry.daily ? " has-image" : ""}">${dailyImage(entry.daily, home)}<div><p class="num">${language === "ka" ? "დღის ლექსი" : "Poem of the day"}</p><h2><a href="${poetryUrl(entry.poet.slug, entry.poem.slug)}">${e(entry.poem.title)}</a></h2><p>${e(entry.poet.name[language])}</p><p class="poem-preview" lang="ka">${e(entry.poem.text.split("\n").slice(0, 4).join("\n"))}</p><a href="/poetry/">${language === "ka" ? "პოეზიის კატალოგი →" : "Explore poetry →"}</a>${entry.daily?.song ? `<p><a href="/#/song/${encodeURIComponent(entry.daily.song)}">${language === "ka" ? "მოუსმინე" : "Listen"} →</a></p>` : ""}</div></section>` : "";
 }
 
 export function renderPoetry(catalog: PoetryCatalog, path: string, language: Language, records: Recording[] = []): { html: string; title: string; description: string; canonical: string; jsonLd: unknown; cover?: string; found: boolean } {
@@ -22,6 +26,7 @@ export function renderPoetry(catalog: PoetryCatalog, path: string, language: Lan
     const match = matchPoem(record, catalog);
     return match && match.poet.slug === poet?.slug && (!poem || match.poem.slug === poem.slug) ? [{ record, ...match }] : [];
   });
+  const illustration = poem ? Object.entries(catalog.daily ?? {}).sort(([a], [b]) => b.localeCompare(a)).map(([, entry]) => entry).find(entry => entry.poet === poet?.slug && entry.poem === poem.slug) : undefined;
   const songHtml = matches.map(({ record }) => {
     const song = record.song;
     const cover = song?.coverUrl ?? record.coverUrl;
@@ -32,10 +37,10 @@ export function renderPoetry(catalog: PoetryCatalog, path: string, language: Lan
   const body = !found ? `<h1>${labels.missing}</h1><a href="/poetry/">${labels.poetry}</a>` : !poet ? `
     <p class="num">ZURA · ${labels.poetry}</p><h1>${labels.poetry}</h1><p>${description}</p>${poetryTeaser(catalog, language)}
     <form class="poetry-filters" role="search"><label>${labels.search}<input type="search" id="poetry-search" autocomplete="off"></label><label>${labels.century}<select id="poetry-century"><option value="">${labels.all}</option>${[...new Set(catalog.poets.filter(p => p.birthYear).map(p => Math.ceil(p.birthYear! / 100)))].sort().map(c => `<option>${c}</option>`).join("")}</select></label></form><p id="poetry-count" aria-live="polite">${catalog.poets.length}</p><div class="poetry-grid">${catalog.poets.map(p => `<article data-poetry-poet data-name="${e(p.name.ka + " " + p.name.en)}" data-century="${p.birthYear ? Math.ceil(p.birthYear / 100) : ""}"><p class="num">${p.birthYear ?? ""}–${p.deathYear ?? ""}</p><h2><a href="${poetryUrl(p.slug)}">${e(p.name[language])}</a></h2><p>${p.poemCount} ${labels.poems}</p></article>`).join("")}</div>` : `
-    <a class="detail-back" href="/poetry/">← ${labels.poetry}</a><p class="num">${poet.birthYear ?? ""}–${poet.deathYear ?? ""}</p><h1 lang="${poem ? "ka" : language}">${e(poem?.title ?? title)}</h1>${poem ? `<p><a href="${poetryUrl(poet.slug)}">${e(poet.name[language])}</a></p><div class="poem-text" lang="ka">${e(poem.text)}</div>` : `<p class="poet-bio">${e(poet.bio[language] || poet.bio.ka)}</p><ul class="poem-list">${(poet.poems ?? []).map(p => `<li><a href="${poetryUrl(poet.slug, p.slug)}" lang="ka">${e(p.title)}</a></li>`).join("")}</ul>`}${matches.length ? `<section><h2>${labels.songs}</h2>${songHtml}</section>` : ""}`;
+    <a class="detail-back" href="/poetry/">← ${labels.poetry}</a><p class="num">${poet.birthYear ?? ""}–${poet.deathYear ?? ""}</p><h1 lang="${poem ? "ka" : language}">${e(poem?.title ?? title)}</h1>${poem ? `<p><a href="${poetryUrl(poet.slug)}">${e(poet.name[language])}</a></p>${dailyImage(illustration)}<div class="poem-text" lang="ka">${e(poem.text)}</div>` : `<p class="poet-bio">${e(poet.bio[language] || poet.bio.ka)}</p><ul class="poem-list">${(poet.poems ?? []).map(p => `<li><a href="${poetryUrl(poet.slug, p.slug)}" lang="ka">${e(p.title)}</a></li>`).join("")}</ul>`}${matches.length ? `<section><h2>${labels.songs}</h2>${songHtml}</section>` : ""}`;
   const person = poet ? { "@type": "Person", name: poet.name[language], birthDate: poet.birthYear?.toString(), deathDate: poet.deathYear?.toString(), url: "https://zuraalexandria.com" + poetryUrl(poet.slug) } : undefined;
   const jsonLd = { "@context": "https://schema.org", "@graph": [poem ? { "@type": "CreativeWork", genre: "Poetry", name: poem.title, text: poem.text, inLanguage: "ka", author: person, url: canonical } : person ?? { "@type": "CollectionPage", name: title, url: canonical }, ...matches.map(({ record }) => ({ "@type": "MusicRecording", name: record.title, url: record.slug ? `https://zuraalexandria.com/#/song/${record.slug}` : undefined, lyricist: person }))] };
-  const recordingCover = matches.map(m => m.record.song?.coverUrl ?? m.record.coverUrl).find(Boolean);
+  const recordingCover = matches.map(m => m.record.song?.coverUrl ?? m.record.coverUrl).find(Boolean) ?? illustration?.og;
   return { html: `<main id="main-content" class="poetry-page shell" tabindex="-1">${body}</main>`, title, description, canonical, jsonLd, cover: recordingCover ? new URL(recordingCover, "https://zuraalexandria.com").href : undefined, found };
 }
 
@@ -62,6 +67,9 @@ export function updatePoetryMetadata(page: ReturnType<typeof renderPoetry>): voi
     if (!meta) { meta = document.createElement("meta"); meta.setAttribute("property", property); document.head.append(meta); }
     meta.content = value;
   }
+  let twitterImage = document.querySelector<HTMLMetaElement>('meta[name="twitter:image"]');
+  if (!twitterImage) { twitterImage = document.createElement("meta"); twitterImage.name = "twitter:image"; document.head.append(twitterImage); }
+  twitterImage.content = page.cover ?? "https://zuraalexandria.com/assets/zv-logo.webp";
   let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
   if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.append(canonical); }
   canonical.href = page.canonical;

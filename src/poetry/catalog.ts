@@ -6,7 +6,14 @@ export interface Poet {
   slug: string; name: { ka: string; en: string }; birthYear: number | null; deathYear: number | null;
   bio: { ka: string; en: string }; poemCount: number; sources: string[]; poems?: Poem[];
 }
-export interface PoetryCatalog { poets: Poet[]; overrides: Record<string, string | null>; }
+export interface PoetryCatalog { poets: Poet[]; overrides: Record<string, string | null>; daily?: PoetryDaily; }
+export interface DailyEntry { poet: string; poem: string; image: string; og: string; alt: string; song?: string; }
+export type PoetryDaily = Record<string, DailyEntry>;
+
+export function tbilisiDate(date: Date): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tbilisi", year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
+}
+
 export interface Recording { slug: string | null; title: string; poet: string; song?: Song; videoId?: string; coverUrl?: string; }
 export const poetryUrl = (poet?: string, poem?: string): string => "/poetry/" + [poet, poem].filter(Boolean).map(s => encodeURIComponent(s!)).join("/");
 export const normalizeGeorgian = (text: string): string => text.normalize("NFC").toLocaleLowerCase("ka").replace(/[^\p{L}\p{N}]/gu, "");
@@ -54,21 +61,12 @@ export function matchPoem(recording: Recording, catalog: PoetryCatalog): { poet:
   return candidates[0];
 }
 
-export function dailyPoem(catalog: PoetryCatalog, date = new Date()): { poet: Poet; poem: Poem } | null {
+export function dailyPoem(catalog: PoetryCatalog, date = new Date()): { poet: Poet; poem: Poem; daily?: DailyEntry } | null {
+  const daily = catalog.daily?.[tbilisiDate(date)];
+  const poet = daily && catalog.poets.find(p => p.slug === daily.poet);
+  const poem = poet?.poems?.find(p => p.slug === daily?.poem);
+  if (poet && poem) return { poet, poem, daily };
   const poems = catalog.poets.flatMap(poet => (poet.poems ?? []).map(poem => ({ poet, poem })));
   poems.sort((a, b) => poetryUrl(a.poet.slug, a.poem.slug).localeCompare(poetryUrl(b.poet.slug, b.poem.slug)));
   return poems.length ? poems[Math.floor(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) / 86400000) % poems.length] : null;
-}
-
-export async function loadPoetry(): Promise<PoetryCatalog> {
-  const response = await fetch("/data/poetry/poets.json", { cache: "no-cache" });
-  if (!response.ok) throw new Error("Poetry catalog unavailable");
-  const index = await response.json() as Poet[];
-  const poets = await Promise.all(index.map(async poet => {
-    const result = await fetch(`/data/poetry/${encodeURIComponent(poet.slug)}.json`, { cache: "no-cache" });
-    if (!result.ok) throw new Error("Poet unavailable");
-    return result.json() as Promise<Poet>;
-  }));
-  const overrides = await fetch("/data/poetry-overrides.json", { cache: "no-cache" });
-  return { poets, overrides: overrides.ok ? await overrides.json() as Record<string, string | null> : {} };
 }

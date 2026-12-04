@@ -18,7 +18,7 @@ import { PlayerController } from "./player/player-controller";
 import { getSupabase, isPasswordRecovery } from "./lib/supabase";
 import { loadOwnerDraftPreview, loadPublishedSongBySlug, loadPublishedSongPage, type DraftPreviewResult } from "./data/song-repository";
 import { playbackCoordinator } from "./audio/playback-coordinator";
-import { loadPoetry, matchPoem, recordings, poetryUrl, type PoetryCatalog } from "./poetry/catalog";
+import { matchPoem, recordings, poetryUrl, type PoetryCatalog } from "./poetry/catalog";
 import { escapeHtml } from "./utils/escape-html";
 
 const appElement = document.querySelector<HTMLDivElement>("#app");
@@ -312,7 +312,7 @@ function render(): void {
     ${renderFooter(language)}
   `;
 
-  if (route.name === "home") app.querySelector("main")?.insertAdjacentHTML("beforeend", poetryViews.poetryTeaser(poetry, language));
+  if (route.name === "home") app.querySelector("main")?.insertAdjacentHTML("beforeend", poetryViews.poetryTeaser(poetry, language, true));
   if (selectedSong) {
     const recording = recordings([selectedSong], portfolio).find(record => record.slug === selectedSong.slug);
     const match = recording ? matchPoem(recording, poetry) : null;
@@ -355,7 +355,7 @@ getSupabase()?.auth.onAuthStateChange((event) => {
   if (parseRoute(window.location.hash).name === "admin-preview") render();
 });
 
-Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs(), loadPortfolio(), loadPoetry().catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])
+Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs(), loadPortfolio(), import("./poetry/load").then(module => module.loadPoetry()).catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])
   .then(([loadedSongs, loadedPortfolio, loadedPoetry, loadedViews]) => {
     songs = loadedSongs;
     portfolio = loadedPortfolio;

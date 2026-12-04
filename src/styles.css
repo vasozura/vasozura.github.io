@@ -3579,3 +3579,10 @@ img {
 .poetry-recording iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
 .poetry-recording a { display: inline-block; padding: .5rem; }
 .poetry-song-link { padding-block: 2rem; }
+
+.poetry-daily-image { display: block; width: 100%; max-width: 48rem; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.poetry-teaser.has-image { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
+.poetry-teaser > div { min-width: 0; }
+@media (max-width: 760px) {
+  .poetry-teaser.has-image { grid-template-columns: 1fr; }
+}
