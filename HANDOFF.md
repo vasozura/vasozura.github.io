@@ -457,3 +457,6 @@ Eight transport regressions pass again, including the real-media 81-frame local 
 
 
 PC3: 2026-12-05 — Recovered the verified 81-frame laptop test into the outbox with DONE.json, preserved its original attempt, and fixed the worker's exit-code capture. WanGP logged 31m 04s. The original attempt did not retain peak VRAM. Next: laptop fetches the existing job and PC3 records peak VRAM on a measured run.
+
+
+PC2: 2026-12-05 - Installed the ClipChain heartbeat and restarted the pilot at its next idle gate, preserving the finished bridge. First automatic status d3076ff reached main at 03:30:55 Tbilisi with 2/3 scenes and 25/26 bridges. Monitor docs/status/pc2_clipchain.json, D:/ClipChainWork/Salon/pilot/progress.json, and D:/ClipChainWork/_tools/step3-20261205-033055-0230528.log (paired .err.log). The existing Startup shortcut points to the same detached launcher. ETA is null while completion time is uncertain. Next: verify the last bridge, third scene and terminal heartbeat.
