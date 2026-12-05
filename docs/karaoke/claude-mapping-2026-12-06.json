@@ -1,0 +1,11 @@
+{
+  "by": "Claude 2026-12-06 (nightly)",
+  "rule": "The karaoke audio is the Suno take named in out_v2/<folder>/sources.json vocal_audio (<suno8>__<title>.wav). The canonical site row is the one whose slug ends with that suno8 id. Duplicate rows are NOT hidden here; hiding waits for the owner (question karaoke-duplicates).",
+  "folders": {
+    "სიგიჟემდის_მიყვარდი_მაშინ": {"slug": "source-035-d734d07e", "why": "audio d734d07e; this row carries the hit video 1aWyT1B7YF4. youtube-ubdtc4t1zsc is 'სიგიჟემდის მიყვარდი, მაშინ 1' (other take, 0 views) - do not attach karaoke to it."},
+    "გხვდები": {"slug": "source-046-72614a3e", "why": "audio 72614a3e; row carries Vasadze video Rx2d2roscKM. youtube-fjxvowd39bc ('გხვდები ... ისე ვით წინათ') is another take."},
+    "ეგ_ყორნისფერი": {"slug": "source-008-ad1b2509", "lyrics": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\batch2\\ეგ_ყორნისფერი\\lyrics.txt", "why": "audio ad1b2509; the row has no published lyrics - use this lyrics.txt (the text the lead sheet and timing were built from) only as a review warning, owner approves before publishing."},
+    "გული_გავგზავნე_ქვეყნადა": {"slug": null, "why": "audio cfffaee4 has no site row yet - belongs to the 'all new DistroKid songs on the site' task; hold."}
+  },
+  "timing": "Use out_v2 (Whisper timing) for the 4 owner-approved songs: სიგიჟემდის_მიყვარდი_მაშინ, ლეკის_ქალი, აღარ_მოხვიდე, თეთრი_ქვები. The v1 'out' timing was rejected by the owner on YouTube (text off-sync). Other songs: _agent/karaoke/qa/timing_qa.md ranks them; nothing publishes without the owner's approval."
+}
