@@ -26,7 +26,7 @@ export interface KaraokeUploadItem {
   localPath: string;
   objectPath: string;
   contentType: string;
-  exportKey: KaraokeExportKey | "manifest";
+  exportKey: KaraokeExportKey | "manifest" | "originalAudio";
 }
 
 export interface KaraokeUploadPlan {
@@ -83,6 +83,11 @@ export function planKaraokeUpload(manifest: KaraokeArtifactManifest, options: Pl
   }
   const instrumental = manifest.audio.instrumentalUrl?.replace(/^\.\//, "");
   if (instrumental) items.push({ localPath: instrumental, objectPath: `${base}/${instrumental}`, contentType: karaokeContentType(instrumental), exportKey: "guideAudio" });
+  const original = manifest.audio.originalUrl?.replace(/^\.\//, "");
+  if (original && !/^https?:\/\//i.test(original)) {
+    if (original.includes("\\") || original.split("/").includes("..") || path.isAbsolute(original)) throw new Error("Original audio path escapes the prepared directory.");
+    items.push({ localPath: original, objectPath: `${base}/${original}`, contentType: karaokeContentType(original), exportKey: "originalAudio" });
+  }
   items.sort((left, right) => left.objectPath.localeCompare(right.objectPath));
   return { slug: manifest.slug, songId: manifest.songId, prefix, manifestObjectPath: `${base}/manifest.json`, items, skipped };
 }

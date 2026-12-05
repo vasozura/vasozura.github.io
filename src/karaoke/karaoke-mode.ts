@@ -68,7 +68,8 @@ async function loadManifest(root: HTMLElement): Promise<{ manifest: KaraokeArtif
 export async function mountKaraokeMode(root: HTMLElement): Promise<() => void> {
   const loaded = await loadManifest(root);
   const manifest = loaded.manifest;
-  const originalUrl = root.dataset.audioUrl ?? "";
+  const originalUrl = resolveAsset(manifest.audio.originalUrl, loaded.baseUrl) ?? root.dataset.audioUrl ?? "";
+  const georgian = root.dataset.language === "ka";
   const instrumentalUrl = resolveAsset(manifest.audio.instrumentalUrl, loaded.baseUrl);
   const hasInstrumental = Boolean(instrumentalUrl);
   // A prepared manifest states which guides it supports; older ones only imply it by having notes.
@@ -92,7 +93,7 @@ export async function mountKaraokeMode(root: HTMLElement): Promise<() => void> {
         badge("Karaoke", true, "Karaoke: AVAILABLE"),
       ].join("")}</div></div>
     <div class="karaoke-controls" role="group" aria-label="Karaoke controls">
-      ${group("Audio", `<button type="button" data-audio-mode="original" aria-pressed="true">Original</button><button type="button" data-audio-mode="instrumental" aria-pressed="false" ${hasInstrumental ? "" : "disabled title=\"Not prepared\""}>Instrumental</button><button type="button" data-audio-mode="guide" aria-pressed="false" ${hasInstrumental && hasGuide ? "" : "disabled title=\"Not prepared\""}>+ Guide</button>`)}
+      ${group(georgian ? "ვოკალი" : "Audio", `<button type="button" data-audio-mode="original" aria-pressed="true">${georgian ? "ვოკალით" : "With vocals"}</button><button type="button" data-audio-mode="instrumental" aria-pressed="false" ${hasInstrumental ? "" : "disabled title=\"Not prepared\""}>${georgian ? "ვოკალის გარეშე" : "Without vocals"}</button><button type="button" data-audio-mode="guide" aria-pressed="false" ${hasInstrumental && hasGuide ? "" : "disabled title=\"Not prepared\""}>+ Guide</button>`)}
       ${group("Lyrics", (["line", "word", "syllable"] as const).map((mode) => `<button type="button" data-lyric-mode="${mode}" aria-pressed="${mode === "word"}">${mode[0].toUpperCase()}${mode.slice(1)}</button>`).join(""))}
       ${group("Guide", (["off", "piano", "guitar"] as const).map((value) => { const enabled = value === "off" || (hasGuide && guideInstruments.includes(value)); return `<button type="button" data-guide="${value}" aria-pressed="${value === (hasGuide ? guideInstruments[0] : "off")}" ${enabled ? "" : "disabled title=\"Not prepared\""}>${value[0].toUpperCase()}${value.slice(1)}</button>`; }).join(""))}
       ${group("Chords", `<button type="button" data-chords aria-pressed="true">On</button><button type="button" data-chords-off aria-pressed="false">Off</button>`)}
