@@ -1,0 +1,133 @@
+{
+  "capturedAt": "2026-12-05T10:35:55.301525+00:00",
+  "codeCommit": "26aa023",
+  "packages": {
+    "generatedAt": "2026-12-05T10:35:17.491Z",
+    "report": [
+      {
+        "folder": "Rainbow",
+        "status": "ready",
+        "slug": "rainbow-sajaia",
+        "title": "ცისარტყელა",
+        "warnings": [],
+        "sourceSha256": "59525cd2fe6b500b5c64e5845fdfa24425818b5a16f60e510abc6d468cfea3b9",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\rainbow-sajaia\\59525cd2fe6b-450e1223cacb"
+      },
+      {
+        "folder": "ამოდის_მთვარე",
+        "status": "ready",
+        "slug": "the-moon-is-rising",
+        "title": "ამოდის მთვარე",
+        "warnings": [
+          "Line 2: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 3: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 8: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 9: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 27: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 28: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 29: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 30: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 37: rendered syllables differ from preview text; preserved as one timed phrase.",
+          "Line 38: rendered syllables differ from preview text; preserved as one timed phrase."
+        ],
+        "sourceSha256": "fd0dbddfae0ea8bb6868e2d9b9df9061eaa01b6ea9d52f20b133b82aef880767",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\the-moon-is-rising\\fd0dbddfae0e-417abaf6c25f"
+      },
+      {
+        "folder": "აღარ_მოხვიდე",
+        "status": "ready",
+        "slug": "source-060-2d461922",
+        "title": "აღარ მოხვიდე",
+        "warnings": [
+          "Line 40: rendered syllables differ from preview text; preserved as one timed phrase."
+        ],
+        "sourceSha256": "71c14d2c9f5716654933bce0a38bea32b9f7a7c93d60496d1e3ba05852aafc67",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-060-2d461922\\71c14d2c9f57-0df471a4fbd4"
+      },
+      {
+        "folder": "გაწყვეტილი_ლარი",
+        "status": "ready",
+        "slug": "source-085-1f0dee8e",
+        "title": "გაწყვეტილი ლარი",
+        "warnings": [
+          "Line 38: rendered syllables differ from preview text; preserved as one timed phrase."
+        ],
+        "sourceSha256": "46332dbd58d3c8477ebd78f9169fb29c9c78997e170e5b8ffe90dd281da50b64",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-085-1f0dee8e\\46332dbd58d3-29d1d1cdc3fd"
+      },
+      {
+        "folder": "გული_გავგზავნე_ქვეყნადა",
+        "status": "held",
+        "reason": "Published song match is ambiguous or absent: "
+      },
+      {
+        "folder": "გული_დაიქანცა",
+        "status": "ready",
+        "slug": "source-108-f475e2e2",
+        "title": "გული დაიქანცა",
+        "warnings": [],
+        "sourceSha256": "d8b773c1e4a04d70f9697ecd1cfb985945a7a9258e1c09f855dd66abe694b6c6",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-108-f475e2e2\\d8b773c1e4a0-0f5ae8218126"
+      },
+      {
+        "folder": "გხვდები",
+        "status": "held",
+        "reason": "Published song match is ambiguous or absent: youtube-fjxvowd39bc, source-046-72614a3e"
+      },
+      {
+        "folder": "ეგ_ყორნისფერი",
+        "status": "held",
+        "reason": "Published song has no authoritative lyrics."
+      },
+      {
+        "folder": "ზამთარი_როკი",
+        "status": "ready",
+        "slug": "winter",
+        "title": "ზამთარი",
+        "warnings": [],
+        "sourceSha256": "167fc47592841a9f5f998f8f7b093dc5409b098249d171a6be565137257142b9",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\winter\\167fc4759284-dd0ddd387632"
+      },
+      {
+        "folder": "თეთრი_ქვები",
+        "status": "held",
+        "reason": "Waiting for both completed MP4s and timing sidecars."
+      },
+      {
+        "folder": "ლეკის_ქალი",
+        "status": "ready",
+        "slug": "the-dagestani-girl",
+        "title": "ლეკის ქალი",
+        "warnings": [],
+        "sourceSha256": "95a1f0141468abe3d99f761eec38c8dd61a1b304c43a5064692e6dceb81096ed",
+        "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\the-dagestani-girl\\95a1f0141468-32b6b8f5a184"
+      },
+      {
+        "folder": "რა_მოგდის_ქალავ",
+        "status": "held",
+        "reason": "Waiting for both completed MP4s and timing sidecars."
+      },
+      {
+        "folder": "სიგიჟემდის_მიყვარდი_მაშინ",
+        "status": "held",
+        "reason": "Published song match is ambiguous or absent: youtube-ubdtc4t1zsc, source-035-d734d07e"
+      }
+    ]
+  },
+  "vocalVideos": 13,
+  "minusVideos": 11,
+  "rendererSha256": "4a4563e82e0f89e8632c10dbcd782a6588202a96ad6f201f6a4977b4c4aa0647",
+  "launcher": "@echo off\nsetlocal\nrem Git Bash supplies the runner's expected HOME on Windows without altering the parent environment.\ncd /d \"%~dp0\"\n\"C:\\Users\\Vaso\\AppData\\Local\\Programs\\Git\\bin\\bash.exe\" -c \"python -u render_karaoke_all.py --all\" > render_all.log 2>&1\nif errorlevel 1 exit /b 1\necho done >> render_all.log\n",
+  "renderProcessId": 24000,
+  "packageWatcherProcessId": 35516,
+  "tests": {
+    "typecheck": "passed",
+    "vitestFiles": 72,
+    "vitestTests": 477,
+    "build": "passed",
+    "poetryPages": 1285,
+    "performanceBudgets": "passed",
+    "browser": "1280px and 390px; prepared original audio, vocal toggle paused/playing position, no overflow or exceptions"
+  },
+  "publication": false
+}
