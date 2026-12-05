@@ -54,3 +54,11 @@ the outbox now contains DONE.json. The original clip, logs and FAILED.json are
 retained under done. Peak VRAM is null in the receipt because the first attempt
 did not persist its samples. The laptop can fetch the existing ID using its
 original client state. A measured run is still needed for peak VRAM.
+
+## Measurement queued on 2026-12-06
+
+PC3 staged `pc3_i2v_vram_20261206` with a byte-identical copy of the original
+81-frame queue ZIP (SHA-256
+`4528945f5755f8995073b7ebf6269484d93040885ef3ba4e90b20e365ef9e414`).
+Its DONE.json will report the sampled whole-GPU peak. The laptop can still
+fetch `laptop_i2v_test_20261204_1720` from the original outbox.
