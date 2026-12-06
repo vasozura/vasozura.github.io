@@ -475,3 +475,6 @@ PC3: 2026-12-06 — The scheduled worker claimed pc3_i2v_vram_20261206, a separa
 PC2: 2026-12-06 - Closed the Salon pilot after verifying all three MP4s decode and the Georgian README lists 26 bridges. Terminal heartbeat 572c9c9. The Startup shortcut remains. Next, the owner reviews the pilot before any work on other folders.
 
 PC3: 2026-12-06 — Staged 73 Adobe Stock review clips (234,044,294 bytes) under D:/ZuraQueue/outbox/adobe_stock_pc3. The 148-file package totals 245,895,568 bytes. All MP4s passed ffprobe and all payload files matched DONE.json. Next, the laptop fetches the package and records FETCHED.
+
+## 2026-12-06 — Claude (site promotion)
+Owner approved the site-promotion plan („კი ყველა“). Added Codex task „SEO: static song pages, song sitemap, Zura Alexandria branding“ (3rd in Open, after the two karaoke tasks). Next for Claude: after it deploys — Google Search Console (Porkbun TXT), site links in Zura Alexandria video descriptions (top 10 first, using `/song/<slug>/` URLs), Facebook posts.
