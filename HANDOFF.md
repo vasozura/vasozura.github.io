@@ -473,3 +473,5 @@ Task stays [~]. Render PID 24000 continues; temporary package watcher PID 35516 
 PC3: 2026-12-06 — The scheduled worker claimed pc3_i2v_vram_20261206, a separate measurement with the original 81-frame queue bytes. The RTX 4070 was at 100% utilization and the worker was waiting for its 60-second idle gate. Next, verify the measurement DONE.json, video and peak VRAM, and confirm the laptop fetched the original job.
 
 PC2: 2026-12-06 - Closed the Salon pilot after verifying all three MP4s decode and the Georgian README lists 26 bridges. Terminal heartbeat 572c9c9. The Startup shortcut remains. Next, the owner reviews the pilot before any work on other folders.
+
+PC3: 2026-12-06 — Staged 73 Adobe Stock review clips (234,044,294 bytes) under D:/ZuraQueue/outbox/adobe_stock_pc3. The 148-file package totals 245,895,568 bytes. All MP4s passed ffprobe and all payload files matched DONE.json. Next, the laptop fetches the package and records FETCHED.
