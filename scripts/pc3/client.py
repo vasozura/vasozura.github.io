@@ -169,6 +169,8 @@ class Client:
             return 'fetched'
         if not self.online():
             return 'pending (share offline)'
+        if (self.share / 'outbox' / root.name / 'REJECTED').is_file():
+            return 'rejected'
         for phase in ('failed', 'outbox', 'done', 'running', 'inbox'):
             if (self.share / phase / root.name).exists():
                 return dict(outbox='done', inbox='waiting').get(phase, phase)
@@ -179,6 +181,8 @@ class Client:
         if not self.online():
             return 'pending (share offline)'
         outbox = self.share / 'outbox' / root.name
+        if (outbox / 'REJECTED').is_file():
+            return 'rejected'
         receipt = outbox / 'DONE.json'
         if not receipt.is_file():
             return self.status(root)

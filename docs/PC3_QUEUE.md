@@ -62,3 +62,8 @@ PC3 staged `pc3_i2v_vram_20261206` with a byte-identical copy of the original
 `4528945f5755f8995073b7ebf6269484d93040885ef3ba4e90b20e365ef9e414`).
 Its DONE.json will report the sampled whole-GPU peak. The laptop can still
 fetch `laptop_i2v_test_20261204_1720` from the original outbox.
+
+
+## Test rejected on 2026-12-06
+
+The owner rejected the original clip. The outbox contains REJECTED, which the updated fetch helper honors. PC3 moved the repeat job intact to failed with CANCELLED on 2026-12-07 before WanGP started. Measure peak VRAM on the first real job. Both rejected MP4 copies remain pending direct owner authorization.
