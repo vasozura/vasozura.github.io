@@ -1,18 +1,16 @@
 {
-  "updated": "2026-12-05T03:50:44+04:00",
-  "pid": 29836,
+  "updated": "2026-12-06T12:09:44+04:00",
+  "pid": 26188,
   "last_log": [
-    "Waiting for 60 seconds of GPU idle for scene-0-junction-0135",
-    "Bridge checkpoint for scene 0, junction 135: ready",
-    "Scene 0 ready: 917.91s"
+    "ClipChain error: [Errno 13] Permission denied: 'D:\\\\ClipChainWork\\\\Salon\\\\pilot\\\\progress.json'"
   ],
   "gpu_busy_wait_min": 0.0,
   "running": false,
-  "stage": "done",
-  "scenes_done": 3,
+  "stage": "error",
+  "scenes_done": 0,
   "scenes_total": 3,
-  "bridges_done": 26,
-  "bridges_total": 26,
+  "bridges_done": 0,
+  "bridges_total": 0,
   "eta_hours": null,
-  "error": null
+  "error": "[Errno 13] Permission denied: 'D:\\\\ClipChainWork\\\\Salon\\\\pilot\\\\progress.json'"
 }
