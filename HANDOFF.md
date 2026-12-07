@@ -482,3 +482,6 @@ Owner approved the site-promotion plan („კი ყველა“). Added Cod
 
 
 PC3: 2026-12-07 - Canceled the repeat render before WanGP started and verified the job in failed. The laptop helper now honors REJECTED. Automatic approval review blocked deletion of the two rejected MP4 copies pending direct owner authorization. Next, update the laptop helper and measure peak VRAM on its first real job.
+
+
+PC3: 2026-12-08 - Reverified the repeat render cancellation and original outbox rejection marker, then closed the general queue task. Both rejected MP4 copies await direct owner authorization. Measure peak VRAM on the first real laptop job.
