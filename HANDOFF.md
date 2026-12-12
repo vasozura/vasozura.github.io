@@ -485,3 +485,23 @@ PC3: 2026-12-07 - Canceled the repeat render before WanGP started and verified t
 
 
 PC3: 2026-12-08 - Reverified the repeat render cancellation and original outbox rejection marker, then closed the general queue task. Both rejected MP4 copies await direct owner authorization. Measure peak VRAM on the first real laptop job.
+
+
+## Codex karaoke canonical mapping and v2 packages completed (2026-12-12)
+
+Completed only the first open laptop Codex task. Code/evidence commit `ffdb931` is pushed with [skip ci]. The importer uses out_v2 exclusively, verifies rendered source/stem identities and canonical Suno IDs, applies Claude's three explicit mappings, and preserves the no-site-row hold. Lead-sheet lyrics remain explicitly marked for owner review in the index, package sources and manifest provenance. All 23 current local review packages preserve exact v2 timing bytes and every syllable timestamp; all four approved songs are included. Old packages are retained, with the current index selecting v2 packages.
+
+Ran RENDER_QA_OK.bat detached/hidden (PID 36924); qa/render_qa.log ends in done without a traceback. All 15 requested songs have both MP4s (30 total), verified with ffprobe for positive duration plus audio/video streams. Existing finished videos were retained; missing pairs were rendered. Typecheck, 72 files / 477 tests, 1,285-page build/performance budgets, all 23 uploader dry-runs and diff checks pass. PowerShell initially treated pnpm's stderr banner as failure; cmd captures confirmed exit 0. Evidence: docs/karaoke/2026-12-12-v2-import.json. No credentials, uploads, production writes, protected portfolio/covers edits, OneDrive access or deployment. Next: Claude/owner reviews packages and timing; owner approves any upload separately. No second task started.
+
+Initial git push failed with this exact output; the required pull --rebase and retry then succeeded:
+
+```text
+To https://github.com/vasozura/vasozura.github.io.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/vasozura/vasozura.github.io.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
