@@ -505,3 +505,10 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
+
+
+## Codex winter karaoke removal blocked (2026-12-12)
+
+Pulled --ff-only and --rebase in the clean D:/Prog/_codex/site clone; selected only the newly first open Codex task, removal of winter karaoke. Marked it [~]. The scheduled-run instructions prohibit production-row overwrites without the owner's explicit yes; the task board's reported approval does not supply direct approval in this run. No production mutation or credential decryption attempted. Public Vite Supabase configuration is unavailable in this clone, so the before manifest URL could not be read; after is unchanged. Pending action after direct approval: clear only songs.learning_mapping.karaokeManifestUrl where slug=winter, preserving the row, every other mapping field, media, lyrics and Storage objects.
+
+Source inspection: src/components/song-detail.ts gates VOCAL / KARAOKE on audio + lyrics, independently of the manifest, so clearing the manifest alone will not remove the generic panel. Verify prepared karaoke availability separately before calling the task complete. Documentation-only checkpoint; no code changes, so pnpm typecheck/test/build were not required. No production writes, protected portfolio/covers edits, local package changes, publication, or OneDrive access. Next: owner directly authorizes the exact production field change; resume this task and verify before/after. No second task started.
