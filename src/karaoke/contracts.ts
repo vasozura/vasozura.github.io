@@ -138,7 +138,7 @@ export interface KaraokeProvenance {
   tool: string;
   analysis: string;
   stemSeparation: boolean;
-  lyricsSource: "song.lyrics";
+  lyricsSource: "song.lyrics" | "lead-sheet lyrics.txt (owner review required)";
   status: "verified" | "review";
   notes: string | null;
 }

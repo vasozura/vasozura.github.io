@@ -25,7 +25,18 @@ const releases: Release[] = await Promise.all((await readdir(releasesFolder)).fi
 const sheets = path.join(library, "_agent/sheets");
 const sheetEntries = await readdir(sheets, { recursive: true, withFileTypes: true });
 const sheetFolders = sheetEntries.filter(entry => entry.isFile() && entry.name === "leadsheet-input.json").map(entry => entry.parentPath);
-const renderRoot = path.join(library, "_agent/karaoke/out");
+// v1 timing was rejected by the owner. Never fall back to it on missing v2 media.
+const renderRoot = path.join(library, "_agent/karaoke/out_v2");
+const mapping = await json(argument("mapping") ?? "docs/karaoke/claude-mapping-2026-12-06.json") as {
+  folders: Record<string, { slug: string | null; lyrics?: string; why?: string }>;
+};
+const libraryPath = (value: string): string => {
+  if (!value.startsWith("LIB:")) throw new Error("Rendered audio source must be library-relative.");
+  const resolved = path.resolve(library, value.slice(4));
+  const relative = path.relative(library, resolved);
+  if (relative.startsWith("..") || path.isAbsolute(relative)) throw new Error("Rendered source escapes library.");
+  return resolved;
+};
 const probe = (file: string): number => {
   const result = spawnSync(argument("ffprobe") ?? "ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" });
   const duration = Number(result.stdout?.trim());
@@ -49,6 +60,8 @@ const report: Array<{ folder: string; status: "ready" | "held"; slug?: string; t
 await mkdir(destination, { recursive: true });
 for (const entry of (await readdir(renderRoot, { withFileTypes: true })).filter(item => item.isDirectory())) {
   try {
+    const override = mapping.folders[entry.name];
+    if (override?.slug === null) throw new Error(`Canonical mapping held: ${override.why ?? "no site row"}`);
     const rendered = path.join(renderRoot, entry.name);
     const vocalTiming = path.join(rendered, "karaoke_vocal.timing.json");
     const minusTiming = path.join(rendered, "karaoke_minus.timing.json");
@@ -64,25 +77,40 @@ for (const entry of (await readdir(renderRoot, { withFileTypes: true })).filter(
     const audios = new Set<string>();
     for (const release of matched) for (const audio of [release.audio_original, release.audio]) if (audio && await exists(audio)) { audios.add(path.resolve(audio)); break; }
     if (audios.size !== 1) throw new Error("Original release audio is missing or ambiguous.");
-    const original = [...audios][0]; const duration = probe(original);
+    const sources = await json(path.join(rendered, "sources.json")) as { vocal_audio: string; minus_audio: string };
+    const original = libraryPath(sources.vocal_audio);
+    if (!audios.has(original)) throw new Error("Rendered source differs from original release audio.");
+    const duration = probe(original);
     const info = await stat(original, { bigint: true });
     const fingerprint = createHash("sha256").update(`${original}|${info.size}|${info.mtimeNs}`).digest("hex");
     const stem = stems.find(item => item.name === fingerprint);
     if (!stem) throw new Error("No cached stem with this exact source fingerprint; duration alone is not identity.");
+    if (libraryPath(sources.minus_audio) !== path.resolve(stem.file)) throw new Error("Rendered stem differs from source fingerprint.");
     const rendererStem = stems.filter(item => Math.abs(item.duration - duration) < .6).sort((a, b) => Math.abs(a.duration - duration) - Math.abs(b.duration - duration))[0];
     if (rendererStem?.name !== stem.name) throw new Error("Renderer's duration-based stem choice differs from the source fingerprint.");
     for (const video of ["karaoke_vocal.mp4", "karaoke_minus.mp4"]) if (Math.abs(probe(path.join(rendered, video)) - duration) > .6) throw new Error("Rendered video/audio durations differ.");
     const matches = catalog.filter(song => song.status === "published" && !portfolio.hidden.includes(song.slug) && [song.title_ka, song.title_en].some(name => name && names.has(normalizedText(name))));
     const preferred = matches.filter(song => song.slug in portfolio.order);
-    const songs = preferred.length ? preferred : matches;
+    const songs = override?.slug
+      ? catalog.filter(song => song.slug === override.slug && song.status === "published" && !portfolio.hidden.includes(song.slug))
+      : preferred.length ? preferred : matches;
     if (songs.length !== 1) throw new Error(`Published song match is ambiguous or absent: ${songs.map(song => song.slug).join(", ")}`);
-    const song = songs[0]; const lyrics = (song.lyrics_ka ?? song.lyrics_en ?? "").replace(/\r\n/g, "\n").trim();
+    const song = songs[0];
+    if (override?.slug && !path.basename(original).startsWith(song.slug.split("-").at(-1)! + "__")) throw new Error("Canonical mapping does not match rendered Suno audio id.");
+    const reviewLyrics = override?.lyrics ? await readFile(override.lyrics, "utf8") : undefined;
+    const lyrics = (reviewLyrics ?? song.lyrics_ka ?? song.lyrics_en ?? "").replace(/\r\n/g, "\n").trim();
     if (!lyrics) throw new Error("Published song has no authoritative lyrics.");
     const checksum = await sha256(original);
     const { manifest, warnings } = manifestFromRenderedTiming(timing, { id: song.id, slug: song.slug, lyrics }, checksum, duration);
+    if (reviewLyrics !== undefined && manifest.provenance) {
+      const warning = "OWNER REVIEW REQUIRED: lyrics from lead-sheet lyrics.txt; not authoritative published lyrics.";
+      warnings.push(warning);
+      manifest.provenance.lyricsSource = "lead-sheet lyrics.txt (owner review required)";
+      manifest.provenance.notes += " " + warning;
+    }
     // A content-addressed package avoids replacing an earlier owner-reviewed package.
     const timingHash = createHash("sha256").update(await readFile(vocalTiming)).digest("hex").slice(0, 12);
-    const finalDir = path.join(destination, song.slug, checksum.slice(0, 12) + "-" + timingHash);
+    const finalDir = path.join(destination, song.slug, checksum.slice(0, 12) + "-" + timingHash + "-v2-" + createHash("sha256").update(lyrics).digest("hex").slice(0, 12) + (reviewLyrics === undefined ? "" : "-review"));
     if (await exists(path.join(finalDir, "manifest.json"))) {
       for (const file of ["original.mp3", "instrumental.mp3", "rendered-vocal.timing.json", "rendered-minus.timing.json"]) if (!await exists(path.join(finalDir, file))) throw new Error("Existing package is incomplete; retained for inspection.");
       report.push({ folder: entry.name, status: "ready", slug: song.slug, title: timing.title, warnings, sourceSha256: checksum, package: finalDir });
@@ -96,7 +124,7 @@ for (const entry of (await readdir(renderRoot, { withFileTypes: true })).filter(
     await copyFile(minusTiming, path.join(packageDir, "rendered-minus.timing.json"));
     await writeFile(path.join(packageDir, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
     await writeFile(path.join(packageDir, "upload-plan.json"), JSON.stringify(planKaraokeUpload(manifest), null, 2) + "\n");
-    await writeFile(path.join(packageDir, "sources.json"), JSON.stringify({ original, instrumental: stem.file, fingerprint, vocalTiming, minusTiming, originalSha256: checksum, timingSha256: await sha256(vocalTiming) }, null, 2) + "\n");
+    await writeFile(path.join(packageDir, "sources.json"), JSON.stringify({ original, instrumental: stem.file, fingerprint, vocalTiming, minusTiming, originalSha256: checksum, timingSha256: await sha256(vocalTiming), timingVersion: "v2", lyricsSource: override?.lyrics ?? "published catalog", ownerReviewRequired: true, warnings }, null, 2) + "\n");
     // The owner runs this from the same existing upload workflow; this run never executes it.
     const launcher = `@echo off\r\ncd /d "${process.cwd()}"\r\ncall pnpm.cmd publish:karaoke -- --input="${finalDir}" --dry-run\r\nif errorlevel 1 goto end\r\nset /p KARAOKE_APPROVAL=Publish this karaoke package using your owner-managed credential environment? Type yes: \r\nif /I "%KARAOKE_APPROVAL%"=="yes" call pnpm.cmd publish:karaoke -- --input="${finalDir}"\r\n:end\r\npause\r\n`;
     await writeFile(path.join(packageDir, "UPLOAD_AFTER_REVIEW.bat"), launcher);

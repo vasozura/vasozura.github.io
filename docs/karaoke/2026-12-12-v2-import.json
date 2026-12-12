@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-12T10:21:57.937386+00:00",
+  "readyPackages": 23,
+  "heldPackages": 19,
+  "ready": [
+    {
+      "folder": "ამოდის_მთვარე",
+      "status": "ready",
+      "slug": "the-moon-is-rising",
+      "title": "ამოდის მთვარე",
+      "warnings": [],
+      "sourceSha256": "fd0dbddfae0ea8bb6868e2d9b9df9061eaa01b6ea9d52f20b133b82aef880767",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\the-moon-is-rising\\fd0dbddfae0e-c0f406333ee4-v2-cd2b51f445fd"
+    },
+    {
+      "folder": "აღარ_მოხვიდე",
+      "status": "ready",
+      "slug": "source-060-2d461922",
+      "title": "აღარ მოხვიდე",
+      "warnings": [],
+      "sourceSha256": "71c14d2c9f5716654933bce0a38bea32b9f7a7c93d60496d1e3ba05852aafc67",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-060-2d461922\\71c14d2c9f57-4ae0f714f548-v2-f0571258536d"
+    },
+    {
+      "folder": "გაწყვეტილი_ლარი",
+      "status": "ready",
+      "slug": "source-085-1f0dee8e",
+      "title": "გაწყვეტილი ლარი",
+      "warnings": [],
+      "sourceSha256": "46332dbd58d3c8477ebd78f9169fb29c9c78997e170e5b8ffe90dd281da50b64",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-085-1f0dee8e\\46332dbd58d3-83bf7bf6b08f-v2-7cfe8c631a44"
+    },
+    {
+      "folder": "გული_დაიქანცა",
+      "status": "ready",
+      "slug": "source-108-f475e2e2",
+      "title": "გული დაიქანცა",
+      "warnings": [],
+      "sourceSha256": "d8b773c1e4a04d70f9697ecd1cfb985945a7a9258e1c09f855dd66abe694b6c6",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-108-f475e2e2\\d8b773c1e4a0-c6e987e99765-v2-ee4107713012"
+    },
+    {
+      "folder": "გხვდები",
+      "status": "ready",
+      "slug": "source-046-72614a3e",
+      "title": "გხვდები",
+      "warnings": [],
+      "sourceSha256": "e7b611583f25ff00aaf8e9236df370c3021bb1c1d51b2519e794d8bf5709fc98",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-046-72614a3e\\e7b611583f25-5b60175b7c63-v2-0dad7553eb58"
+    },
+    {
+      "folder": "ეგ_ყორნისფერი",
+      "status": "ready",
+      "slug": "source-008-ad1b2509",
+      "title": "ეგ ყორნისფერი",
+      "warnings": [
+        "OWNER REVIEW REQUIRED: lyrics from lead-sheet lyrics.txt; not authoritative published lyrics."
+      ],
+      "sourceSha256": "d91fe9d18e694e3ef9d496522810569a8c1987341c8999e1d57ae07638c06d84",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review"
+    },
+    {
+      "folder": "ზამთარი_როკი",
+      "status": "ready",
+      "slug": "winter",
+      "title": "ზამთარი",
+      "warnings": [],
+      "sourceSha256": "167fc47592841a9f5f998f8f7b093dc5409b098249d171a6be565137257142b9",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\winter\\167fc4759284-4819a075ee5f-v2-176197a7660b"
+    },
+    {
+      "folder": "თეთრი_ქვები",
+      "status": "ready",
+      "slug": "source-077-03be0987",
+      "title": "თეთრი ქვები",
+      "warnings": [],
+      "sourceSha256": "3f8ac22877b756d3d6184e3869c62e60acc4f3090dc3c71c09afb530acf7f833",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-077-03be0987\\3f8ac22877b7-af6f882a3f4a-v2-98a78bb65fd1"
+    },
+    {
+      "folder": "ლეკის_ქალი",
+      "status": "ready",
+      "slug": "the-dagestani-girl",
+      "title": "ლეკის ქალი",
+      "warnings": [],
+      "sourceSha256": "95a1f0141468abe3d99f761eec38c8dd61a1b304c43a5064692e6dceb81096ed",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\the-dagestani-girl\\95a1f0141468-fe86eb4fde2d-v2-9850b03398c9"
+    },
+    {
+      "folder": "ლურჯი_ქოლგა",
+      "status": "ready",
+      "slug": "source-076-f1d5af21",
+      "title": "ლურჯი ქოლგა",
+      "warnings": [],
+      "sourceSha256": "52933fadb60e8d9683c23bce0891c0a01b98d09b67bfb77f69a2ced1b6360fa4",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-076-f1d5af21\\52933fadb60e-d803f41bb018-v2-d1525b57f964"
+    },
+    {
+      "folder": "მაისი-თვრამეტი",
+      "status": "ready",
+      "slug": "source-079-af5b6af8",
+      "title": "მაისი-თვრამეტი",
+      "warnings": [],
+      "sourceSha256": "e7162702acc614e2b7190804a2c8d629f768cc4047b70c3e54663e79044163c7",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-079-af5b6af8\\e7162702acc6-18474c902567-v2-a117f89a01b3"
+    },
+    {
+      "folder": "მალე_მალე",
+      "status": "ready",
+      "slug": "come-on-hurry",
+      "title": "მალე, მალე",
+      "warnings": [],
+      "sourceSha256": "3bc39136c93cd9319b48da581af7bff4937ee23d882c5364d9d9405865970191",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\come-on-hurry\\3bc39136c93c-86d0129b1422-v2-c8ae95b9ee2b"
+    },
+    {
+      "folder": "მეზვრის_ღიღინი",
+      "status": "ready",
+      "slug": "source-009-a774e2e6",
+      "title": "მეზვრის ღიღინი",
+      "warnings": [],
+      "sourceSha256": "f62e5ac8cd2fa1b500babebfcff1eb51e03cf0f0b827a3b6e815b72736ee59d7",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-009-a774e2e6\\f62e5ac8cd2f-68cfc707b4aa-v2-5b0b579187e7"
+    },
+    {
+      "folder": "მთვარის_წვიმა",
+      "status": "ready",
+      "slug": "source-089-5c6c146f",
+      "title": "მთვარის წვიმა",
+      "warnings": [],
+      "sourceSha256": "f2c23b0d4daa3bb71afe6565e3a146804688a6b7915f0a79399d39da01da1b31",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-089-5c6c146f\\f2c23b0d4daa-52025e68b20f-v2-157296175b05"
+    },
+    {
+      "folder": "მიზეზიანი_ტრფობა",
+      "status": "ready",
+      "slug": "capricious-love",
+      "title": "მიზეზიანი ტრფობა",
+      "warnings": [],
+      "sourceSha256": "87d80cfb7200fab69cded44dcb74932692f3cf8be2d8accc3b1dc335995d55ee",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\capricious-love\\87d80cfb7200-035ac30f1044-v2-e353baec0a53"
+    },
+    {
+      "folder": "ნანინა_და_ოროველა",
+      "status": "ready",
+      "slug": "nanina-and-orovela",
+      "title": "ნანინა და ოროველა",
+      "warnings": [],
+      "sourceSha256": "a3a26c65c186dd69de72956643bb07b96a57af55e174eb646aea660284b5c248",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\nanina-and-orovela\\a3a26c65c186-549a41ccdf57-v2-c44f9886167f"
+    },
+    {
+      "folder": "ნასროლი_ტყვია",
+      "status": "ready",
+      "slug": "source-175-aaef531f",
+      "title": "ნასროლი ტყვია",
+      "warnings": [],
+      "sourceSha256": "3d50c37f85f9d34327198a447229b6c8394bbe22d073a953dd02365d939fd5a3",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-175-aaef531f\\3d50c37f85f9-aecd8b0f9fd0-v2-c3066ea90851"
+    },
+    {
+      "folder": "ნუღარ_აკვნესებ_მაგ_ფანდურს",
+      "status": "ready",
+      "slug": "dont-make-that-panduri-moan",
+      "title": "ნუღარ აკვნესებ მაგ ფანდურს",
+      "warnings": [],
+      "sourceSha256": "893f70983cb3d226e2276d67f7ec17ab4b46a833b6d937ad14e6cfaf735407d3",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\dont-make-that-panduri-moan\\893f70983cb3-43525785c473-v2-f87eeffc56af"
+    },
+    {
+      "folder": "პირველი-თოვლი",
+      "status": "ready",
+      "slug": "first-snow",
+      "title": "პირველი თოვლი",
+      "warnings": [],
+      "sourceSha256": "c9661d4cb9260472c43c2b75e2431a9c9334ea90210a53d5c895187d7304b146",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\first-snow\\c9661d4cb926-bf4451ad2561-v2-bfff87b86f91"
+    },
+    {
+      "folder": "რა_მოგდის_ქალავ",
+      "status": "ready",
+      "slug": "source-001-7f3b1beb",
+      "title": "რა მოგდის, ქალავ?",
+      "warnings": [],
+      "sourceSha256": "162fa9c23028d5f295725505c9f1a5e638877b7e25c1d2f2872ffbc15c28b3f4",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-001-7f3b1beb\\162fa9c23028-a9e08de49cb0-v2-e9e8887e07c3"
+    },
+    {
+      "folder": "რხევით_ნაზო",
+      "status": "ready",
+      "slug": "source-081-6d1c9abb",
+      "title": "რხევით ნაზო",
+      "warnings": [],
+      "sourceSha256": "a78ed2f50003c9bdac14629f10c5bf33a83850df11190d70062bf06b564e3ef9",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-081-6d1c9abb\\a78ed2f50003-9cbad532e894-v2-80d4d1ca5c8c"
+    },
+    {
+      "folder": "სვანური_მოტივებიდან",
+      "status": "ready",
+      "slug": "taflis-tvali",
+      "title": "თაფლის თვალი",
+      "warnings": [],
+      "sourceSha256": "a963496d1c16eb706667ae752912ca4ba8a764361ffc6d3e0dacf3dc927f5f11",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\taflis-tvali\\a963496d1c16-6d1726993a55-v2-c255465fb9ee"
+    },
+    {
+      "folder": "სიგიჟემდის_მიყვარდი_მაშინ",
+      "status": "ready",
+      "slug": "source-035-d734d07e",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ",
+      "warnings": [],
+      "sourceSha256": "ca733b63847cc67792852209914808104c7a51abd26d9f96ec2953d13fbb794e",
+      "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-035-d734d07e\\ca733b63847c-75110dd228e7-v2-61de433e3998"
+    }
+  ],
+  "held": [
+    {
+      "folder": "Rainbow",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "suno-2017ae41",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "suno-304f1b29",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "suno-4848401c",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "suno-af9a4bab",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "youtube-pj-pbzkdlus",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "გული_გავგზავნე_ქვეყნადა",
+      "status": "held",
+      "reason": "Canonical mapping held: audio cfffaee4 has no site row yet - belongs to the 'all new DistroKid songs on the site' task; hold."
+    },
+    {
+      "folder": "ლაღი_ნიავი",
+      "status": "held",
+      "reason": "Published song match is ambiguous or absent: "
+    },
+    {
+      "folder": "მე_შენის_ტრფობით",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "სანთლები",
+      "status": "held",
+      "reason": "Published song match is ambiguous or absent: "
+    },
+    {
+      "folder": "სარკეში",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "სპარსელ_ასულს",
+      "status": "held",
+      "reason": "Published song has no authoritative lyrics."
+    },
+    {
+      "folder": "ტყეს",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "ღია_ფანჯრიდან",
+      "status": "held",
+      "reason": "Published song match is ambiguous or absent: "
+    },
+    {
+      "folder": "ღმერთო",
+      "status": "held",
+      "reason": "Published song match is ambiguous or absent: "
+    },
+    {
+      "folder": "ყვავილს_შევჩივლებ",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "შევიშრობ_ცრემლსა",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "ხმაი_შენი",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    },
+    {
+      "folder": "ჰეი",
+      "status": "held",
+      "reason": "Waiting for both completed MP4s and timing sidecars."
+    }
+  ],
+  "renderedSongs": 15,
+  "renderedVideos": 30,
+  "batch": [
+    {
+      "folder": "რხევით_ნაზო",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 24863773,
+          "duration": 127.92
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 24848719,
+          "duration": 127.92
+        }
+      ]
+    },
+    {
+      "folder": "მიზეზიანი_ტრფობა",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 47710007,
+          "duration": 268.0
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 47724231,
+          "duration": 268.0
+        }
+      ]
+    },
+    {
+      "folder": "ზამთარი_როკი",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 13436721,
+          "duration": 290.6
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 13457664,
+          "duration": 290.6
+        }
+      ]
+    },
+    {
+      "folder": "ნასროლი_ტყვია",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 81763879,
+          "duration": 424.76
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 81756729,
+          "duration": 424.76
+        }
+      ]
+    },
+    {
+      "folder": "სანთლები",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 49458591,
+          "duration": 258.6
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 49477935,
+          "duration": 258.6
+        }
+      ]
+    },
+    {
+      "folder": "ღია_ფანჯრიდან",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 62903138,
+          "duration": 320.0
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 62951487,
+          "duration": 320.0
+        }
+      ]
+    },
+    {
+      "folder": "მთვარის_წვიმა",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 32318515,
+          "duration": 167.16
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 32327710,
+          "duration": 167.16
+        }
+      ]
+    },
+    {
+      "folder": "მაისი-თვრამეტი",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 47809596,
+          "duration": 244.92
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 47842069,
+          "duration": 244.92
+        }
+      ]
+    },
+    {
+      "folder": "ღმერთო",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 12062636,
+          "duration": 261.96
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 12072369,
+          "duration": 261.96
+        }
+      ]
+    },
+    {
+      "folder": "სვანური_მოტივებიდან",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 101735361,
+          "duration": 254.0
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 101780879,
+          "duration": 254.0
+        }
+      ]
+    },
+    {
+      "folder": "გაწყვეტილი_ლარი",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 38364720,
+          "duration": 194.44
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 38305676,
+          "duration": 194.44
+        }
+      ]
+    },
+    {
+      "folder": "გული_გავგზავნე_ქვეყნადა",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 42445177,
+          "duration": 232.4
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 42454679,
+          "duration": 232.4
+        }
+      ]
+    },
+    {
+      "folder": "სპარსელ_ასულს",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 55795785,
+          "duration": 337.88
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 55802285,
+          "duration": 337.88
+        }
+      ]
+    },
+    {
+      "folder": "ნუღარ_აკვნესებ_მაგ_ფანდურს",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 85387918,
+          "duration": 223.84
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 85410110,
+          "duration": 223.84
+        }
+      ]
+    },
+    {
+      "folder": "ლაღი_ნიავი",
+      "files": [
+        {
+          "file": "karaoke_vocal.mp4",
+          "bytes": 76395698,
+          "duration": 389.4
+        },
+        {
+          "file": "karaoke_minus.mp4",
+          "bytes": 76447788,
+          "duration": 389.4
+        }
+      ]
+    }
+  ],
+  "validation": "All ready packages preserve every v2 syllable timestamp and exact timing JSON bytes; three canonical mappings and the no-site-row hold verified; four approved songs included; lead-sheet lyric review warning verified; 30 batch videos ffprobe-valid with audio and video. Existing finished videos retained; batch rendered missing pairs, no force."
+}
