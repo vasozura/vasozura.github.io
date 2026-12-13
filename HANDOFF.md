@@ -512,3 +512,23 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 Pulled --ff-only and --rebase in the clean D:/Prog/_codex/site clone; selected only the newly first open Codex task, removal of winter karaoke. Marked it [~]. The scheduled-run instructions prohibit production-row overwrites without the owner's explicit yes; the task board's reported approval does not supply direct approval in this run. No production mutation or credential decryption attempted. Public Vite Supabase configuration is unavailable in this clone, so the before manifest URL could not be read; after is unchanged. Pending action after direct approval: clear only songs.learning_mapping.karaokeManifestUrl where slug=winter, preserving the row, every other mapping field, media, lyrics and Storage objects.
 
 Source inspection: src/components/song-detail.ts gates VOCAL / KARAOKE on audio + lyrics, independently of the manifest, so clearing the manifest alone will not remove the generic panel. Verify prepared karaoke availability separately before calling the task complete. Documentation-only checkpoint; no code changes, so pnpm typecheck/test/build were not required. No production writes, protected portfolio/covers edits, local package changes, publication, or OneDrive access. Next: owner directly authorizes the exact production field change; resume this task and verify before/after. No second task started.
+
+
+## Codex Film Builder blocked by active GPU work (2026-12-13)
+
+Pulled --ff-only and --rebase in the clean D:/Prog/_codex/site clone and took only the first open laptop Codex task. Read the complete local Film Builder specification and inspected existing scene/montage, studio, CLI and GPU-guard integration points. Two NVIDIA samples reported 100% GPU use (6408/6440 MiB); read-only process inspection identified existing Wan2GP PID 15772 running wgp.py --multiple-images --advanced. No process stopped or pilot submitted. Task stays [~]; implementation remains outstanding, 0 measured clips. Resume after the current GPU work ends and the normal idle gate passes. Exact Continue Last Video settings must still be mapped and validated; the saved FusioniX settings are not a continuation preset. See docs/FILM_BUILDER_2026-12-13.md.
+
+Documentation-only checkpoint; no code changes, so typecheck/test/build were not run. No application, media, Wan2GP settings, production data, protected portfolio/covers or OneDrive changes; nothing uploaded or published. No second task started.
+
+Initial git push failed with this exact output. The required pull --rebase also encountered an adjacent task-board conflict; resolved it by retaining the latest remote task board and applying only this run's Film Builder status/result lines.
+
+```text
+To https://github.com/vasozura/vasozura.github.io.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/vasozura/vasozura.github.io.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
