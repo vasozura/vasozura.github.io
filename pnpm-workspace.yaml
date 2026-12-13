@@ -1,5 +1,8 @@
 allowBuilds:
   esbuild: true
-  gl: false
 overrides:
   undici: 6.29.1
+  # gl is an optional dependency of opensheetmusicdisplay, used only for
+  # headless image rendering in Node. The site never uses it, and its
+  # build chain (node-gyp > tar 7.x) fails `pnpm audit --prod` in CI.
+  gl: '-'
