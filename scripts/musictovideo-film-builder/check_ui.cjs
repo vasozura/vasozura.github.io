@@ -1,0 +1,37 @@
+// Isolated, signed-out headless Chrome against the local acceptance fixture only.
+const { chromium } = require('C:/Users/Vaso/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const path = require('path');
+const fs = require('fs');
+(async()=>{
+ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8037/studio');
+ const frame=page.frameLocator('#filmBuilderPanel');
+ await frame.locator('#name').fill('UI acceptance');
+ await frame.locator('#base').fill('1. Landscape\n\n2. River');
+ await frame.locator('#dynamic').fill('1.1 Forward\n1.2 Clouds\n2.1 Water\n2.2 Back');
+ await frame.locator('#shared').uncheck();
+ if(await frame.locator('#references input').count()!==2)throw Error('per-scene reference fields missing');
+ await frame.locator('#shared').check();
+ await frame.locator('#references input').setInputFiles(path.resolve('tmp/film-builder-preview/ref.png'));
+ await frame.locator('#save').click();
+ await frame.locator('#scenes .scene').first().waitFor();
+ if(await frame.locator('#scenes img').count()!==2)throw Error('shared image not attached to both scenes');
+ if(await frame.locator('#merge').isEnabled())throw Error('merge enabled before final clips');
+ await frame.locator('.scene').first().locator('[data-upload=base]').setInputFiles(path.resolve('tmp/film-builder-preview/base.mp4'));
+ await frame.locator('.scene').first().locator('video').waitFor();
+ await page.locator('#filmBuilderPanel').screenshot({path:'tmp/film-builder-preview/desktop.png'});
+ await page.setViewportSize({width:390,height:844});
+ await page.waitForTimeout(500);
+ const overflow=await frame.locator('body').evaluate(e=>({body:e.scrollWidth,viewport:innerWidth}));
+ if(overflow.body>overflow.viewport+1)throw Error('Mobile horizontal overflow '+JSON.stringify(overflow));
+ await page.locator('#filmBuilderPanel').screenshot({path:'tmp/film-builder-preview/mobile.png'});
+ const iframeBox=await page.locator('#filmBuilderPanel').boundingBox();
+ const slideBox=await page.locator('#slideVideoBlock').boundingBox();
+ if(iframeBox.y<slideBox.y+slideBox.height)throw Error('Panel is not below slides');
+ if(iframeBox.height<1000)throw Error('Iframe did not resize to content');
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log(JSON.stringify({desktop:'passed',mobile:'passed',sharedAndPerSceneReferences:'passed',realBaseUpload:'passed',placement:'below slides',errors},null,2));
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ka"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ფილმის აწყობა</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101020;color:#e8e8f0;font:14px "Segoe UI",Sylfaen,sans-serif}h2{margin:0 0 12px}label{display:block;margin:12px 0 5px;color:#aaaac0}input,textarea,select,button{font:inherit;color:inherit;background:#19192b;border:1px solid #42425c;border-radius:7px;padding:10px;max-width:100%}input:not([type=checkbox]),textarea{width:100%}textarea{min-height:125px;resize:vertical}button{cursor:pointer;background:#42328a}button:disabled{opacity:.45;cursor:wait}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.row>*{flex:1 1 170px;min-width:0}.row>button{flex:0 1 auto;margin-top:12px}.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px}.scene{border:1px solid #42425c;border-radius:8px;padding:12px}video,img{width:100%;max-height:280px;object-fit:contain;background:#090910}small{color:#aaaac0}#status{white-space:pre-wrap;padding:12px;background:#19192b;border-radius:8px;margin-top:14px;overflow-wrap:anywhere}a{color:#b9afff}#editor[hidden]{display:none}
+</style>
+<h2>🎬 ფილმის აწყობა</h2>
+<small>მოამზადეთ სურათები → გადახედეთ → საყრდენი ვიდეოები → გადახედეთ → სცენების გაგრძელება → მონტაჟი.</small>
+<div class="row"><div><label for="projects">შენახული პროექტები</label><select id="projects"><option value="">ახალი პროექტი</option></select></div><button id="refresh">განახლება</button></div>
+<div id="create">
+<div class="row"><div><label for="name">ფილმის სახელი</label><input id="name" maxlength="100" placeholder="ჩემი ფილმი"></div><div><label for="quality">ხარისხი</label><select id="quality"><option>480</option><option>720</option><option>1080</option></select></div><div><label for="seconds">თითო ახალი კლიპი (5–10 წამი)</label><input id="seconds" type="number" min="5" max="10" step="0.5" value="5"></div></div>
+<div class="row"><div><label for="base">Scene base video — საყრდენი სცენები</label><textarea id="base" placeholder="1. მზის ამოსვლა მთებში&#10;&#10;2. მდინარის ხედი"></textarea></div><div><label for="dynamic">Scene dynamic video — გაგრძელებები</label><textarea id="dynamic" placeholder="1.1 კამერა ნელა მიიწევს წინ&#10;&#10;1.2 ღრუბლები მშვიდად მოძრაობს&#10;&#10;2.1 წყალი ჩქარდება&#10;&#10;2.2 კამერა ნელა შორდება"></textarea></div></div>
+<label><input id="shared" type="checkbox" checked> ერთი Reference სურათი ყველა სცენისთვის</label>
+<div id="references"></div>
+<button id="save">პროექტის შენახვა</button>
+</div>
+<div id="editor" hidden>
+<div class="row"><button data-action="images">1. სურათების გენერაცია</button><button data-action="bases">2. საყრდენი ვიდეოები</button><button data-action="chain">3. გაგრძელებების რიგში ჩასმა</button><button data-action="stop">შეჩერება</button><button id="new">ახალი პროექტი</button></div>
+<p><small>ატვირთული Reference გამოიყენება სცენის საწყის სურათად. გენერაცია ავსებს მხოლოდ ცარიელ სცენებს. სცენები და პრომპტები სრულდება რიგრიგობით; დაკავებული GPU-ის გათავისუფლებას რიგი ავტომატურად ელოდება.</small></p>
+<div class="scenes" id="scenes"></div>
+<div class="row"><div><label for="order">მონტაჟის რიგი (სცენების ნომრები მძიმით)</label><input id="order"></div><button id="merge">4. ერთ ფილმად გაერთიანება</button><button data-action="upscale" id="upscale">5. FlashVSR ×2</button></div>
+<p><small>გაერთიანებული ფილმი შეიცავს ვიდეოს აუდიოს გარეშე.</small></p>
+<div id="finished"></div>
+</div>
+<div id="status" role="status" aria-live="polite">მზადაა ახალი პროექტისთვის.</div>
+<script>
+const $=id=>document.getElementById(id);let current=null,busy=false;
+const states={draft:'მონახაზი',queued:'რიგშია',waiting_gpu:'GPU-ის გათავისუფლებას ელოდება',running:'მუშავდება',review_images:'გადახედეთ სურათებს',review_bases:'გადახედეთ საყრდენ ვიდეოებს',ready:'მზადაა',error:'შეცდომა'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fileURL=p=>`/film-builder/jobs/${current.id}/file?path=${encodeURIComponent(p)}`;
+async function api(path,body){let r=await fetch('/film-builder'+path,body instanceof FormData?{method:'POST',body}:body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok){let e=await r.json().catch(()=>({detail:r.statusText}));throw Error(e.detail)}return r.json()}
+async function act(fn){if(busy)return;busy=true;try{await fn()}catch(e){$('status').textContent=e.message}finally{busy=false;resize()}}
+function resize(){parent.postMessage({filmBuilderHeight:document.documentElement.scrollHeight},location.origin)}
+function refs(){let numbers=[...$('base').value.matchAll(/^\s*(\d+)[.)]\s+/gm)].map(m=>Number(m[1]));let ids=$('shared').checked?[0]:[...new Set(numbers)];let previous=new Map([...$('references').querySelectorAll('input')].map(e=>[e.dataset.n,e]));$('references').replaceChildren();for(let n of ids){let label=document.createElement('label');label.textContent=n?'Reference — სცენა '+n:'Reference — ყველა სცენისთვის';let input=previous.get(String(n))||document.createElement('input');input.type='file';input.accept='image/png,image/jpeg,image/webp';input.dataset.n=n;label.append(input);$('references').append(label)}resize()}
+async function list(){let jobs=await api('/jobs');$('projects').innerHTML='<option value="">ახალი პროექტი</option>'+jobs.map(j=>`<option value="${j.id}">${esc(j.name)} — ${esc(states[j.state]||j.state)}</option>`).join('');if(current)$('projects').value=current.id}
+async function upload(kind,n,file){let f=new FormData();f.append('kind',kind);f.append('scene',n);f.append('file',file);current=await api(`/jobs/${current.id}/upload`,f)}
+function render(){
+ $('create').hidden=!!current;$('editor').hidden=!current;if(!current)return resize();
+ $('status').textContent=`${current.name} · ${states[current.state]||current.state}\n${current.error||''}`;
+ let running=['queued','waiting_gpu','running'].includes(current.state);
+ document.querySelectorAll('[data-action]').forEach(b=>b.disabled=running&&b.dataset.action!=='stop');$('merge').disabled=running||current.scenes.some(s=>!s.final);$('upscale').disabled=running||!current.merged;
+ $('order').value=current.order.join(',');
+ $('scenes').innerHTML=current.scenes.map(s=>`<section class="scene" data-n="${s.number}"><h3>სცენა ${s.number}</h3><label>საყრდენი პრომპტი<textarea data-prompt>${esc(s.prompt)}</textarea></label><button data-edit ${running?'disabled':''}>პრომპტის შენახვა</button>${s.image?`<img alt="სცენა ${s.number}" src="${fileURL(s.image)}">`:''}<label>სურათის შეცვლა<input data-upload="image" type="file" accept="image/*" ${running?'disabled':''}></label>${s.base?`<label>საყრდენი ვიდეო</label><video controls preload="metadata" src="${fileURL(s.base)}"></video>`:''}<label>საყრდენი ვიდეოს ატვირთვა<input data-upload="base" type="file" accept="video/*" ${running?'disabled':''}></label><p>${s.dynamic.map((p,i)=>esc(`${s.number}.${i+1} ${p}`)).join('<br>')}</p><small>${s.steps.map((p,i)=>`${s.number}.${i+1}: ${p.seconds.toFixed(1)} წმ მუშაობა / ${p.duration.toFixed(1)} წმ ვიდეო`).join('<br>')}</small>${s.final?`<video controls preload="metadata" src="${fileURL(s.final)}"></video><div class="row"><input data-start type="number" min="0" value="0" step="0.1" aria-label="ჭრის დასაწყისი"><input data-end type="number" min="0" value="${s.steps.at(-1)?.duration||5}" step="0.1" aria-label="ჭრის დასასრული"><button data-trim ${running?'disabled':''}>ჭრა</button></div>`:''}<button data-regen ${running?'disabled':''}>საყრდენის თავიდან გენერაცია</button></section>`).join('');
+ $('finished').innerHTML=['merged','upscaled'].filter(k=>current[k]).map(k=>`<p>${k==='merged'?'გაერთიანებული ფილმი':'FlashVSR ×2'}</p><video controls src="${fileURL(current[k])}"></video><a href="${fileURL(current[k])}" download>ჩამოტვირთვა</a>`).join('');resize();
+}
+$('shared').onchange=refs;$('base').oninput=refs;refs();
+$('save').onclick=()=>act(async()=>{current=await api('/jobs',{name:$('name').value,quality:+$('quality').value,seconds:+$('seconds').value,base:$('base').value,dynamic:$('dynamic').value});for(let input of $('references').querySelectorAll('input'))if(input.files[0])await upload('image',input.dataset.n,input.files[0]);await list();render()});
+$('projects').onchange=()=>act(async()=>{current=$('projects').value?await api('/jobs/'+$('projects').value):null;render()});
+$('refresh').onclick=()=>act(async()=>{await list();if(current)current=await api('/jobs/'+current.id);render()});
+$('new').onclick=()=>{current=null;$('projects').value='';render()};
+document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>act(async()=>{current=await api(`/jobs/${current.id}/${b.dataset.action}`,{});render()}));
+$('merge').onclick=()=>act(async()=>{current=await api(`/jobs/${current.id}/merge`,{order:$('order').value.split(',').map(Number)});render()});
+$('scenes').onclick=e=>{let card=e.target.closest('[data-n]');if(!card)return;let n=+card.dataset.n,payload={scene:n};if(e.target.hasAttribute('data-edit'))payload.prompt=card.querySelector('[data-prompt]').value;else if(e.target.hasAttribute('data-trim'))payload.trim=[+card.querySelector('[data-start]').value,+card.querySelector('[data-end]').value];else if(e.target.hasAttribute('data-regen'))payload.regenerate=true;else return;act(async()=>{current=await api(`/jobs/${current.id}/edit`,payload);render()})};
+$('scenes').onchange=e=>{if(!e.target.dataset.upload||!e.target.files[0])return;act(async()=>{await upload(e.target.dataset.upload,+e.target.closest('[data-n]').dataset.n,e.target.files[0]);render()})};
+setInterval(()=>{if(current&&!busy&&['queued','waiting_gpu','running'].includes(current.state))act(async()=>{let next=await api('/jobs/'+current.id);if(JSON.stringify(next)!==JSON.stringify(current)){current=next;render()}})},5000);
+new ResizeObserver(resize).observe(document.body);act(list);
+</script></html>

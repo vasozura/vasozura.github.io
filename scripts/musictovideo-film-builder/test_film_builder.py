@@ -1,0 +1,244 @@
+"""Meaningful offline recovery, ownership and real ffmpeg integration tests."""
+import copy
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+import unittest
+from unittest.mock import patch
+import sys
+
+sys.path.insert(0, str(Path(__file__).parent))
+import film_builder as fb
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+from PIL import Image
+
+
+class FakeRuntime:
+    def __init__(self, root):
+        self.app = root / 'wan'
+        self.calls = []
+        self.fail = None
+        self.no_growth = False
+
+    def images(self, job, scene, queue):
+        fb.save(queue, {'kind': 'image'})
+        return queue
+
+    def base(self, job, scene, queue):
+        fb.save(queue, {'kind': 'base'})
+        return queue
+
+    def continuation(self, job, prompt, source, queue):
+        fb.save(queue, {'kind': 'dynamic', 'source': str(source), 'prompt': prompt})
+        return queue
+
+    def upscale(self, job, source, queue):
+        fb.save(queue, {'kind': 'upscale', 'source': str(source)})
+        return queue
+
+    def run(self, job, queue, output):
+        settings = json.loads(queue.read_text(encoding='utf-8'))
+        self.calls.append(settings)
+        if self.fail == len(self.calls):
+            raise RuntimeError('simulated interruption')
+        if settings['kind'] == 'image':
+            Image.new('RGB', (32, 32)).save(output / 'image.png')
+        else:
+            duration = 5
+            if 'source' in settings:
+                duration = float(Path(settings['source']).read_text())
+                if settings['kind'] == 'dynamic' and not self.no_growth:
+                    duration += 5
+            (output / 'video.mp4').write_text(str(duration))
+
+
+class FilmTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.patches = [patch.object(fb, 'ROOT', self.root / 'jobs'), patch.object(fb, 'FILMS', self.root / 'Films')]
+        for p in self.patches:
+            p.start()
+        self.runtime = FakeRuntime(self.root)
+        self.payload = dict(name='ტესტი', quality=480, seconds=5,
+            base='1. Mountain\n\n2. River', dynamic='1.1 Forward\n\n1.2 Clouds\n\n2.1 Water\n\n2.2 Back')
+        self.info = patch.object(fb, 'media_info', side_effect=lambda p: dict(duration=float(Path(p).read_text()), width=832, height=480))
+        self.info.start()
+
+    def tearDown(self):
+        self.info.stop()
+        for p in self.patches:
+            p.stop()
+        self.tmp.cleanup()
+
+    def run_worker(self, job, action):
+        job['action'] = action
+        fb.persist(job)
+        with patch.object(fb, 'Runtime', return_value=self.runtime):
+            fb.worker(job['id'])
+        return fb.load(job['id'])
+
+    def test_parser_rejects_orphans_duplicates_and_gaps(self):
+        for change in ({'base': '2. Lost'}, {'dynamic': '1.1 A\n1.1 B'}, {'dynamic': '3.1 A'},
+                       {'dynamic': '1.2 Gap'}, {'name': '../escape'}, {'name': 'CON'}, {'seconds': float('nan')}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                fb.create(self.payload | change)
+        self.assertEqual(fb.numbered('1. First line\nsecond line\n\n2. Next')[1], 'First line\nsecond line')
+
+    def test_chain_recovery_uses_exact_predecessor_and_preserves_other_outputs(self):
+        unrelated = self.runtime.app / 'outputs' / 'owner.mp4'
+        unrelated.parent.mkdir(parents=True)
+        unrelated.write_text('OWNER')
+        job = self.run_worker(fb.create(self.payload), 'images')
+        self.assertEqual(job['state'], 'review_images')
+        job = self.run_worker(job, 'bases')
+        self.assertEqual(job['state'], 'review_bases')
+        self.runtime.fail = len(self.runtime.calls) + 2
+        job = self.run_worker(job, 'chain')
+        self.assertEqual(job['state'], 'error')
+        self.assertEqual(len(job['scenes'][0]['steps']), 1)
+        self.runtime.fail = None
+        calls = len(self.runtime.calls)
+        job = self.run_worker(job, 'chain')
+        self.assertEqual(job['state'], 'ready')
+        self.assertEqual(len(self.runtime.calls) - calls, 3)
+        self.assertEqual([s['steps'][-1]['duration'] for s in job['scenes']], [15, 15])
+        self.assertEqual(unrelated.read_text(), 'OWNER')
+        self.assertFalse(list(fb.job_dir(job['id']).glob('basevideo*')))
+        self.assertEqual(len(list(fb.FILMS.rglob('*.mp4'))), 2)
+        before = len(self.runtime.calls)
+        self.run_worker(job, 'chain')
+        self.assertEqual(len(self.runtime.calls), before)
+        for entry in job['scenes']:
+            self.assertTrue(fb.artifact(job, entry['final']).exists())
+            self.assertTrue(fb.artifact(job, entry['base']).exists())
+
+    def test_no_growth_retains_media_and_does_not_finalize(self):
+        job = self.run_worker(fb.create(self.payload), 'images')
+        job = self.run_worker(job, 'bases')
+        self.runtime.no_growth = True
+        job = self.run_worker(job, 'chain')
+        self.assertEqual(job['state'], 'error')
+        self.assertIn('did not grow', job['error'])
+        self.assertFalse(job['scenes'][0]['final'])
+        self.assertTrue(list(fb.job_dir(job['id']).glob('work/dynamic_*/output/*.mp4')))
+
+    def test_regenerate_creates_new_revision_and_rebuilds_once(self):
+        job = self.run_worker(fb.create(self.payload), 'pilot')
+        previous = fb.artifact(job, job['scenes'][0]['final']).read_bytes()
+        job = fb.edit(job, {'scene': 1, 'regenerate': True})
+        self.assertTrue(list((fb.job_dir(job['id']) / 'final').glob('old_*')))
+        job = self.run_worker(job, 'bases')
+        job = self.run_worker(job, 'chain')
+        self.assertEqual(job['state'], 'ready')
+        self.assertEqual(fb.artifact(job, job['scenes'][0]['final']).read_bytes(), previous)
+        self.assertEqual(len(list(fb.FILMS.rglob('*.mp4'))), 3)
+
+    def test_lock_rejects_concurrent_worker_or_edit(self):
+        job = fb.create(self.payload)
+        with fb.idle_job(job['id']):
+            with self.assertRaises(OSError):
+                with fb.idle_job(job['id']):
+                    self.fail('lock was not held')
+
+    def test_api_upload_shared_image_and_reject_traversal(self):
+        app = FastAPI()
+        app.include_router(fb.router())
+        client = TestClient(app)
+        response = client.post('/film-builder/jobs', json=self.payload)
+        self.assertEqual(response.status_code, 200)
+        job = response.json()
+        image = self.root / 'ref.png'
+        Image.new('RGB', (32, 32)).save(image)
+        response = client.post(f'/film-builder/jobs/{job["id"]}/upload', data={'kind': 'image', 'scene': '0'}, files={'file': ('ref.png', image.read_bytes(), 'image/png')})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(len({s['image'] for s in response.json()['scenes']}), 1)
+        with self.assertRaises(ValueError):
+            fb.artifact(job, '../escape')
+        with fb.idle_job(job['id']):
+            self.assertEqual(client.post(f'/film-builder/jobs/{job["id"]}/edit', json={'scene': 1, 'regenerate': True}).status_code, 409)
+
+    def test_pending_launch_prevents_second_click(self):
+        job = fb.create(self.payload)
+        with patch.object(fb.subprocess, 'Popen') as spawn:
+            fb.launch(job, 'images')
+            with self.assertRaises(ValueError):
+                fb.launch(job, 'images')
+            self.assertEqual(spawn.call_count, 1)
+
+    def test_runtime_exact_settings_and_upscale(self):
+        job = fb.create(self.payload)
+        runtime = fb.Runtime.__new__(fb.Runtime)
+        runtime.app = self.runtime.app
+        defaults = runtime.app / 'defaults' / (fb.MODEL + '.json')
+        fb.save(defaults, {'model': {'architecture': 'vace_14B'}, 'num_inference_steps': 10})
+        original = defaults.read_bytes()
+        queue = self.root / 'queue.json'
+        runtime.continuation(job, 'Continue', Path('exact_previous.mp4'), queue)
+        settings = json.loads(queue.read_text())
+        self.assertEqual(settings['image_prompt_type'], 'V')
+        self.assertEqual(settings['video_source'], 'exact_previous.mp4')
+        self.assertEqual(settings['keep_frames_video_source'], '')
+        self.assertEqual(settings['video_length'], 81)
+        self.assertEqual(settings['model_type'], fb.MODEL)
+        self.assertEqual(defaults.read_bytes(), original)
+        runtime.upscale(job, Path('merged.mp4'), queue)
+        self.assertEqual(json.loads(queue.read_text())['spatial_upsampling'], 'flashvsr*2')
+
+    def test_installer_is_idempotent_and_registers_before_server_start(self):
+        import install
+        target = self.root / 'Program'
+        target.mkdir()
+        (target / 'main.py').write_text('app = object()\nif __name__ == "__main__":\n    print("serve")\n')
+        (target / 'ui.html').write_text('<div>\n<div id="slideVideoBlock"></div>\n</div>\n\n<script>hi()</script>')
+        with patch.object(install.time, 'strftime', return_value='first'):
+            install.install(target)
+        first = {name: (target / name).read_bytes() for name in ('main.py', 'ui.html')}
+        with patch.object(install.time, 'strftime', return_value='second'):
+            install.install(target)
+        for name, content in first.items():
+            self.assertEqual((target / name).read_bytes(), content)
+        source = (target / 'main.py').read_text()
+        self.assertLess(source.index('app.include_router'), source.index('if __name__'))
+
+    def test_gpu_busy_retries_without_launching_parallel_cli(self):
+        runtime = fb.Runtime.__new__(fb.Runtime)
+        from unittest.mock import Mock
+        runtime.cfg = Mock()
+        runtime.cli = Mock()
+        runtime.cli.start.side_effect = [RuntimeError('GPU is busy (100%)'), {'run_id': 'ok', 'done': True, 'state': 'ok'}]
+        job = fb.create(self.payload)
+        with patch.object(fb.time, 'sleep'):
+            runtime.run(job, self.root / 'q.json', self.root / 'out')
+        self.assertEqual(runtime.cli.start.call_count, 2)
+        self.assertEqual(fb.load(job['id'])['state'], 'running')
+
+    @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'), 'ffmpeg required')
+    def test_real_trim_merge_duration_order_and_repeated_merge(self):
+        self.info.stop()
+        job = fb.create(self.payload)
+        final = fb.job_dir(job['id']) / 'final'
+        final.mkdir()
+        for scene, color in zip(job['scenes'], ('red', 'blue')):
+            path = final / f'{scene["number"]}.mp4'
+            subprocess.run(['ffmpeg', '-v', 'error', '-nostdin', '-n', '-f', 'lavfi', '-i', f'color={color}:s=64x48:r=16:d=2', '-c:v', 'libx264', str(path)], check=True, creationflags=fb.FLAGS)
+            scene['final'] = path.relative_to(fb.job_dir(job['id'])).as_posix()
+        fb.persist(job)
+        job = fb.edit(job, {'scene': 1, 'trim': [0.5, 1.5]})
+        self.assertAlmostEqual(fb.media_info(fb.artifact(job, job['scenes'][0]['final']))['duration'], 1, delta=.15)
+        job = fb.merge(job, [2, 1])
+        self.assertAlmostEqual(fb.media_info(fb.artifact(job, job['merged']))['duration'], 3, delta=.2)
+        with self.assertRaises(ValueError):
+            fb.merge(job, [1, 1])
+        old = job['merged']
+        job = fb.merge(job, [1, 2])
+        self.assertNotEqual(old, job['merged'])
+        self.assertTrue(fb.artifact(job, old).exists())
+
+
+if __name__ == '__main__':
+    unittest.main()
