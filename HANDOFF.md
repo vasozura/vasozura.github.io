@@ -532,3 +532,10 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
+
+
+## Codex Suno WAV access blocked (2026-12-14)
+
+Pulled --ff-only (with Git sandbox escalation after FETCH_HEAD permission denial), read AGENTS.md, task board and newest handoff, then pulled --rebase before editing. Continued only the first open laptop Codex task: Published Suno WAVs and newest songs for DistroKid. Browser inventory reported "Browsers: Error: The browser access host is unavailable". Selecting the existing Chrome Suno window returned exactly "Computer Use was not approved to use Google Chrome". No further browser retry or alternate authentication attempted. Task remains [~] with an explicit browser-access blocker so later scheduled runs can skip it as instructed; Claude handles access.
+
+Read local download inventory/ledger only; no c1234400-named file found in C:/Users/Vaso/Downloads. No downloads or Published-version/counter verification; no additional DistroKid-ready songs claimed. Ledger, release sheets and control page unchanged (browser denied). No second task started. Documentation-only change, so pnpm typecheck/test/build were not required. No production writes, publication, protected portfolio/covers edits or OneDrive access. Next: Claude restores approved browser access and verifies Published versions before downloading or remapping audio.
