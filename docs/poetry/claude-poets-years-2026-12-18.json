@@ -1,0 +1,535 @@
+{
+ "createdBy": "Claude 2026-12-18 (night shift)",
+ "rule": "owner: death <= 1955; years verified from the listed URLs; Codex copies ready entries into scripts/poetry/poets-meta.json (add bioKa/bioEn, translationStatus original)",
+ "ready": [
+  {
+   "fileKey": "Besiki",
+   "slug": "besiki",
+   "nameKa": "ბესიკი (ბესარიონ გაბაშვილი)",
+   "nameEn": "Besiki (Besarion Gabashvili)",
+   "birthYear": 1750,
+   "deathYear": 1791,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Besiki"
+   ],
+   "confidence": "high",
+   "note": "Died 25 Jan 1791 (Iași)."
+  },
+  {
+   "fileKey": "Irodion_Evdoshvili",
+   "slug": "irodion-evdoshvili",
+   "nameKa": "იროდიონ ევდოშვილი",
+   "nameEn": "Irodion Evdoshvili",
+   "birthYear": 1873,
+   "deathYear": 1916,
+   "sources": [
+    "https://dspace.nplg.gov.ge/handle/1234/146988"
+   ],
+   "confidence": "medium",
+   "note": "From NPLG Iverieli catalogue subject heading 'ევდოშვილი (ხოსიტაშვილი), იროდიონ (1873-1916)'. ka.wikipedia page could not be fetched."
+  },
+  {
+   "fileKey": "Shio_Mghvimeli",
+   "slug": "shio-mghvimeli",
+   "nameKa": "შიო მღვიმელი",
+   "nameEn": "Shio Mghvimeli",
+   "birthYear": 1866,
+   "deathYear": 1933,
+   "sources": [
+    "https://www.allgeo.org/index.php/ka/2018-12-12-16-13-02/2020-01-12-22-04-41",
+    "https://dspace.nplg.gov.ge/handle/1234/186102"
+   ],
+   "confidence": "medium",
+   "note": "Real name Shio Kuchukishvili. allgeo.org: b. 12 Feb 1866 Breti, d. 29 Dec 1933 Tbilisi. NPLG catalogue heading reads 1866-1966 (apparently a typo). nplg.gov.ge/bios/ka/00000757 exists but was unreachable."
+  },
+  {
+   "fileKey": "Shalva_Karmeli",
+   "slug": "shalva-karmeli",
+   "nameKa": "შალვა კარმელი",
+   "nameEn": "Shalva Karmeli",
+   "birthYear": 1899,
+   "deathYear": 1923,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/16849"
+   ],
+   "confidence": "high",
+   "note": "Real name Shalva Gogiashvili; born and died in Kutaisi (d. 25 Jan 1923)."
+  },
+  {
+   "fileKey": "Razden_Gvetadze",
+   "slug": "razhden-gvetadze",
+   "nameKa": "რაჟდენ გვეტაძე",
+   "nameEn": "Razhden Gvetadze",
+   "birthYear": 1897,
+   "deathYear": 1952,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razhden_Gvetadze"
+   ],
+   "confidence": "high",
+   "note": "29 Jul 1897 – 1 Dec 1952."
+  },
+  {
+   "fileKey": "Nikolo_Mitsishvili",
+   "slug": "nikolo-mitsishvili",
+   "nameKa": "ნიკოლო მიწიშვილი",
+   "nameEn": "Nikolo Mitsishvili",
+   "birthYear": 1896,
+   "deathYear": 1937,
+   "sources": [
+    "https://intelekti.ge/author.php?id=32"
+   ],
+   "confidence": "high",
+   "note": "Blue Horns member, real name Nikoloz Sirbiladze; 8 Nov 1896 – 13 Jul 1937 (executed)."
+  },
+  {
+   "fileKey": "Dutu_Megreli",
+   "slug": "dutu-megreli",
+   "nameKa": "დუტუ მეგრელი",
+   "nameEn": "Dutu Megreli",
+   "birthYear": 1867,
+   "deathYear": 1938,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/30522"
+   ],
+   "confidence": "high",
+   "note": "Real name Dimitri Khoshtaria; 26 Oct 1867 Sujuna – 13 Mar 1938 Tbilisi."
+  },
+  {
+   "fileKey": "Grigol_Orbeliani",
+   "slug": "grigol-orbeliani",
+   "nameKa": "გრიგოლ ორბელიანი",
+   "nameEn": "Grigol Orbeliani",
+   "birthYear": 1804,
+   "deathYear": 1883,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grigol_Orbeliani"
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "fileKey": "Ietim_Gurji",
+   "slug": "ietim-gurji",
+   "nameKa": "იეთიმ გურჯი",
+   "nameEn": "Ietim Gurji",
+   "birthYear": 1875,
+   "deathYear": 1940,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/form_eng/956"
+   ],
+   "confidence": "high",
+   "note": "Ashugh; real name Ietim Dabghishvili; d. 15 Jul 1940 Tbilisi."
+  },
+  {
+   "fileKey": "Ioseb_Davitashvili",
+   "slug": "ioseb-davitashvili",
+   "nameKa": "იოსებ დავითაშვილი",
+   "nameEn": "Ioseb Davitashvili",
+   "birthYear": 1850,
+   "deathYear": 1887,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/28486"
+   ],
+   "confidence": "high",
+   "note": "b. Gardateni (Gori), d. Telavi."
+  },
+  {
+   "fileKey": "Mikha_Khelashvili",
+   "slug": "mikha-khelashvili",
+   "nameKa": "მიხა ხელაშვილი",
+   "nameEn": "Mikha Khelashvili",
+   "birthYear": 1900,
+   "deathYear": 1925,
+   "sources": [
+    "https://geonecropol.ge/mixa-xelashvili/",
+    "https://www.primetime.ge/news/kultura/mikha-khelashvilis-aqamde-utsnobi-faqti-25-ianvari-ert-dghes-dabadebul-gardatsvlili-poetis-dghea",
+    "https://dspace.nplg.gov.ge/handle/1234/231505"
+   ],
+   "confidence": "high",
+   "note": "Born and killed on 25 January (1900 / 1925)."
+  },
+  {
+   "fileKey": "Archil_II",
+   "slug": "archil-ii",
+   "nameKa": "არჩილ II",
+   "nameEn": "Archil II (King of Imereti and Kakheti)",
+   "birthYear": 1647,
+   "deathYear": 1713,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archil_II"
+   ],
+   "confidence": "high",
+   "note": "Life years. Reigns: Kakheti 1664–1675; Imereti 1661–63, 1678–79, 1690–91, 1695–96, 1698. Died 16 Apr 1713 Moscow."
+  },
+  {
+   "fileKey": "Ioseb_Bakradze",
+   "slug": "ioseb-bakradze",
+   "nameKa": "იოსებ ბაქრაძე",
+   "nameEn": "Ioseb Bakradze",
+   "birthYear": 1850,
+   "deathYear": 1904,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/23608"
+   ],
+   "confidence": "high",
+   "note": "Identity: Ioseb Zosimes dze Bakradze, 19th-c. poet, publicist, translator (Byron, Scott); some poems became folk songs. Encyclopedia does not call him a teacher. b. Arbo (Gori) 1 Feb 1850, d. Tbilisi 14 May 1904."
+  },
+  {
+   "fileKey": "Shalva_Amirejibi",
+   "slug": "shalva-amirejibi",
+   "nameKa": "შალვა ამირეჯიბი",
+   "nameEn": "Shalva Amirejibi",
+   "birthYear": 1887,
+   "deathYear": 1943,
+   "sources": [
+    "https://www.georgianencyclopedia.ge/en/pdf-export/20494"
+   ],
+   "confidence": "high",
+   "note": "Poet and political émigré; died Paris, July 1943."
+  },
+  {
+   "fileKey": "Kote_Makashvili",
+   "slug": "kote-makashvili",
+   "nameKa": "კოტე მაყაშვილი",
+   "nameEn": "Kote Makashvili",
+   "birthYear": 1875,
+   "deathYear": 1927,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/30142",
+    "https://parliament.ge/en/media/news/parlamentshi-kote-maqashvilis-150-tslis-iubilesadmi-midzghvnili-ghonisdzieba-gaimarta"
+   ],
+   "confidence": "high",
+   "note": "Encyclopedia: 1875 (Nov) – 29 Aug 1927; Parliament marked his 150th anniversary (2025)."
+  },
+  {
+   "fileKey": "Vladimer_Ubilava",
+   "slug": "vladimer-ubilava",
+   "nameKa": "ვლადიმერ უბილავა",
+   "nameEn": "Vladimer Ubilava",
+   "birthYear": 1914,
+   "deathYear": 1942,
+   "sources": [
+    "https://dspace.nplg.gov.ge/handle/1234/205571?locale=en",
+    "https://sputnik-georgia.com/20210508/frontze-dagupuli-qartveli-poetebi-245178942.html"
+   ],
+   "confidence": "medium",
+   "note": "NPLG catalogue heading 'უბილავა, ვლადიმერ (1914-1942)'; Sputnik: killed at the front in 1942 aged 27, born in Chala (Tsalenjikha). nplg bios/00009136 unreachable."
+  },
+  {
+   "fileKey": "Ilo_Mosashvili",
+   "slug": "ilo-mosashvili",
+   "nameKa": "ილო მოსაშვილი",
+   "nameEn": "Ilo Mosashvili",
+   "birthYear": 1896,
+   "deathYear": 1954,
+   "sources": [
+    "https://www.wikiwand.com/en/articles/Ilo_Mosashvili"
+   ],
+   "confidence": "high",
+   "note": "7 Jan 1896 – 4 Aug 1954 (en.wikipedia mirror via Wikiwand)."
+  },
+  {
+   "fileKey": "Aleksandre_Sajaia",
+   "slug": "aleksandre-sajaia",
+   "nameKa": "ალექსანდრე საჯაია",
+   "nameEn": "Aleksandre Sajaia",
+   "birthYear": 1916,
+   "deathYear": 1944,
+   "sources": [
+    "https://geonecropol.ge/aleqsandre-sajaia/",
+    "https://dspace.nplg.gov.ge/handle/1234/200962"
+   ],
+   "confidence": "high",
+   "note": "WWII-era poet, b. Odishi (Zugdidi)."
+  },
+  {
+   "fileKey": "Tedo_Razikashvili",
+   "slug": "tedo-razikashvili",
+   "nameKa": "თედო რაზიკაშვილი",
+   "nameEn": "Tedo Razikashvili",
+   "birthYear": 1869,
+   "deathYear": 1922,
+   "sources": [
+    "https://www.antinikotini.com/b-a/tedo-razikashvili",
+    "https://webmix.ge/tedo1/natesavebi.html"
+   ],
+   "confidence": "medium",
+   "note": "Brother of Vazha-Pshavela; b. Chargali, killed 19 Jan 1922. Sources are secondary sites; nplg.gov.ge/ilia/ka/00002052 and ka.wikipedia were unreachable."
+  },
+  {
+   "fileKey": "Vakhtang_Orbeliani",
+   "slug": "vakhtang-orbeliani",
+   "nameKa": "ვახტანგ ორბელიანი",
+   "nameEn": "Vakhtang Orbeliani",
+   "birthYear": 1812,
+   "deathYear": 1890,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vakhtang_Orbeliani"
+   ],
+   "confidence": "high",
+   "note": "5 Apr 1812 – 29 Sep 1890."
+  },
+  {
+   "fileKey": "Davit_Machabeli",
+   "slug": "davit-machabeli",
+   "nameKa": "დავით მაჩაბელი",
+   "nameEn": "Davit Machabeli",
+   "birthYear": 1814,
+   "deathYear": 1873,
+   "sources": [
+    "https://georgianencyclopedia.ge/ka/pdf-export/30160"
+   ],
+   "confidence": "high",
+   "note": "Georgian Encyclopedia entry 'მაჩაბელი დავით ბარძიმის ძე' — singer, actor, poet, 1814–1873. Not to be confused with Maj. Gen. Davit Giorgis dze Machabeli (1710s–1776, pdf-export/30161)."
+  },
+  {
+   "fileKey": "Varlam_Rukhadze",
+   "slug": "varlam-rukhadze",
+   "nameKa": "ვარლამ რუხაძე",
+   "nameEn": "Varlam Rukhadze",
+   "birthYear": 1874,
+   "deathYear": 1935,
+   "sources": [
+    "https://dspace.nplg.gov.ge/handle/1234/503970"
+   ],
+   "confidence": "medium",
+   "note": "NPLG Iverieli photo record: 'რუხაძე, ვარლამ (1874-1935)', Georgian writer and translator. Only a library catalogue heading; no encyclopedia article opened."
+  },
+  {
+   "fileKey": "Aleksandre_Kazbegi",
+   "slug": "aleksandre-kazbegi",
+   "nameKa": "ალექსანდრე ყაზბეგი",
+   "nameEn": "Aleksandre Kazbegi",
+   "birthYear": 1848,
+   "deathYear": 1893,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Kazbegi"
+   ],
+   "confidence": "high",
+   "note": "Born 20 Jan 1848, died 22 Dec 1893 (en.wikipedia lead). The en.wikipedia infobox wrongly says 1890; 1893 is the standard date."
+  },
+  {
+   "fileKey": "Giorgi_Sharvashidze",
+   "slug": "giorgi-sharvashidze",
+   "nameKa": "გიორგი შარვაშიძე",
+   "nameEn": "Giorgi Sharvashidze",
+   "birthYear": 1846,
+   "deathYear": 1918,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giorgi_Mikhailovitch_Sharvashidze",
+    "https://www.wikiwand.com/en/articles/Giorgi_Mikhailovitch_Shervashidze"
+   ],
+   "confidence": "medium",
+   "note": "Prince Giorgi Mikhailovich Sharvashidze (Chachba), born 1846 in Sukhumi, died 1918. The poet is assumed to be him; the en.wikipedia page I opened doesn't mention his poetry. ka.wikipedia has a disambiguation page (scientist, public figure, Safar Ali-bey), which I could not open."
+  },
+  {
+   "fileKey": "Noe_Chkhikvadze",
+   "slug": "noe-chkhikvadze",
+   "nameKa": "ნოე ჩხიკვაძე",
+   "nameEn": "Noe Chkhikvadze",
+   "birthYear": 1883,
+   "deathYear": 1920,
+   "sources": [
+    "https://dspace.nplg.gov.ge/handle/1234/500043",
+    "https://dspace.nplg.gov.ge/handle/1234/1884"
+   ],
+   "confidence": "medium",
+   "note": "Two NPLG Iverieli records for the poet: 'ჩხიკვაძე, ნოე ალექსის ძე (1883-1920)'. A ka.wikipedia article exists, but I could not open it."
+  },
+  {
+   "fileKey": "Vakhtang_VI",
+   "slug": "vakhtang-vi",
+   "nameKa": "ვახტანგ VI",
+   "nameEn": "Vakhtang VI",
+   "birthYear": 1675,
+   "deathYear": 1737,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vakhtang_VI_of_Kartli"
+   ],
+   "confidence": "high",
+   "note": "15 Sep 1675 – 26 Mar 1737; King of Kartli, poet, editor of Rustaveli (1712)."
+  },
+  {
+   "fileKey": "Teimuraz_I",
+   "slug": "teimuraz-i",
+   "nameKa": "თეიმურაზ I",
+   "nameEn": "Teimuraz I",
+   "birthYear": 1589,
+   "deathYear": 1663,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teimuraz_I"
+   ],
+   "confidence": "high",
+   "note": "King of Kakheti and poet (wrote 'The Book and Passion of Queen Ketevan'). Died in Astarabad, Iran."
+  },
+  {
+   "fileKey": "Teimuraz_II",
+   "slug": "teimuraz-ii",
+   "nameKa": "თეიმურაზ II",
+   "nameEn": "Teimuraz II",
+   "birthYear": 1695,
+   "deathYear": 1762,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teimuraz_II_of_Kakheti"
+   ],
+   "confidence": "high",
+   "note": "Born 1695, died 8 Jan 1762; King of Kakheti and later Kartli; lyric poet."
+  },
+  {
+   "fileKey": "Adam_Bobghiashvili_Alvaneli",
+   "slug": "adam-bobghiashvili-alvaneli",
+   "nameKa": "ადამ ბობღიაშვილი-ალვანელი",
+   "nameEn": "Adam Bobghiashvili-Alvaneli",
+   "birthYear": 1912,
+   "deathYear": 1943,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/24351"
+   ],
+   "confidence": "high",
+   "note": "Georgian Encyclopedia entry 'ბობღიაშვილი ადამ იასონის ძე', pen name ალვანელი: writer and member of the secret organization 'Samani', 22 May 1912 – 18 Mar 1943."
+  },
+  {
+   "fileKey": "Dominika_Eristavi",
+   "slug": "dominika-eristavi",
+   "nameKa": "დომინიკა ერისთავი",
+   "nameEn": "Dominika Eristavi (Gandegili)",
+   "birthYear": 1864,
+   "deathYear": 1929,
+   "sources": [
+    "https://georgianencyclopedia.ge/ka/form/24730",
+    "https://en.wikipedia.org/wiki/List_of_Georgian_writers"
+   ],
+   "confidence": "high",
+   "note": "Pen name განდეგილი (Gandegili). 28 Oct (9 Nov) 1864 – 29 Jan 1929 per Georgian Encyclopedia; en.wikipedia list also gives 1864–1929."
+  },
+  {
+   "fileKey": "Sandro_Tsirekidze",
+   "slug": "sandro-tsirekidze",
+   "nameKa": "სანდრო ცირეკიძე",
+   "nameEn": "Sandro Tsirekidze",
+   "birthYear": 1894,
+   "deathYear": 1923,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sandro_Tsirekidze"
+   ],
+   "confidence": "high",
+   "note": "Born 1894 in Kutaisi, died summer 1923; Symbolist poet and founding member of the Blue Horns."
+  },
+  {
+   "fileKey": "Vanler_Daiseli",
+   "slug": "vanler-daiseli",
+   "nameKa": "ვანლერ დაისელი",
+   "nameEn": "Vanler Daiseli",
+   "birthYear": 1901,
+   "deathYear": 1937,
+   "sources": [
+    "https://georgianencyclopedia.ge/ka/form/2162"
+   ],
+   "confidence": "high",
+   "note": "Pen name of Ivane Sergos dze Babuadze (ივანე ბაბუაძე), poet, 1901–1937; a victim of the political repressions."
+  },
+  {
+   "fileKey": "Davit_Givishvili",
+   "slug": "davit-givishvili",
+   "nameKa": "დავით გივიშვილი",
+   "nameEn": "Davit Givishvili",
+   "birthYear": 1850,
+   "deathYear": 1916,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/pdf-export/25267"
+   ],
+   "confidence": "high",
+   "note": "Old-Tbilisi urban poet: born 3 Nov 1850 in Tbilisi, died 1 Jun 1916 in Tbilisi."
+  },
+  {
+   "fileKey": "Dimitri_Machkhaneli",
+   "slug": "dimitri-machkhaneli",
+   "nameKa": "დიმიტრი მაჩხანელი",
+   "nameEn": "Dimitri Machkhaneli",
+   "birthYear": 1861,
+   "deathYear": 1903,
+   "sources": [
+    "https://dspace.nplg.gov.ge/handle/1234/12249?locale=en",
+    "https://dspace.nplg.gov.ge/handle/1234/4347"
+   ],
+   "confidence": "medium",
+   "note": "NPLG Roinashvili photo record: Dimitri Machkhaneli (Nadiradze), writer and publicist, keyword 'დიმიტრი (1861-1903)'. The second record is his book 'Stories and Poems'."
+  },
+  {
+   "fileKey": "Mamia_Gurieli",
+   "slug": "mamia-gurieli",
+   "nameKa": "მამია გურიელი",
+   "nameEn": "Mamia Gurieli",
+   "birthYear": 1836,
+   "deathYear": 1891,
+   "sources": [
+    "https://georgianencyclopedia.ge/en/form_eng/685",
+    "https://georgianencyclopedia.ge/en/pdf-export/26949"
+   ],
+   "confidence": "high",
+   "note": "Poet Mamia Davitis dze Gurieli (pen name Fazeli): born 16 Jan 1836 in Lesa, died 25 Jul 1891 in Kutaisi. Not Mamia V Gurieli, the prince of Guria."
+  }
+ ],
+ "notFound": [
+  {
+   "fileKey": "Solomon_Razmadze",
+   "slug": "solomon-razmadze",
+   "nameKa": "სოლომონ რაზმაძე",
+   "nameEn": "Solomon Razmadze",
+   "birthYear": null,
+   "deathYear": null,
+   "sources": [],
+   "confidence": "low",
+   "note": "Not found. Searches of ka/en Wikipedia, georgianencyclopedia.ge and NPLG Iverieli (Georgian and Russian queries) turned up no biographical record with dates."
+  },
+  {
+   "fileKey": "Giorgi_Nafetvaridze",
+   "slug": "giorgi-napetvaridze",
+   "nameKa": "გიორგი ნაფეტვარიძე",
+   "nameEn": "Giorgi Napetvaridze",
+   "birthYear": null,
+   "deathYear": null,
+   "sources": [],
+   "confidence": "low",
+   "note": "A ka.wikipedia article exists (search result: https://ka.wikipedia.org/wiki/გიორგი_ნაფეტვარიძე), but fetching it failed, so I could not read the years. Not left as a guess."
+  },
+  {
+   "fileKey": "Domenti_Tomashvili",
+   "slug": "domenti-tomashvili",
+   "nameKa": "დომენტი თომაშვილი",
+   "nameEn": "Domenti Tomashvili",
+   "birthYear": null,
+   "deathYear": null,
+   "sources": [],
+   "confidence": "low",
+   "note": "Not found. The Georgian Encyclopedia 'დომენტი' entry (form/27260) is a different person: archimandrite Domenti Jandierishvili, active in the early 18th century. An NPLG record (handle 1234/366949) turned up in search but could not be opened."
+  },
+  {
+   "fileKey": "Ioane_Shavteli",
+   "slug": "ioane-shavteli",
+   "nameKa": "იოანე შავთელი",
+   "nameEn": "Ioane Shavteli",
+   "birthYear": null,
+   "deathYear": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ioane_Shavteli",
+    "https://georgianencyclopedia.ge/en/form_eng/991"
+   ],
+   "confidence": "medium",
+   "note": "No life years are known. He was a poet and cleric of the late 12th and early 13th centuries and wrote 'Abdulmesiani', praising David IV and Tamar. Use 'XII–XIII c.' as the display text."
+  },
+  {
+   "fileKey": "Silovan_Khundadze",
+   "slug": "silovan-khundadze",
+   "nameKa": "სილოვან ხუნდაძე",
+   "nameEn": "Silovan Khundadze",
+   "birthYear": null,
+   "deathYear": null,
+   "sources": [
+    "https://journals.4science.ge/index.php/enadakultura/article/view/1771"
+   ],
+   "confidence": "low",
+   "note": "Teacher, literary scholar and poet. No stated years were found. A cited 1960 publication titled '100th anniversary' suggests he was born about 1860 (not confirmed, so left null). The NPLG record (iverieli handle 1234/73878, Silovan_Xundadze.pdf) probably has the years, but it redirected to dspace and was blocked."
+  }
+ ]
+}
