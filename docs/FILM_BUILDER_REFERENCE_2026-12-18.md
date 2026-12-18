@@ -1,0 +1,13 @@
+# Film Builder reference images - 2026-12-18
+
+Stage 1 now stores uploaded references separately from scene start images. It generates one image from each scene prompt, using the shared or per-scene reference as identity/style guidance. The scene-card image upload remains a manual override. Changing a reference invalidates the affected generated-image receipt while retaining old outputs; manual start images remain selected.
+
+Selected installed model: **Krea 2 Turbo Edit Identity v1.2**, Wan2GP model type `krea2_turbo_edit`. Verified `ckpts/Krea2Turbo_quanto_bf16_int8.safetensors` and `loras/krea2/krea2_identity_edit_v1_2.safetensors` locally. Installed defaults and `models/krea2/krea2_handler.py` document identity preservation and reference mode `I` for people/objects (rather than `KI`, which preserves the original scene). Queues use `image_mode=1`, `video_prompt_type=I`, absolute `image_refs`, and no `image_start`. No model download or GPU render was started; visual identity quality remains for the owner's review.
+
+Preserved Claude's installed parser changes (arbitrary scene/dynamic numbers, optional trailing punctuation, no 100-scene cap) and `combined_prompt` base-plus-dynamic continuation behavior in the repository version and installed files.
+
+Installed only `Program/film_builder.py` and `film_builder.html`, after backing up both plus the complete job JSON under `Program/_film_builder_reference_backup_20261218_131603`. Under the job's exclusive worker lock, verified no generated videos or pending launch, migrated the 500 existing uploaded image pointers to `reference`, cleared each `image`, and changed job `7f28aaf851244d80b87cb5e457465892` from `review_images` to `draft`. All 500 base/dynamic prompt sets compare equal before/after; all uploads remain. Installation hashes: `film-builder-reference-2026-12-18.json`.
+
+Validation: 14 offline Python tests passed, including mocked reference queues, shared/per-scene uploads, distinct per-scene generation, receipt invalidation, manual override, 501-scene parsing, continuation recovery and real ffmpeg merge/trim. `pnpm.cmd typecheck`, `pnpm.cmd test` (72 files / 477 tests), `pnpm.cmd build` (1,285 poetry pages and performance budgets), and `git diff --check` passed. Updated the existing UI fixture assertion for reference/start-image separation; the browser fixture was not run this session.
+
+Next for Claude/owner: restart MusicToVideo at a convenient idle point to load the changed Python module, reopen project 500 and press stage 1. Review resulting images before stage 2. No existing process restarted, GPU request submitted, production database changed or content published.

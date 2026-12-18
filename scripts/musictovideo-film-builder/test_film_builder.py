@@ -82,9 +82,8 @@ class FilmTests(unittest.TestCase):
             fb.worker(job['id'])
         return fb.load(job['id'])
 
-    def test_parser_rejects_orphans_duplicates_and_gaps(self):
-        for change in ({'base': '2. Lost'}, {'dynamic': '1.1 A\n1.1 B'}, {'dynamic': '3.1 A'},
-                       {'dynamic': '1.2 Gap'}, {'name': '../escape'}, {'name': 'CON'}, {'seconds': float('nan')}):
+    def test_parser_rejects_orphans_and_duplicates(self):
+        for change in ({'base': '2. Lost'}, {'dynamic': '1.1 A\n1.1 B'}, {'dynamic': '3.1 A'}, {'name': '../escape'}, {'name': 'CON'}, {'seconds': float('nan')}):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 fb.create(self.payload | change)
         self.assertEqual(fb.numbered('1. First line\nsecond line\n\n2. Next')[1], 'First line\nsecond line')
@@ -154,13 +153,73 @@ class FilmTests(unittest.TestCase):
         job = response.json()
         image = self.root / 'ref.png'
         Image.new('RGB', (32, 32)).save(image)
-        response = client.post(f'/film-builder/jobs/{job["id"]}/upload', data={'kind': 'image', 'scene': '0'}, files={'file': ('ref.png', image.read_bytes(), 'image/png')})
+        response = client.post(f'/film-builder/jobs/{job["id"]}/upload', data={'kind': 'reference', 'scene': '0'}, files={'file': ('ref.png', image.read_bytes(), 'image/png')})
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(len({s['image'] for s in response.json()['scenes']}), 1)
+        self.assertEqual(len({s['reference'] for s in response.json()['scenes']}), 1)
         with self.assertRaises(ValueError):
             fb.artifact(job, '../escape')
         with fb.idle_job(job['id']):
             self.assertEqual(client.post(f'/film-builder/jobs/{job["id"]}/edit', json={'scene': 1, 'regenerate': True}).status_code, 409)
+
+    def test_reference_queues_use_identity_model_and_separate_scene_prompts(self):
+        runtime = fb.Runtime.__new__(fb.Runtime)
+        runtime.app = self.runtime.app
+        fb.save(runtime.app / 'defaults' / (fb.REFERENCE_MODEL + '.json'),
+                {'model': {'architecture': fb.REFERENCE_MODEL}, 'num_inference_steps': 8})
+        job = fb.create(self.payload)
+        image = fb.job_dir(job['id']) / 'reference.png'
+        Image.new('RGB', (32, 32)).save(image)
+        for scene in job['scenes']:
+            scene['reference'] = 'reference.png'
+            queue = runtime.images(job, scene, self.root / 'queue.json')
+            settings = json.loads(queue.read_text())
+            self.assertEqual(settings['model_type'], 'krea2_turbo_edit')
+            self.assertEqual(settings['image_refs'], [str(image)])
+            self.assertEqual(settings['video_prompt_type'], 'I')
+            self.assertIsNone(settings['image_start'])
+            self.assertTrue(settings['prompt'].startswith(scene['prompt']))
+            self.assertEqual(settings['image_mode'], 1)
+        self.assertEqual(settings['num_inference_steps'], 8)
+
+    def test_reference_upload_generates_all_scenes_and_manual_image_overrides(self):
+        app = FastAPI()
+        app.include_router(fb.router())
+        client = TestClient(app)
+        job = fb.create(self.payload)
+        image = self.root / 'ref.png'
+        Image.new('RGB', (32, 32)).save(image)
+        def upload(kind, n):
+            response = client.post(f'/film-builder/jobs/{job["id"]}/upload',
+                data={'kind': kind, 'scene': str(n)},
+                files={'file': ('ref.png', image.read_bytes(), 'image/png')})
+            self.assertEqual(response.status_code, 200, response.text)
+            return response.json()
+        job = upload('reference', 0)
+        self.assertTrue(all(not scene['image'] for scene in job['scenes']))
+        job = self.run_worker(job, 'images')
+        self.assertEqual(len(self.runtime.calls), 2)
+        self.assertNotEqual(job['scenes'][0]['image'], job['scenes'][1]['image'])
+        old = job['scenes'][1]['image']
+        job = upload('image', 1)
+        manual = job['scenes'][0]['image']
+        job = upload('reference', 2)
+        self.assertNotEqual(job['scenes'][0]['reference'], job['scenes'][1]['reference'])
+        self.assertEqual(job['scenes'][0]['image'], manual)
+        self.assertFalse(job['scenes'][1]['image'])
+        self.assertTrue(fb.artifact(job, old).exists())
+        before = len(self.runtime.calls)
+        job = self.run_worker(job, 'images')
+        self.assertEqual(len(self.runtime.calls) - before, 1)
+        self.assertEqual(job['scenes'][0]['image'], manual)
+
+    def test_arbitrary_numbers_large_projects_and_combined_prompt_preserved(self):
+        job = fb.create(self.payload | {'base': '499. Mountain', 'dynamic': '499.06. Clouds'})
+        self.assertEqual(job['order'], [499])
+        self.assertEqual(fb.combined_prompt(job['scenes'][0], 0), 'Mountain. Clouds')
+        job = fb.create(self.payload | {
+            'base': '\n'.join(f'{n}. Scene' for n in range(1, 502)),
+            'dynamic': '\n'.join(f'{n}.06. Move' for n in range(1, 502))})
+        self.assertEqual(len(job['scenes']), 501)
 
     def test_pending_launch_prevents_second_click(self):
         job = fb.create(self.payload)

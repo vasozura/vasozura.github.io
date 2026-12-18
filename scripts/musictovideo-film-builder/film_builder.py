@@ -24,6 +24,7 @@ ROOT = Path(os.environ.get('FILM_BUILDER_ROOT', str(HERE.parent / 'Library' / '_
 FILMS = Path(os.environ.get('FILM_BUILDER_FILMS', r'D:\Clip\Films'))
 RESOLUTIONS = {480: '832x480', 720: '1280x720', 1080: '1920x1080'}
 MODEL = 'vace_14B_fusionix'
+REFERENCE_MODEL = 'krea2_turbo_edit'
 FLAGS = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
 
 
@@ -52,11 +53,11 @@ def persist(job):
 
 def numbered(text, dynamic=False):
     """Numbered paragraphs may span lines. Reject duplicates, gaps and orphans."""
-    pattern = r'(?m)^\s*(\d+)\.(\d+)\s+(.+)' if dynamic else r'(?m)^\s*(\d+)[.)]\s+(.+)'
+    pattern = r'(?m)^\s*(\d+)\.(\d+)[.):]?\s+(.+)' if dynamic else r'(?m)^\s*(\d+)[.):]\s+(.+)'
     matches = list(re.finditer(pattern, text.strip()))
     text = text.strip()
     if not matches or text[:matches[0].start()].strip():
-        raise ValueError('თითო აბზაცი დაიწყეთ სცენის ნომრით')
+        raise ValueError(('Scene dynamic' if dynamic else 'Scene base') + ': თითო აბზაცი დაიწყეთ სცენის ნომრით (მაგ. ' + ('499.06 ...' if dynamic else '499. ...') + ')')
     result = {}
     for i, match in enumerate(matches):
         key = (int(match[1]), int(match[2])) if dynamic else int(match[1])
@@ -78,15 +79,15 @@ def create(payload):
     if quality not in RESOLUTIONS or not math.isfinite(seconds) or not 5 <= seconds <= 10:
         raise ValueError('აირჩიეთ 480/720/1080 და 5–10 წამი')
     bases, dynamics = numbered(payload['base']), numbered(payload['dynamic'], True)
-    if sorted(bases) != list(range(1, len(bases) + 1)) or len(bases) > 100:
-        raise ValueError('სცენების ნომრები უნდა იყოს 1, 2, 3… (მაქსიმუმ 100)')
+    if not bases:
+        raise ValueError('Scene base video ცარიელია')
     if any(scene not in bases for scene, _ in dynamics):
         raise ValueError('დინამიკურ პრომპტს საყრდენი სცენა არ აქვს')
     scenes = []
     for n, prompt in sorted(bases.items()):
         parts = sorted((p, value) for (s, p), value in dynamics.items() if s == n)
-        if [p for p, _ in parts] != list(range(1, len(parts) + 1)) or not parts:
-            raise ValueError(f'{n}: დინამიკური ნომრები უნდა იყოს {n}.1, {n}.2…')
+        if not parts:
+            raise ValueError(f'სცენა {n}-ს არცერთი გაგრძელება არ აქვს ({n}.xx)')
         scenes.append({'number': n, 'prompt': prompt, 'dynamic': [v for _, v in parts], 'image': '', 'base': '', 'final': '', 'steps': []})
     job = dict(id=uuid.uuid4().hex, name=name, quality=quality, seconds=seconds,
                scenes=scenes, order=sorted(bases), state='draft', error='', action='', created_at=time.time())
@@ -175,6 +176,18 @@ class Runtime:
         return max(0, (run.get('finished_at') or time.time()) - (run.get('started_at') or time.time()))
 
     def images(self, job, scene, queue):
+        reference = scene.get('reference', '')
+        if reference:
+            settings = json.loads((self.app / 'defaults' / (REFERENCE_MODEL + '.json')).read_text(encoding='utf-8'))
+            settings.pop('model', None)  # model metadata/embedded LoRA resolved by Wan2GP
+            settings.update(model_type=REFERENCE_MODEL, image_mode=1,
+                prompt=scene['prompt'] + '\nUse the reference for character identity and visual style; '
+                    'compose the new scene described above, including its setting, pose and framing.',
+                resolution=RESOLUTIONS[job['quality']], video_prompt_type='I',
+                image_prompt_type='', image_start=None, image_end=None,
+                image_refs=[str(artifact(job, reference))], seed=42, repeat_generation=1)
+            save(queue, settings)
+            return queue
         from generator.wan_queue import build_image_queue
         return build_image_queue([{'clip_index': scene['number'], 'wan_prompt': scene['prompt']}],
             job['id'][:8], queue.with_suffix('.zip'), resolution=RESOLUTIONS[job['quality']],
@@ -201,6 +214,13 @@ class Runtime:
     def upscale(self, job, source, queue):
         save(queue, {'mode': 'edit_postprocessing', 'video_source': str(source), 'spatial_upsampling': 'flashvsr*2'})
         return queue
+
+
+def combined_prompt(scene, step):
+    """Wan2GP gets base scene prompt + this step's dynamic (difference-only) text."""
+    base = str(scene.get('prompt', '')).strip().rstrip('.')
+    extra = str(scene['dynamic'][step]).strip()
+    return f"{base}. {extra}" if base and extra else (base or extra)
 
 
 def frames(seconds):
@@ -235,7 +255,7 @@ def execute(job, runtime, kind, scene=None, step=None):
         staged_source = staged / (uuid.uuid4().hex + source.suffix)
         shutil.copy2(source, staged_source)
         save(attempt / 'owned_external.json', [str(staged_source)])
-        queue = runtime.continuation(job, scene['dynamic'][step], staged_source, queue)
+        queue = runtime.continuation(job, combined_prompt(scene, step), staged_source, queue)
     elif kind == 'upscale':
         source = artifact(job, job['merged'])
         queue = runtime.upscale(job, source, queue)
@@ -472,11 +492,11 @@ def router():
                 if action == 'upload':
                     form = await request.form()
                     kind, n = str(form['kind']), int(form['scene'])
-                    if kind not in ('image', 'base'):
+                    if kind not in ('reference', 'image', 'base'):
                         raise ValueError('არასწორი ფაილის ტიპი')
                     upload = form['file']
                     ext = Path(upload.filename).suffix.lower()
-                    if ext not in ({'.png', '.jpg', '.jpeg', '.webp'} if kind == 'image' else {'.mp4', '.mov', '.mkv'}):
+                    if ext not in ({'.png', '.jpg', '.jpeg', '.webp'} if kind in ('reference', 'image') else {'.mp4', '.mov', '.mkv'}):
                         raise ValueError('ფაილის ტიპი არასწორია')
                     dst = job_dir(job_id) / 'uploads' / (uuid.uuid4().hex + ext)
                     dst.parent.mkdir(exist_ok=True)
@@ -489,11 +509,21 @@ def router():
                         from PIL import Image
                         with Image.open(dst) as image:
                             image.verify()
+                    if kind == 'image' and n == 0:
+                        raise ValueError('საწყისი სურათი ატვირთეთ ცალკეული სცენისთვის; საერთო სურათი Reference-ია')
                     targets = job['scenes'] if n == 0 else [next(s for s in job['scenes'] if s['number'] == n)]
-                    if any(s['steps'] or s['final'] or (kind == 'image' and s['base']) for s in targets):
+                    if any(s['steps'] or s['final'] or (kind in ('reference', 'image') and s['base']) for s in targets):
                         raise ValueError('ჯერ თავიდან გენერაცია აირჩიეთ')
                     for scene in targets:
+                        if kind == 'reference':
+                            if scene.get('image_origin') != 'manual':
+                                scene['image'] = ''
+                            receipt = job_dir(job_id) / 'receipts' / f'image_{scene["number"]}_0.json'
+                            if receipt.exists():
+                                receipt.rename(receipt.with_name('old_' + uuid.uuid4().hex + '_' + receipt.name))
                         scene[kind] = dst.relative_to(job_dir(job_id)).as_posix()
+                        if kind == 'image':
+                            scene['image_origin'] = 'manual'
                     persist(job)
                     return job
                 raise ValueError('არასწორი მოქმედება')

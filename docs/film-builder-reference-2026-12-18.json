@@ -1,0 +1,12 @@
+{
+  "backup": "D:\\Prog\\MusicToVideo\\Program\\_film_builder_reference_backup_20261218_131603",
+  "job_id": "7f28aaf851244d80b87cb5e457465892",
+  "scenes": 500,
+  "state": "draft",
+  "prompts_preserved": true,
+  "model": "krea2_turbo_edit",
+  "sha256": {
+    "film_builder.py": "112b3347982265350abd0e54c474af7bbce55b10dd66a71d1886aa28856b4b7e",
+    "film_builder.html": "268488e54ff7c8dde02f77c69e6ca17ff4fa98141f0aa48e76a534284963f128"
+  }
+}

@@ -9,7 +9,7 @@
 <div class="row"><div><label for="projects">შენახული პროექტები</label><select id="projects"><option value="">ახალი პროექტი</option></select></div><button id="refresh">განახლება</button></div>
 <div id="create">
 <div class="row"><div><label for="name">ფილმის სახელი</label><input id="name" maxlength="100" placeholder="ჩემი ფილმი"></div><div><label for="quality">ხარისხი</label><select id="quality"><option>480</option><option>720</option><option>1080</option></select></div><div><label for="seconds">თითო ახალი კლიპი (5–10 წამი)</label><input id="seconds" type="number" min="5" max="10" step="0.5" value="5"></div></div>
-<div class="row"><div><label for="base">Scene base video — საყრდენი სცენები</label><textarea id="base" placeholder="1. მზის ამოსვლა მთებში&#10;&#10;2. მდინარის ხედი"></textarea></div><div><label for="dynamic">Scene dynamic video — გაგრძელებები</label><textarea id="dynamic" placeholder="1.1 კამერა ნელა მიიწევს წინ&#10;&#10;1.2 ღრუბლები მშვიდად მოძრაობს&#10;&#10;2.1 წყალი ჩქარდება&#10;&#10;2.2 კამერა ნელა შორდება"></textarea></div></div>
+<div class="row"><div><label for="base">Scene base video — საყრდენი სცენები</label><textarea id="base" placeholder="1. მზის ამოსვლა მთებში&#10;&#10;2. მდინარის ხედი"></textarea></div><div><label for="dynamic">Scene dynamic video — მხოლოდ განსხვავება (Wan2GP-ს მიეწოდება: საყრდენი + ეს)</label><textarea id="dynamic" placeholder="1.1 კამერა ნელა მიიწევს წინ&#10;&#10;1.2 ღრუბლები მშვიდად მოძრაობს&#10;&#10;2.1 წყალი ჩქარდება&#10;&#10;2.2 კამერა ნელა შორდება"></textarea></div></div>
 <label><input id="shared" type="checkbox" checked> ერთი Reference სურათი ყველა სცენისთვის</label>
 <div id="references"></div>
 <button id="save">პროექტის შენახვა</button>
@@ -44,7 +44,7 @@ function render(){
  $('finished').innerHTML=['merged','upscaled'].filter(k=>current[k]).map(k=>`<p>${k==='merged'?'გაერთიანებული ფილმი':'FlashVSR ×2'}</p><video controls src="${fileURL(current[k])}"></video><a href="${fileURL(current[k])}" download>ჩამოტვირთვა</a>`).join('');resize();
 }
 $('shared').onchange=refs;$('base').oninput=refs;refs();
-$('save').onclick=()=>act(async()=>{current=await api('/jobs',{name:$('name').value,quality:+$('quality').value,seconds:+$('seconds').value,base:$('base').value,dynamic:$('dynamic').value});for(let input of $('references').querySelectorAll('input'))if(input.files[0])await upload('image',input.dataset.n,input.files[0]);await list();render()});
+$('save').onclick=()=>act(async()=>{current=await api('/jobs',{name:$('name').value,quality:+$('quality').value,seconds:+$('seconds').value,base:$('base').value,dynamic:$('dynamic').value});for(let input of $('references').querySelectorAll('input'))if(input.files[0])await upload('reference',input.dataset.n,input.files[0]);await list();render()});
 $('projects').onchange=()=>act(async()=>{current=$('projects').value?await api('/jobs/'+$('projects').value):null;render()});
 $('refresh').onclick=()=>act(async()=>{await list();if(current)current=await api('/jobs/'+current.id);render()});
 $('new').onclick=()=>{current=null;$('projects').value='';render()};
