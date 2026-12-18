@@ -548,3 +548,26 @@ Pulled --ff-only (with authorized Git sandbox escalation), read AGENTS/task boar
 11 offline Python tests pass, including mocked interrupted-chain recovery, no-growth rejection, ownership/concurrency, installer idempotence and real ffmpeg trim/merge. Existing adapters built real image/base queues without generation. Isolated signed-out headless Chrome fixture at 1440/390 px passed reference switching/shared uploads, real base upload, panel placement, iframe resizing and overflow/error checks; screenshots inspected. pnpm.cmd typecheck, 72 files / 477 tests, build (1,285 poetry pages), budgets and diff checks pass. Vite initially hit sandbox spawn EPERM; authorized unsandboxed test/build passed.
 
 Task stays [~] pending real GPU acceptance. Submitted exactly one detached 480p, two-scene ? two-dynamic-prompt pilot: `9c7c3f5eb68d4bea860174ef66f68c5d`; marker `D:/Prog/MusicToVideo/Library/_agent/film_builder/pilot_2026-12-14.json`. Worker has reached waiting_gpu without error; live NVIDIA sample was 100% / 4520 MiB. It retries the existing guard every 30 seconds and will start automatically. Do not duplicate the pilot. No real continuation/FlashVSR rendered or timed yet. Next: inspect this job's JSON/receipts/log, report four continuation render times/durations, review source preservation/visual continuity and verify actual FlashVSR. Report: docs/FILM_BUILDER_2026-12-14.md. No second task, production rows, protected portfolio/covers, OneDrive or external publication touched. No existing process stopped.
+
+
+## Codex Film Builder reference fix completed (2026-12-18)
+
+Completed only the first open laptop Codex task in D:/Prog/_codex/site after pull --ff-only and pull --rebase. Implementation/evidence commit `51b4975` separates identity/style references from start frames, uses installed Krea 2 Turbo Edit Identity v1.2 (`krea2_turbo_edit`, people/objects reference mode I), preserves manual scene-image overrides, and retains Claude's arbitrary numbering/no scene cap and base-plus-dynamic prompts. Installed only film_builder.py/.html, with both files and the full project JSON backed up in Program/_film_builder_reference_backup_20261218_131603. Under the worker lock, reset project 500 / job 7f28aaf851244d80b87cb5e457465892 to draft, migrated all 500 image pointers to references and verified all prompts unchanged; no media deleted.
+
+14 offline Python tests, pnpm.cmd typecheck, 72 files / 477 site tests, build (1,285 poetry pages/performance budgets), and diff checks pass. Initial system Python lacked FastAPI; reran successfully with D:/Prog/_venv/Scripts/python.exe. Updated browser fixture assertions but did not run the browser fixture or GPU generation. Report: docs/FILM_BUILDER_REFERENCE_2026-12-18.md; installed-file hashes: docs/film-builder-reference-2026-12-18.json. Next: restart MusicToVideo at idle to load the changed module, reopen project 500, run stage 1 and review generated image identity/composition. No existing process restarted, production rows, protected portfolio/covers or OneDrive touched; nothing published. Commits use [skip ci].
+
+
+2026-12-18 concurrent-update correction: the first push was rejected; pull --rebase revealed Claude commit 24cf893 completing this same task using Vace references directly in base(). The pre-install backup confirms Claude also changed the live Program file while this run worked. Restored the EXACT pre-install film_builder.py, film_builder.html and full job.json under the exclusive job lock, after verifying no intervening edit of our installed files. Consequently the Krea implementation and 500-scene migration described above are NOT installed; they remain only as a tested repository alternative for review. Claude's Vace implementation and pre-install project state are preserved. Kept Claude's DONE task line; no second task started. The installation receipt records the temporary installation, not current live hashes.
+
+Initial git push failed with this exact output; rebased and resolved only this task's lines, preserving Claude's concurrent completion:
+
+```text
+To https://github.com/vasozura/vasozura.github.io.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/vasozura/vasozura.github.io.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
