@@ -66,3 +66,23 @@ export function songJsonLd(song: Song, links: SongPageLinks = {}): Record<string
     sameAs: sameAs.length ? sameAs : undefined,
   };
 }
+
+/** schema.org VideoObject for the song's YouTube clip, or null when the song has no clip. */
+export function songVideoJsonLd(song: Song, uploadDate: string | null): Record<string, unknown> | null {
+  const id = song.youtubeVideoId;
+  if (!id || !/^[A-Za-z0-9_-]{11}$/.test(id)) return null;
+  const date = uploadDate ?? song.publicationDate ?? song.createdAt ?? null;
+  if (!date) return null;
+  const poet = songPoet(song);
+  return {
+    "@type": "VideoObject",
+    name: `${songTitle(song)}${poet ? ` — ${poet}` : ""} | ${siteName}`,
+    description: songDescription(song),
+    thumbnailUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+    uploadDate: date,
+    embedUrl: `https://www.youtube.com/embed/${id}`,
+    url: songUrl(song.slug),
+    duration: song.durationSeconds ? `PT${Math.floor(song.durationSeconds / 60)}M${song.durationSeconds % 60}S` : undefined,
+    inLanguage: "ka",
+  };
+}
