@@ -615,3 +615,9 @@ Owner chose GoatCounter (account `zuraalexandria`). Added the GoatCounter snippe
 - Song links are `/song/<slug>/` everywhere; `#/song/<slug>` still works and is moved to the new path with `replaceState`. Router: `parseLocation`, `songPath`, `songSlugFromPath`, `legacySongPath` in `src/router.ts`. `songFromRow` moved to `src/data/song-row.ts` (no browser client) and is re-exported from `song-repository.ts`.
 - Next: owner submits `https://zuraalexandria.com/song-sitemap.xml` in Search Console; Codex does items (3) and (4) of the SEO task.
 
+
+## Codex scheduled dependency check (2026-12-20 20:57 +04:00)
+
+Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone after authorized Git metadata access. Continued only the first open Codex task, Film Builder Z-Image identity support; the SEO task above it belongs to Claude. Read-only recheck found Georgian-dress Z-Image LoRAs only and project 500 with null faces, no job/scene identity or LoRA keys, 500 scenes / 50 images, state error. GPU 0% / 1896 MiB. Task remains [~], blocked on a trained character identity asset and its character/scene mapping. Next: Claude/owner supplies that dependency; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
+
+Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, application/job/media edits, process restart, production changes, protected portfolio/covers edits, OneDrive access or publication. No second task started.
