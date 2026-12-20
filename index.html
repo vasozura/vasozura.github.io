@@ -40,6 +40,32 @@
       html { background: #090a0b; }
       body { margin: 0; }
     </style>
+
+    <!-- GoatCounter visitor stats (https://zuraalexandria.goatcounter.com).
+         Song pages live in the hash (#/song/slug), so they are counted as /song/slug.
+         Query strings and other hash fragments (such as sign-in tokens) are never sent. -->
+    <script>
+      (function () {
+        function hashPath() {
+          var hash = window.location.hash;
+          if (hash.indexOf("#/song/") === 0) {
+            var slug = hash.slice(7).split(/[?#]/)[0];
+            try { slug = decodeURIComponent(slug); } catch (error) {}
+            return slug ? "/song/" + slug : null;
+          }
+          if (hash.indexOf("#/admin") === 0) return "/admin";
+          return null;
+        }
+        window.goatcounter = {
+          path: function (path) { return hashPath() || String(path).split("?")[0]; },
+        };
+        window.addEventListener("hashchange", function () {
+          var path = hashPath();
+          if (path && path !== "/admin" && window.goatcounter.count) window.goatcounter.count({ path: path });
+        });
+      })();
+    </script>
+    <script data-goatcounter="https://zuraalexandria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </head>
   <body>
     <div id="app">
