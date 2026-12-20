@@ -22,3 +22,7 @@ For Claude, one final file per song:
 - 352 - დაკეტილ კართან - `D:\Prog\MusicToVideo\Library\_agent\distrokid\covers_chatgpt\დაკეტილ_კართან__3000.jpg`
 - 353 - აღარ შორდება ჩემს გულს ნაღველი - `D:\Prog\MusicToVideo\Library\_agent\distrokid\covers_chatgpt\აღარ_შორდება_ჩემს_გულს_ნაღველი__3000.jpg`
 - 354 - ქარო - `D:\Prog\MusicToVideo\Library\_agent\distrokid\covers_chatgpt\ქარო__3000.jpg`
+
+## Completion verification (2026-12-21)
+
+Claude created and linked the seven missing release sheets after the original checkpoint. Codex independently verified all ten sheets (345-354): status draft, exact expected cover path, cover_source=codex and needs_cover=false. All ten final JPEGs and all ten archive copies still match the original manifest SHA-256 hashes. The missing-sheet blocker is resolved; the cover task is complete. No media or release metadata changed during this verification, and nothing was uploaded, submitted or published.
