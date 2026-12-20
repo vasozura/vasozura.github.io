@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-21",
+  "status": "blocked on seven missing release sheets; all ten covers complete",
+  "tool": "built-in image_gen.imagegen",
+  "font": "scripts/distrokid-covers/fonts/NotoSerifGeorgian.ttf",
+  "logo": "D:/Prog/YT_Upload/DistroKid/za_logo_round.png",
+  "review_sheet": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\batch_2026-12-21\\contact-sheet.jpg",
+  "covers": [
+    {
+      "n": 345,
+      "id": "მე_ერთი_სიტყვაც_არ_მახსოვს_შენი",
+      "title": "მე ერთი სიტყვაც არ მახსოვს შენი",
+      "poet": "ლადო ასათიანი",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\345 - მე ერთი სიტყვაც არ მახსოვს შენი - ლადო ასათიანი\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი__artwork.png",
+      "sha256": "d7abab93547caa9cc93674aa9d91cb258f35d23ba339a6247c21e173b29cabcb",
+      "metadata": "updated only cover, cover_source, needs_cover; status draft",
+      "typography": {
+        "title_lines": [
+          "მე ერთი სიტყვაც არ",
+          "მახსოვს შენი"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            459,
+            2156,
+            2541,
+            2356
+          ],
+          [
+            804,
+            2422,
+            2195,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1116,
+          2770,
+          1884,
+          2866
+        ]
+      },
+      "generation": {
+        "n": 345,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-dd31a4ea-624e-40cf-900e-025a57b233f2.png",
+        "prompt": "Use case: stylized-concept. Create one square fine-art album cover background, full bleed, no lettering, no logo. Scene inspired by a Georgian poem: spring has passed, a lovesick wanderer searches the streets of old Tbilisi, hoping a beloved will return with roses. Atmospheric rain-washed old Tbilisi street at blue twilight, carved wooden balconies, fallen rose petals in foreground, a tiny solitary back-facing figure far down the street with no visible face. Lyrical cinematic painterly realism, rich indigo with warm amber windows, elegant restrained visual storytelling. Leave upper left and lower quarter visually quiet for typography added later. No text, watermarks, recognisable real people, or close-up faces."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 346,
+      "id": "გზაში",
+      "title": "გზაში",
+      "poet": "ლადო ასათიანი",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\გზაში__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\346 - გზაში - ლადო ასათიანი\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\გზაში__artwork.png",
+      "sha256": "d314dcf73f343a21335742d71c93bb06c72094496d6fcfee04d4045054e14ff7",
+      "metadata": "updated only cover, cover_source, needs_cover; status draft",
+      "typography": {
+        "title_lines": [
+          "გზაში"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            1206,
+            2422,
+            1793,
+            2621
+          ]
+        ],
+        "poet_box": [
+          1116,
+          2770,
+          1884,
+          2866
+        ]
+      },
+      "generation": {
+        "n": 346,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-76488ea3-b616-43e4-b2e5-7f0590b9b587.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A vintage steam locomotive moving through a dark Georgian mountain valley toward a luminous distant old Tbilisi skyline with Metekhi church, storm clouds and black ravens dispersing above the hills. Imagery from a poem of a homeward journey, reassurance and returning to Tbilisi; hopeful gold light breaks through blue-black darkness. Wide dramatic railway curve, steam luminous, locomotive in middle distance. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 347,
+      "id": "შორიდან",
+      "title": "შორიდან",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\შორიდან__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\347 - შორიდან - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\შორიდან__artwork.png",
+      "sha256": "4b65068152f19b9617adfd9b993861051b2bd7f08b33dbbbb6e6c56130716b6c",
+      "metadata": "updated only cover, cover_source, needs_cover; status draft",
+      "typography": {
+        "title_lines": [
+          "შორიდან"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            1017,
+            2422,
+            1982,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 347,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-8af3d363-5d33-4c62-a6d0-bf8a8a4b0c70.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A bouquet of pale woodland flowers with crystal-clear teardrops on petals in the foreground of a deep dense spruce forest, two distant indistinct back-facing silhouettes separated by tall trunks far away, no facial features. Imagery from a poem about seeing a beautiful but unworthy lover from afar, cold gaze and tear-stained flowers. Forest-green and silver palette, shafts of cold misty light. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 348,
+      "id": "სულს_მწუხარება_დაეცა_ჩრდილად",
+      "title": "სულს მწუხარება დაეცა ჩრდილად",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\სულს_მწუხარება_დაეცა_ჩრდილად__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\სულს_მწუხარება_დაეცა_ჩრდილად__artwork.png",
+      "sha256": "a7de4a6f79829ed13b85ad029e0dd35bcc1617444dcbc2c480421e2306d58a7f",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "სულს მწუხარება დაეცა",
+          "ჩრდილად"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            285,
+            2156,
+            2715,
+            2356
+          ],
+          [
+            970,
+            2422,
+            2029,
+            2621
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 348,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-313a00a1-c6bb-4706-aac8-e12ae247dbf7.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A winding footpath disappearing into mist beneath a pale empty sky, a solitary distant back-facing woman in a flowing black dress at the edge of the path, her long shadow crossing pale ground. Imagery from a Georgian poem: sorrow falls like shadow upon the soul, paths shorten, white apparition has gone forever, mourning clothes remain. Elegiac charcoal, pearl white and muted blue. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 349,
+      "id": "მოკვდი_და_ისევ_შემიყვარდები",
+      "title": "მოკვდი და ისევ შემიყვარდები",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მოკვდი_და_ისევ_შემიყვარდები__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მოკვდი_და_ისევ_შემიყვარდები__artwork.png",
+      "sha256": "8b4d089c7f2844a7896e717e8f6d906fb0f1f7373489f932f303e471ea49ca4a",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "მოკვდი და ისევ",
+          "შემიყვარდები"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            684,
+            2156,
+            2316,
+            2356
+          ],
+          [
+            755,
+            2422,
+            2243,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 349,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-036eb83e-ce88-4eae-a7df-8c20b445cd2d.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A quiet sunlit woodland path, a small stack of old closed books with absolutely blank covers and a delicate branch of yellow mimosa placed beside a deep tree shadow, a few red roses further along the path. Imagery from a Georgian poem: a silent cloudless day, passing in the forest holding books and mimosa, lost love and roses brought later. Tender tragic atmosphere, dappled gold light, moss green, restrained burgundy. No people. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 350,
+      "id": "მგონია_მოკვდა_ჩემში_რაღაცა",
+      "title": "მგონია მოკვდა ჩემში რაღაცა",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მგონია_მოკვდა_ჩემში_რაღაცა__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\350 - მგონია მოკვდა ჩემში რაღაცა - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\მგონია_მოკვდა_ჩემში_რაღაცა__artwork.png",
+      "sha256": "a5f930c48ee057f8f54d21c45a3a2a34f06c5fac6d3a9b30a23f27a17f7f2337",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "მგონია მოკვდა ჩემში",
+          "რაღაცა"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            398,
+            2156,
+            2601,
+            2356
+          ],
+          [
+            1106,
+            2422,
+            1893,
+            2620
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 350,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-f10c5301-40ee-4aa3-afea-be6f871d3299.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. An intimate empty interior at night: a billowing translucent curtain at an open dark window, the last warm light fading into deep blue darkness across an empty chair. Abstract softness and fractured reflections suggest a beautiful feeling dying and a dream unable to bear passion. Imagery from a Georgian poem of desire, disappointment and the night something within was lost. No people; no literal violence or anatomical hearts. Subtle amber glow swallowed by ink-blue shadows. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 351,
+      "id": "კამელიის_თაიგული",
+      "title": "კამელიის თაიგული",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\კამელიის_თაიგული__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\კამელიის_თაიგული__artwork.png",
+      "sha256": "a28a797c85c8070e018a2815fe8bec4a2c65e78b06775c217f07a131482b7263",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "კამელიის თაიგული"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            482,
+            2422,
+            2518,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 351,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-c7d605fd-e5dd-4cc5-807b-8170d2a45806.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A bouquet of red and white camellias in a clear water-filled vase on an old windowsill on a beautiful cold winter morning, a few wilted petals fallen on the dark wood, frost and a remote snowy landscape beyond the glass. Imagery from a Georgian poem: a farewell gift of camellias, the beloved leaves for a cold land, flowers wither despite watering, memory fades. Winter pearl light, rich crimson and ivory petals, intimate bittersweet still life. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 352,
+      "id": "დაკეტილ_კართან",
+      "title": "დაკეტილ კართან",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\დაკეტილ_კართან__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\დაკეტილ_კართან__artwork.png",
+      "sha256": "aca2f32a25b41ef21655c16d2144fa527d28706058beded3131a428bbdd95b48",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "დაკეტილ კართან"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            589,
+            2422,
+            2410,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 352,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-346ada52-a4c1-4463-bac9-1325f562f463.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A closed weathered wooden doorway in an old Georgian courtyard at blue dawn, a lone distant woman seen fully from the back standing before the shut door, the empty pathway leading toward the door. Imagery from a Georgian poem: too many words in the heart, coming to speak but finding a closed door, the beloved has gone, bright dawn-like dreams fall behind a curtain. Quiet restrained stone textures, muted teal, faint warm light around the door. No writing on doorway, no visible face. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 353,
+      "id": "აღარ_შორდება_ჩემს_გულს_ნაღველი",
+      "title": "აღარ შორდება ჩემს გულს ნაღველი",
+      "poet": "საფო მგელაძე",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\აღარ_შორდება_ჩემს_გულს_ნაღველი__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\აღარ_შორდება_ჩემს_გულს_ნაღველი__artwork.png",
+      "sha256": "e5da17c015abce0e4982397a278be010f9dc2b16e25d26e30efb92a0700ea397",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "აღარ შორდება ჩემს",
+          "გულს ნაღველი"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            463,
+            2156,
+            2537,
+            2356
+          ],
+          [
+            709,
+            2422,
+            2291,
+            2622
+          ]
+        ],
+        "poet_box": [
+          1150,
+          2770,
+          1849,
+          2865
+        ]
+      },
+      "generation": {
+        "n": 353,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-f9956d95-a885-41a8-9b40-7a63c9631179.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. A vast melancholy sea at twilight, a solitary tiny back-facing silhouette on a rocky shore beneath a wide pale horizon, restless dark waves and a far empty horizon suggesting years of unreturned longing. Imagery from a Georgian poem: grief never leaves the heart, abandoned while descending into life's sea, enduring love and lonely solitude. Moody blue-grey water, restrained violet dusk and distant silver light. No boats, no visible faces. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    },
+    {
+      "n": 354,
+      "id": "ქარო",
+      "title": "ქარო",
+      "poet": "ლადო ასათიანი",
+      "cover": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\ქარო__3000.jpg",
+      "archive_cover": "D:\\ComposerArchive\\01_LIBRARY\\songs\\354 - ქარო - ლადო ასათიანი\\cover\\cover.jpg",
+      "raw": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\covers_chatgpt\\ქარო__artwork.png",
+      "sha256": "8644fd7cd6294db7f89cd6894a7e1eabf74333e54a9de929436e12b314bf1718",
+      "metadata": "missing release sheet; no JSON created",
+      "typography": {
+        "title_lines": [
+          "ქარო"
+        ],
+        "font_size": 190,
+        "title_boxes": [
+          [
+            1223,
+            2422,
+            1777,
+            2620
+          ]
+        ],
+        "poet_box": [
+          1116,
+          2770,
+          1884,
+          2866
+        ]
+      },
+      "generation": {
+        "n": 354,
+        "tool": "built-in image_gen.imagegen",
+        "generated_file": "C:\\Users\\Vaso\\.codex\\generated_images\\01a29515-35d7-72c2-a6d1-892c470b737d\\exec-9d915f26-13ec-4e04-92bb-f945c638e86b.png",
+        "prompt": "Use case: stylized-concept. Asset: one square full-bleed fine-art album cover background. Wind sweeping loose golden leaves over a mist-covered sea under a vast moonlit sky; drifting white cloud caravans and a luminous moonward path across the water. Imagery from a Georgian poem addressing the wind: roar, show rustling leaves, scatter fog above the sea, carry me to the absent beloved, immense sky and solitude beneath. Dynamic sweeping atmospheric composition, poetic deep blue and silver with amber leaves; no people. Lyrical cinematic painterly realism, elegant detailed textured artwork with strong visual focus. Leave upper left corner and lower quarter quiet for later logo and typography. No text, letters, numbers, logos, watermarks, close-up faces or recognisable real people."
+      },
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "final_dimensions": [
+        3000,
+        3000
+      ],
+      "final_mode": "RGB"
+    }
+  ]
+}
