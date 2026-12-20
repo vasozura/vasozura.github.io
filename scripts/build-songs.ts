@@ -7,7 +7,7 @@ import { renderSongDetail } from "../src/components/song-detail";
 import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio } from "../src/data/portfolio";
 import { songFromRow, songSelect, type SongRow } from "../src/data/song-row";
 import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from "../src/poetry/catalog";
-import { songDescription, songJsonLd, songPageTitle, songUrl, siteName, siteOrigin } from "../src/songs/seo";
+import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
 import { escapeHtml as e } from "../src/utils/escape-html";
 import type { Song } from "../src/types/song";
 
@@ -52,6 +52,7 @@ const template = await readFile("dist/index.html", "utf8");
 const toRootAnchors = (html: string): string => html.replaceAll('href="#', 'href="/#');
 const absolute = (value: string | null | undefined): string | null => value ? new URL(value, siteOrigin).href : null;
 const sitemap: string[] = [];
+let videos = 0;
 
 for (const song of songs) {
   const recording = recordings([song], portfolio).find(record => record.slug === song.slug);
@@ -61,7 +62,11 @@ for (const song of songs) {
   const title = songPageTitle(song);
   const description = songDescription(song);
   const canonical = songUrl(song.slug);
-  const jsonLd = songJsonLd(song, { cover, spotify: spotifyUrlFor(song.slug), apple: appleMusicUrlFor(song.slug), poemUrl: poemUrl ? siteOrigin + poemUrl : null });
+  const { "@context": context, ...recordingLd } = songJsonLd(song, { cover, spotify: spotifyUrlFor(song.slug), apple: appleMusicUrlFor(song.slug), poemUrl: poemUrl ? siteOrigin + poemUrl : null });
+  const written = portfolio.videos.find(video => video.id === song.youtubeVideoId)?.written ?? null;
+  const videoLd = songVideoJsonLd(song, written);
+  if (videoLd) videos++;
+  const jsonLd = { "@context": context, "@graph": [recordingLd, ...(videoLd ? [videoLd] : [])] };
   const head = `<title>${e(title)}</title><meta name="description" content="${e(description)}"><link rel="canonical" href="${e(canonical)}"><meta property="og:type" content="music.song"><meta property="og:site_name" content="${siteName}"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${e(canonical)}"><meta property="og:image" content="${e(cover ?? "")}"><meta property="og:locale" content="ka_GE"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(title)}"><meta name="twitter:description" content="${e(description)}"><meta name="twitter:image" content="${e(cover ?? "")}"><script type="application/ld+json">${JSON.stringify(jsonLd).replaceAll("<", "\\u003c")}</script>`;
   const poemLink = match ? `<p class="poetry-song-link"><a href="${poemUrl}">ლექსი და პოეტი: ${e(match.poem.title)} · ${e(match.poet.name.ka)}</a></p>` : "";
   const detail = renderSongDetail(song, "ka").replace(/<\/main>\s*$/, `${poemLink}</main>`);
@@ -79,4 +84,4 @@ for (const song of songs) {
 }
 
 await writeFile("dist/song-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemap.join("")}</urlset>`);
-console.log(`Songs: ${songs.length} static pages${songs[0] ? `, e.g. ${songUrl(songs[0].slug)}` : ""}.`);
+console.log(`Songs: ${songs.length} static pages, ${videos} with a video${songs[0] ? `, e.g. ${songUrl(songs[0].slug)}` : ""}.`);
