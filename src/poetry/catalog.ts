@@ -15,7 +15,8 @@ export function tbilisiDate(date: Date): string {
 }
 
 export interface Recording { slug: string | null; title: string; poet: string; song?: Song; videoId?: string; coverUrl?: string; }
-export const poetryUrl = (poet?: string, poem?: string): string => "/poetry/" + [poet, poem].filter(Boolean).map(s => encodeURIComponent(s!)).join("/");
+// Always ends in "/": the pages are folders (…/index.html), and GitHub Pages redirects the address without it.
+export const poetryUrl = (poet?: string, poem?: string): string => "/poetry/" + [poet, poem].filter(Boolean).map(s => encodeURIComponent(s!) + "/").join("");
 export const normalizeGeorgian = (text: string): string => text.normalize("NFC").toLocaleLowerCase("ka").replace(/[^\p{L}\p{N}]/gu, "");
 
 function similarity(a: string, b: string): number {

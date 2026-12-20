@@ -84,7 +84,7 @@ describe("poetry matching", () => {
     expect(result.html).toContain('lang="ka"');
     expect(result.html).toContain("სად ხარ, ჩემო\n\nსულიკო?");
     expect(result.html).toContain("Songs");
-    expect(result.canonical).toBe("https://zuraalexandria.com/poetry/akaki/suliko");
+    expect(result.canonical).toBe("https://zuraalexandria.com/poetry/akaki/suliko/");
     expect(renderPoetry(catalog, "/poetry/akaki/missing", "ka").found).toBe(false);
     expect(renderPoetry(catalog, "/poetry/%ZZ", "ka").found).toBe(false);
     expect(renderPoetry(catalog, "/poetry/", "en").html).toContain("Search poets");
