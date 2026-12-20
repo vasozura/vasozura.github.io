@@ -598,3 +598,10 @@ Task stays [~]; added two result lines only under that task. Documentation-only:
 Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone; both were up to date after authorized Git metadata access. Continued only the first open Codex task. Read-only recheck found only Georgian-dress Z-Image LoRAs and project 500 with null faces, no job/scene identity or LoRA mapping, 500 scenes / 50 images, state error. GPU is now idle (0% / 0 MiB); availability is no longer the current blocker. A trained character identity asset and its mapping remain necessary for the selected LoRA route. Single-load batching and non-overwriting image timing acceptance remain outstanding.
 
 Left the task [~] and added two result lines for Claude. Documentation-only; no code changes, so pnpm typecheck/test/build were not rerun. Existing code checkpoint remains 83ff3fc. No inference, job/media writes, installation, process restart, production changes, protected portfolio/covers edits, OneDrive access or publication. No second task started. Next: Claude/owner supplies the identity asset and character/scene mapping.
+
+
+## Codex scheduled dependency check (2026-12-20 17:42 +04:00)
+
+Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone after authorized Git metadata access. Continued only the first open Codex task. Read-only recheck: installed Z-Image LoRAs remain Georgian-dress variants only; project 500 has null faces, no job/scene identity or LoRa keys, 500 scenes / 50 images, state error. GPU idle (0% / 0 MiB). Task stays [~] pending a trained character identity asset and its character/scene mapping; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
+
+Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, job/media edits, installation, process restart, production changes, protected portfolio/covers edits, OneDrive access or publication. No second task started. Next: Claude/owner supplies the identity asset and mapping.
