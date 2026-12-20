@@ -14,6 +14,16 @@ export interface PortfolioVideo {
   slug: string | null;
 }
 
+/** A public video from the owner's YouTube Studio exports, matched to a song by its Georgian title. */
+export interface PortfolioYouTube {
+  id: string;
+  title: string;
+  kind: "clip" | "lyrics" | "karaoke";
+  published: string | null;
+  views: number;
+  channel: string;
+}
+
 export interface Portfolio {
   generated: string;
   featured: string | null;
@@ -30,6 +40,7 @@ export interface Portfolio {
   covers: Record<string, string>;
   /** Published slug -> cover art hosted with the site (/covers/<slug>.webp). */
   artwork: Record<string, string>;
+  youtube?: PortfolioYouTube[];
 }
 
 export const portfolioDataUrl = "/data/portfolio.json";
@@ -89,8 +100,18 @@ export function parsePortfolio(value: unknown): Portfolio {
       if (typeof path === "string" && /^\/covers\/[a-z0-9-]+\.webp$/.test(path)) artwork[slug] = path;
     }
   }
+  const youtube = Array.isArray(raw.youtube)
+    ? raw.youtube.flatMap((entry): PortfolioYouTube[] => {
+      if (!entry || typeof entry !== "object") return [];
+      const video = entry as Record<string, unknown>;
+      if (typeof video.id !== "string" || !youtubeIdPattern.test(video.id) || typeof video.title !== "string") return [];
+      const kind = video.kind;
+      if (kind !== "clip" && kind !== "lyrics" && kind !== "karaoke") return [];
+      return [{ id: video.id, title: video.title, kind, published: typeof video.published === "string" ? video.published : null, views: typeof video.views === "number" ? video.views : 0, channel: typeof video.channel === "string" ? video.channel : "" }];
+    })
+    : [];
   const featured = typeof raw.featured === "string" && youtubeIdPattern.test(raw.featured) ? raw.featured : null;
-  return { generated: typeof raw.generated === "string" ? raw.generated : "", featured, order, hidden, videos, spotify, apple, covers, artwork };
+  return { generated: typeof raw.generated === "string" ? raw.generated : "", featured, order, hidden, videos, spotify, apple, covers, artwork, youtube };
 }
 
 let cached: Promise<Portfolio> | null = null;
@@ -113,8 +134,25 @@ export function usePortfolio(portfolio: Portfolio): void {
 }
 
 /** The most watched public YouTube clip that the portfolio links to this song, if any. */
-export function videoIdFor(slug: string): string | null {
-  return loaded.videos.filter((video) => video.slug === slug).sort((a, b) => b.views - a.views)[0]?.id ?? null;
+export function videoIdFor(slug: string, title?: string | null): string | null {
+  return clipFor(slug, title)?.id ?? null;
+}
+
+const titleKey = (text: string | null | undefined): string => (text ?? "").normalize("NFC").toLocaleLowerCase("ka").replace(/[^\p{L}\p{N}]/gu, "");
+
+/** Exported YouTube videos whose title names this song (Georgian title), newest first. */
+export function youtubeFor(title: string | null | undefined, kind: PortfolioYouTube["kind"]): PortfolioYouTube[] {
+  const key = titleKey(title);
+  if (!key) return [];
+  return (loaded.youtube ?? []).filter((video) => video.kind === kind && titleKey(video.title) === key).sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
+}
+
+/** The clip to show on a song page: the song's own, the portfolio's, else the most watched exported clip. */
+export function clipFor(slug: string, title: string | null | undefined): { id: string; published: string | null } | null {
+  const linked = loaded.videos.filter((video) => video.slug === slug).sort((a, b) => b.views - a.views)[0];
+  if (linked) return { id: linked.id, published: linked.written };
+  const exported = youtubeFor(title, "clip").sort((a, b) => b.views - a.views)[0];
+  return exported ? { id: exported.id, published: exported.published } : null;
 }
 
 /** Spotify release for a published song, once the portfolio data has loaded. */

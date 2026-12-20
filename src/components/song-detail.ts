@@ -1,6 +1,6 @@
 import { localize, type Language } from "../i18n";
 import type { LocalizedText, Song } from "../types/song";
-import { appleMusicUrlFor, releaseCoverFor, spotifyUrlFor, videoIdFor } from "../data/portfolio";
+import { appleMusicUrlFor, releaseCoverFor, spotifyUrlFor, videoIdFor, youtubeFor } from "../data/portfolio";
 import { escapeHtml } from "../utils/escape-html";
 import { youtubePrivacyEmbedUrl } from "../utils/youtube";
 
@@ -28,7 +28,9 @@ export function renderSongDetail(song: Song, language: Language, options: SongDe
   const title = escapeHtml(localize(song.title, language) ?? song.id);
   const credit = localize(song.displayCredit, language);
   const lyrics = localize(song.lyrics, language);
-  const videoId = song.youtubeVideoId ?? videoIdFor(song.slug);
+  const videoId = song.youtubeVideoId ?? videoIdFor(song.slug, song.title.ka);
+  const karaokeVideos = [...youtubeFor(song.title.ka, "lyrics").slice(0, 1).map((video) => ({ video, label: language === "ka" ? "ტექსტით, ვოკალით" : "With lyrics and vocals" })), ...youtubeFor(song.title.ka, "karaoke").slice(0, 1).map((video) => ({ video, label: language === "ka" ? "კარაოკე, მინუსი" : "Karaoke (instrumental)" }))];
+  const karaokeYouTube = karaokeVideos.length ? `<section class="song-resource"><h2>${language === "ka" ? "კარაოკე YouTube-ზე" : "Karaoke on YouTube"}</h2><div class="resource-links">${karaokeVideos.map(({ video, label }) => `<a class="resource-link" href="https://www.youtube.com/watch?v=${escapeHtml(video.id)}" target="_blank" rel="noopener noreferrer">${label}<span aria-hidden="true">↗</span></a>`).join("")}</div></section>` : "";
   // Karaoke is the live lyrics experience, so it takes the place the static text block used to
   // occupy, and it owns the transport: Original / Instrumental / Instrumental + Guide all play
   // through its own player, so a second standalone one would be a duplicate. The full text stays on
@@ -91,6 +93,7 @@ export function renderSongDetail(song: Song, language: Language, options: SongDe
         </div>
       </article>
       ${videoId ? `<section class="song-resource video-panel" aria-label="${labels.youtube}"><iframe src="${youtubePrivacyEmbedUrl(videoId)}" title="${labels.youtube}: ${title}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></section>` : ""}
+      ${karaokeYouTube}
       ${song.audioUrl && !karaoke ? `<section class="song-resource" aria-labelledby="audio-title"><h2 id="audio-title">${labels.audio}</h2><audio controls preload="metadata" src="${escapeHtml(song.audioUrl)}">${labels.audio}</audio></section>` : ""}
       ${karaoke ? `<section class="song-resource karaoke-panel" id="vocal-karaoke" data-language="${language}" data-slug="${escapeHtml(song.slug)}" data-song-id="${escapeHtml(song.id)}" data-audio-url="${escapeHtml(song.audioUrl ?? "")}" data-lyrics="${escapeHtml(lyrics ?? "")}" data-manifest-url="${escapeHtml(karaokeManifestUrl(song))}" data-duration-seconds="${song.durationSeconds ?? ""}" data-bpm="${song.bpm ?? 120}" data-musical-key="${escapeHtml(song.musicalKey ?? "")}" aria-labelledby="karaoke-title"><h2 id="karaoke-title">VOCAL / KARAOKE</h2><button class="learning-open" type="button" data-open-karaoke>${language === "ka" ? "ვოკალისა და კარაოკეს გახსნა" : "Open Vocal / Karaoke"}</button><p data-karaoke-status aria-live="polite">${language === "ka" ? "თუ სასწავლო არტეფაქტები ჯერ არ მომზადებულა, ჩვეულებრივი MP3 და ტექსტი კვლავ მუშაობს." : "The normal MP3 and lyrics remain available when learning artifacts are not prepared."}</p></section>` : ""}
       ${lyrics ? (karaoke
