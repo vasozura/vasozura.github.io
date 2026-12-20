@@ -6,7 +6,6 @@ import { bindVideos } from "./components/videos";
 import { loadPortfolio, type Portfolio } from "./data/portfolio";
 import { renderPlayerShell } from "./components/player-shell";
 import { renderSongCard } from "./components/song-card";
-import { mountAdmin } from "./components/admin";
 import { renderSongDetail, renderSongNotFound } from "./components/song-detail";
 import { loadSongs } from "./data/load-songs";
 import { getInitialLanguage, storeLanguage, type Language } from "./i18n";
@@ -261,7 +260,8 @@ function render(): void {
     updateDocumentMetadata();
     document.title = "Archive administration — ZURA Music";
     app.innerHTML = `<main class="admin-route shell" id="main-content"><p class="num">OWNER ARCHIVE</p><p>Loading administration…</p></main>`;
-    void mountAdmin(app).catch((error: unknown) => {
+    // Owner administration loads on demand so visitors never download it.
+    void import("./components/admin").then(({ mountAdmin }) => mountAdmin(app)).catch((error: unknown) => {
       console.error(error);
       app.innerHTML = `<main class="admin-route shell" id="main-content"><p class="num">ADMIN · ERROR</p><h1>The administration area could not be loaded.</h1><p>${error instanceof Error ? error.message : "Unknown error"}</p><a href="#top">Return to site</a></main>`;
     });
