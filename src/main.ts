@@ -10,7 +10,8 @@ import { mountAdmin } from "./components/admin";
 import { renderSongDetail, renderSongNotFound } from "./components/song-detail";
 import { loadSongs } from "./data/load-songs";
 import { getInitialLanguage, storeLanguage, type Language } from "./i18n";
-import { parseRoute } from "./router";
+import { legacySongPath, parseLocation, songSlugFromPath } from "./router";
+import { songDescription, songPageTitle, songUrl, siteOrigin } from "./songs/seo";
 import type { Song } from "./types/song";
 import { filterSongs } from "./utils/catalog-filter";
 import type { SongFilters } from "./types/song";
@@ -28,6 +29,23 @@ const app: HTMLDivElement = appElement;
 let language: Language = getInitialLanguage();
 let songs: Song[] = [];
 let lastRenderedHash = "";
+
+const currentRoute = () => parseLocation(window.location.pathname, window.location.hash);
+const currentAddress = (): string => window.location.pathname + window.location.hash;
+/** On /song/<slug>/ pages, in-page anchors of the home page must point back to the home page. */
+const rootAnchors = (html: string): string => window.location.pathname === "/" ? html : html.replaceAll('href="#', 'href="/#');
+
+function setCanonical(url: string): void {
+  let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.append(canonical); }
+  canonical.href = url;
+}
+
+function countPageView(): void {
+  const counter = (window as unknown as { goatcounter?: { count?: (vars: { path: string }) => void } }).goatcounter;
+  const slug = songSlugFromPath(window.location.pathname);
+  counter?.count?.({ path: slug ? `/song/${slug}` : window.location.pathname });
+}
 const player = new PlayerController();
 playbackCoordinator.register("global", player, true);
 player.setBeforePlay(() => playbackCoordinator.activate("global"));
@@ -55,8 +73,9 @@ const descriptions: Record<Language, string> = {
 function updateDocumentMetadata(song?: Song): void {
   document.documentElement.lang = language;
   const title = song?.title[language] ?? song?.title.ka ?? song?.title.en;
-  document.title = title ? `${title} — ZURA Music` : "ZURA Music — Composer Archive";
-  document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute("content", descriptions[language]);
+  document.title = song ? songPageTitle(song) : title ? `${title} — ZURA Music` : "ZURA Music — Composer Archive";
+  document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute("content", song ? songDescription(song) : descriptions[language]);
+  setCanonical(song ? songUrl(song.slug) : siteOrigin + "/");
 }
 
 function updateRobots(indexable: boolean): void {
@@ -231,9 +250,11 @@ function render(): void {
     poetryViews.bindPoetryFilters(app);
     return;
   }
-  const route = isPasswordRecovery() ? { name: "admin" as const } : parseRoute(window.location.hash);
+  const legacyPath = legacySongPath(window.location.pathname, window.location.hash);
+  if (legacyPath) window.history.replaceState(window.history.state, "", legacyPath);
+  const route = isPasswordRecovery() ? { name: "admin" as const } : currentRoute();
   if (route.name !== "home") { catalogRequest?.abort(); catalogRequest = null; window.clearTimeout(catalogTimer); }
-  const routeChanged = lastRenderedHash !== window.location.hash;
+  const routeChanged = lastRenderedHash !== currentAddress();
   if (route.name !== "admin-preview") draftPreview = null;
   if (route.name === "admin") {
     updateRobots(false);
@@ -245,7 +266,7 @@ function render(): void {
       app.innerHTML = `<main class="admin-route shell" id="main-content"><p class="num">ADMIN · ERROR</p><h1>The administration area could not be loaded.</h1><p>${error instanceof Error ? error.message : "Unknown error"}</p><a href="#top">Return to site</a></main>`;
     });
     if (routeChanged) scrollToRouteTop();
-    lastRenderedHash = window.location.hash;
+    lastRenderedHash = currentAddress();
     return;
   }
   if (route.name === "admin-preview") {
@@ -253,11 +274,11 @@ function render(): void {
     if (!draftPreview || draftPreview.slug !== route.slug) {
       draftPreview = { slug: route.slug, result: null, error: null };
       void loadOwnerDraftPreview(route.slug).then((result) => {
-        if (draftPreview?.slug !== route.slug || parseRoute(window.location.hash).name !== "admin-preview") return;
+        if (draftPreview?.slug !== route.slug || currentRoute().name !== "admin-preview") return;
         draftPreview.result = result;
         render();
       }).catch((error: unknown) => {
-        if (draftPreview?.slug !== route.slug || parseRoute(window.location.hash).name !== "admin-preview") return;
+        if (draftPreview?.slug !== route.slug || currentRoute().name !== "admin-preview") return;
         draftPreview.error = error instanceof Error ? error.message : "Unknown preview error";
         render();
       });
@@ -281,7 +302,7 @@ function render(): void {
     app.innerHTML = `<a class="skip-link" href="#main-content">${skipLabel}</a>${renderHeader(language)}${content}${renderPlayerShell(language, playableSongs)}${renderFooter(language)}`;
     bindInteractions(playableSongs);
     if (routeChanged) scrollToRouteTop();
-    lastRenderedHash = window.location.hash;
+    lastRenderedHash = currentAddress();
     return;
   }
   updateRobots(true);
@@ -291,7 +312,7 @@ function render(): void {
     const requestedSlug = route.slug;
     void loadPublishedSongBySlug(requestedSlug).then((song) => {
       if (song) songs.push(song); else missingSongSlugs.add(requestedSlug);
-    }).catch(() => { missingSongSlugs.add(requestedSlug); }).finally(() => { loadingSongSlugs.delete(requestedSlug); if (parseRoute(window.location.hash).name === "song") render(); });
+    }).catch(() => { missingSongSlugs.add(requestedSlug); }).finally(() => { loadingSongSlugs.delete(requestedSlug); if (currentRoute().name === "song") render(); });
   }
   updateDocumentMetadata(selectedSong);
 
@@ -306,10 +327,10 @@ function render(): void {
 
   app.innerHTML = `
     <a class="skip-link" href="#main-content">${skipLabel}</a>
-    ${renderHeader(language)}
-    ${content}
+    ${rootAnchors(renderHeader(language))}
+    ${rootAnchors(content)}
     ${renderPlayerShell(language, songs)}
-    ${renderFooter(language)}
+    ${rootAnchors(renderFooter(language))}
   `;
 
   if (route.name === "home") app.querySelector("main")?.insertAdjacentHTML("beforeend", poetryViews.poetryTeaser(poetry, language, true));
@@ -327,7 +348,7 @@ function render(): void {
   } else if (routeChanged) {
     scrollToRouteTop();
   }
-  lastRenderedHash = window.location.hash;
+  lastRenderedHash = currentAddress();
 }
 
 function renderLoadError(error: unknown): void {
@@ -349,10 +370,27 @@ function renderLoadError(error: unknown): void {
 }
 
 window.addEventListener("hashchange", render);
+window.addEventListener("popstate", render);
+// Song pages are real paths (/song/<slug>/). Inside the app, open them and go back home without a full reload.
+document.addEventListener("click", (event) => {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("a[href]") : null;
+  if (!link || (link.target && link.target !== "_self") || link.hasAttribute("download")) return;
+  const url = new URL(link.href, window.location.href);
+  if (url.origin !== window.location.origin || window.location.pathname.startsWith("/poetry") || url.pathname.startsWith("/poetry")) return;
+  const toSong = songSlugFromPath(url.pathname) !== null;
+  const toHomeFromElsewhere = url.pathname === "/" && window.location.pathname !== "/";
+  if (!toSong && !toHomeFromElsewhere) return;
+  if (url.pathname === window.location.pathname && url.hash === window.location.hash) { event.preventDefault(); return; }
+  event.preventDefault();
+  window.history.pushState(null, "", url.pathname + url.search + url.hash);
+  render();
+  countPageView();
+});
 getSupabase()?.auth.onAuthStateChange((event) => {
   if (event !== "SIGNED_OUT") return;
   draftPreview = null;
-  if (parseRoute(window.location.hash).name === "admin-preview") render();
+  if (currentRoute().name === "admin-preview") render();
 });
 
 Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs(), loadPortfolio(), import("./poetry/load").then(module => module.loadPoetry()).catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])

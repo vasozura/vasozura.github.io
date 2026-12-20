@@ -42,7 +42,7 @@
     </style>
 
     <!-- GoatCounter visitor stats (https://zuraalexandria.goatcounter.com).
-         Song pages live in the hash (#/song/slug), so they are counted as /song/slug.
+         Song pages live at /song/<slug>/ and are counted as /song/<slug>; old #/song/<slug> links count the same.
          Query strings and other hash fragments (such as sign-in tokens) are never sent. -->
     <script>
       (function () {
@@ -57,7 +57,11 @@
           return null;
         }
         window.goatcounter = {
-          path: function (path) { return hashPath() || String(path).split("?")[0]; },
+          path: function (path) {
+            var plain = String(path).split("?")[0];
+            if (/^\/song\/[^/]+\/$/.test(plain)) plain = plain.slice(0, -1);
+            return hashPath() || plain;
+          },
         };
         window.addEventListener("hashchange", function () {
           var path = hashPath();

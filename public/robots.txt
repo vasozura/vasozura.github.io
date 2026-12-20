@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://zuraalexandria.com/sitemap.xml
 Sitemap: https://zuraalexandria.com/poetry-sitemap.xml
+Sitemap: https://zuraalexandria.com/song-sitemap.xml

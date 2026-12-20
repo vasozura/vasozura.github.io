@@ -106,6 +106,12 @@ export function loadPortfolio(): Promise<Portfolio> {
   return cached;
 }
 
+/** Uses already parsed portfolio data (build scripts read it from disk, not over the network). */
+export function usePortfolio(portfolio: Portfolio): void {
+  loaded = portfolio;
+  cached = Promise.resolve(portfolio);
+}
+
 /** Spotify release for a published song, once the portfolio data has loaded. */
 export function spotifyUrlFor(slug: string): string | null {
   return loaded.spotify[slug] ?? null;

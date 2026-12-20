@@ -39,7 +39,7 @@ describe("daily poetry illustrations", () => {
     expect(home).toContain('width="1200" height="800"');
     expect(home).toContain('alt="ბაღი &quot;სულიკო&quot;"');
     expect(home).toContain("მოუსმინე");
-    expect(home).toContain('href="/#/song/song"');
+    expect(home).toContain('href="/song/song/"');
     expect(home).not.toContain('loading="lazy"');
     expect(home).toContain("</div></section>");
     expect(poetryTeaser(selected, "en")).toContain('loading="lazy"');

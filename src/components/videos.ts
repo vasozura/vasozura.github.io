@@ -2,6 +2,7 @@ import type { Language } from "../i18n";
 import type { Portfolio, PortfolioVideo } from "../data/portfolio";
 import { escapeHtml } from "../utils/escape-html";
 import { youtubeChannelUrl, youtubeSubscribeUrl } from "./links";
+import { songPath } from "../router";
 
 export const videosPageSize = 12;
 
@@ -32,7 +33,7 @@ function renderVideoTile(video: PortfolioVideo, language: Language, options: { f
       <div class="video-caption">
         <strong>${title}</strong>
         ${meta ? `<small>${meta}</small>` : ""}
-        ${video.slug ? `<a href="#/song/${escapeHtml(video.slug)}">${language === "ka" ? "ტექსტი და აუდიო" : "Lyrics & audio"} <span aria-hidden="true">→</span></a>` : ""}
+        ${video.slug ? `<a href="${escapeHtml(songPath(video.slug))}">${language === "ka" ? "ტექსტი და აუდიო" : "Lyrics & audio"} <span aria-hidden="true">→</span></a>` : ""}
       </div>
     </article>
   `;
