@@ -571,3 +571,12 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
+
+
+## Codex Film Builder recovery checkpoint (2026-12-20)
+
+Continued only the first open laptop Codex task after pull --ff-only and pre-edit pull --rebase. Checkpoint `83ff3fc` adds bounded Windows atomic-save retries, disk-independent dead-worker status recovery and explicit generate/direct launch modes. Preserved the newer live Program face-reference/folder-import features. Installed only film_builder.py/.html with backups in Program/_film_builder_recovery_backup_20261220_044701; no service or existing worker restarted. Backend activation needs an idle MusicToVideo reload.
+
+17 offline Python tests, isolated desktop/mobile Chrome UI, typecheck, 72 files / 477 site tests, build (1,285 pages/performance budgets) and diff checks pass. Initial sandbox Vite spawn EPERM resolved through authorized execution. Tested mode switches on a temporary project-500 snapshot: 500 scenes / 50 images preserved, live job JSON hash unchanged. No media overwritten.
+
+Task remains [~]: Z-Image identity replacement and single-load batching are still outstanding. Installed Union 2.1 exposes structure control, not verified portrait identity conditioning; recommend trained character LoRAs, with no project-specific trained/mapped identity asset found. GPU sample 100% / 5768 MiB; 0 inference jobs and no timings claimed. Next: prepare/map a supported identity asset, implement the Z-Image batch path, then measure a non-overwriting acceptance batch. No second task, production writes, protected portfolio/covers, OneDrive access, uploads or publication. Commits use [skip ci].
