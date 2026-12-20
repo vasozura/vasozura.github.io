@@ -4,7 +4,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { renderHeader } from "../src/components/header";
 import { renderFooter } from "../src/components/footer";
 import { renderSongDetail } from "../src/components/song-detail";
-import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio, videoIdFor } from "../src/data/portfolio";
+import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio, clipFor, youtubeFor } from "../src/data/portfolio";
 import { songFromRow, songSelect, type SongRow } from "../src/data/song-row";
 import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from "../src/poetry/catalog";
 import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
@@ -47,7 +47,7 @@ const songs = allSongs.filter(song => {
   if (song.slug.includes("/") || song.slug.startsWith(".")) return false;
   seen.add(song.slug);
   return true;
-}).map(song => song.youtubeVideoId ? song : { ...song, youtubeVideoId: videoIdFor(song.slug) });
+}).map(song => song.youtubeVideoId ? song : { ...song, youtubeVideoId: clipFor(song.slug, song.title.ka)?.id ?? null });
 const template = await readFile("dist/index.html", "utf8");
 const toRootAnchors = (html: string): string => html.replaceAll('href="#', 'href="/#');
 const absolute = (value: string | null | undefined): string | null => value ? new URL(value, siteOrigin).href : null;
@@ -63,7 +63,7 @@ for (const song of songs) {
   const description = songDescription(song);
   const canonical = songUrl(song.slug);
   const { "@context": context, ...recordingLd } = songJsonLd(song, { cover, spotify: spotifyUrlFor(song.slug), apple: appleMusicUrlFor(song.slug), poemUrl: poemUrl ? siteOrigin + poemUrl : null });
-  const written = portfolio.videos.find(video => video.id === song.youtubeVideoId)?.written ?? null;
+  const written = portfolio.videos.find(video => video.id === song.youtubeVideoId)?.written ?? portfolio.youtube?.find(video => video.id === song.youtubeVideoId)?.published ?? null;
   const videoLd = songVideoJsonLd(song, written);
   if (videoLd) videos++;
   const jsonLd = { "@context": context, "@graph": [recordingLd, ...(videoLd ? [videoLd] : [])] };
@@ -83,5 +83,9 @@ for (const song of songs) {
   sitemap.push(`<url><loc>${e(canonical)}</loc>${/^\d{4}-\d{2}-\d{2}$/.test(lastmod) ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`);
 }
 
+const songKeys = new Set(songs.flatMap(song => [song.title.ka ?? ""]).map(title => title.normalize("NFC").toLocaleLowerCase("ka").replace(/[^\p{L}\p{N}]/gu, "")));
+const unmatched = (portfolio.youtube ?? []).filter(video => !songKeys.has(video.title.normalize("NFC").toLocaleLowerCase("ka").replace(/[^\p{L}\p{N}]/gu, "")));
+const karaokePages = songs.filter(song => youtubeFor(song.title.ka, "karaoke").length || youtubeFor(song.title.ka, "lyrics").length).length;
+console.log(`YouTube: ${karaokePages} song pages with karaoke links; ${unmatched.length} exported videos match no song: ${[...new Set(unmatched.map(video => video.title))].join(" · ")}`);
 await writeFile("dist/song-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemap.join("")}</urlset>`);
 console.log(`Songs: ${songs.length} static pages, ${videos} with a video${songs[0] ? `, e.g. ${songUrl(songs[0].slug)}` : ""}.`);
