@@ -235,6 +235,8 @@ function render(): void {
   karaokeCleanup?.();
   karaokeCleanup = null;
   if (window.location.pathname === "/poetry" || window.location.pathname.startsWith("/poetry/")) {
+    // If the poetry data did not load, keep the prerendered page as it is rather than replacing it with an error marked noindex.
+    if (poetryUnavailable && app.querySelector(".poetry-page")) return;
     const page = poetryViews.renderPoetry(poetry, window.location.pathname, language, recordings(songs, portfolio));
     document.documentElement.lang = language;
     document.title = `${page.title} — ZURA`;
