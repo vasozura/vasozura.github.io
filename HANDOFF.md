@@ -609,3 +609,9 @@ Added two result lines under this task only. Documentation-only; pnpm typecheck/
 ## Claude: GoatCounter visitor stats (2026-12-20 19:15 +04:00)
 
 Owner chose GoatCounter (account `zuraalexandria`). Added the GoatCounter snippet to `index.html` only, so the SPA and all static poetry pages built from it are counted. Hash song routes (`#/song/slug`) are counted as `/song/slug` on load and on hashchange; `#/admin` is labelled `/admin` on load and not counted on hashchange; query strings and other hash fragments are never sent. No `src/` or `scripts/` changes. Checked: audit:secrets, build (1286 pages carry the snippet), 477 tests pass. Owner can exclude his own visits by opening `https://zuraalexandria.com/#toggle-goatcounter` once per browser.
+
+## 2026-12-20 — Claude: static song pages
+- `pnpm build` now runs `scripts/build-songs.ts` after the poetry build: one `dist/song/<slug>/index.html` per published, non-hidden song (title, description, canonical, Open Graph, JSON-LD MusicRecording, the same song-detail markup the app renders) and `dist/song-sitemap.xml`. Songs come from Supabase (anon key, same env as the deploy); without it the build falls back to `public/data/demo-songs.json`.
+- Song links are `/song/<slug>/` everywhere; `#/song/<slug>` still works and is moved to the new path with `replaceState`. Router: `parseLocation`, `songPath`, `songSlugFromPath`, `legacySongPath` in `src/router.ts`. `songFromRow` moved to `src/data/song-row.ts` (no browser client) and is re-exported from `song-repository.ts`.
+- Next: owner submits `https://zuraalexandria.com/song-sitemap.xml` in Search Console; Codex does items (3) and (4) of the SEO task.
+

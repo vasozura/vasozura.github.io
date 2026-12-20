@@ -2,6 +2,7 @@ import { localize, type Language } from "../i18n";
 import type { Song } from "../types/song";
 import { appleMusicUrlFor, releaseCoverFor, spotifyUrlFor } from "../data/portfolio";
 import { escapeHtml } from "../utils/escape-html";
+import { songPath } from "../router";
 
 export function renderSongCard(song: Song, index: number, language: Language): string {
   const title = escapeHtml(localize(song.title, language) ?? song.id);
@@ -24,7 +25,7 @@ export function renderSongCard(song: Song, index: number, language: Language): s
     : null;
   const facts = [song.language, duration, song.musicalKey, song.bpm ? `${song.bpm} BPM` : null].filter(Boolean);
   const resources = [song.audioUrl && "MP3", song.midiUrl && "MIDI", song.musicXmlUrl && "XML", song.scorePdfUrl && "PDF"].filter(Boolean);
-  const lyricsResource = song.lyrics ? `<a class="resource-text-link" href="#/song/${escapeHtml(song.slug)}" aria-label="${language === "ka" ? `${title} — ტექსტის გახსნა` : `Open lyrics for ${title}`}">TXT</a>` : "";
+  const lyricsResource = song.lyrics ? `<a class="resource-text-link" href="${escapeHtml(songPath(song.slug))}" aria-label="${language === "ka" ? `${title} — ტექსტის გახსნა` : `Open lyrics for ${title}`}">TXT</a>` : "";
 
   const spotifyUrl = spotifyUrlFor(song.slug);
   const spotify = spotifyUrl ? `<a class="resource-text-link resource-spotify" href="${escapeHtml(spotifyUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${language === "ka" ? `${title} — Spotify-ზე მოსმენა` : `Listen to ${title} on Spotify`}">Spotify</a>` : "";
@@ -34,7 +35,7 @@ export function renderSongCard(song: Song, index: number, language: Language): s
     <article class="release-card">
       <span class="release-number" aria-hidden="true">${number}</span>
       <span class="cover">${cover}</span>
-      <a class="release-title" href="#/song/${escapeHtml(song.slug)}" aria-label="${detailsLabel}">
+      <a class="release-title" href="${escapeHtml(songPath(song.slug))}" aria-label="${detailsLabel}">
         <small>${credit}</small>
         <strong>${title}</strong>
         <span class="release-facts">${facts.map((fact) => `<b>${escapeHtml(String(fact))}</b>`).join("")}</span>

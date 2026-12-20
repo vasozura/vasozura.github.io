@@ -7,7 +7,7 @@ const song: Song = { id: "one", slug: "leave-a-mark", title: { ka: "leave a mark
 describe("song card resources", () => {
   it("renders TXT as an accessible link to the song lyrics page", () => {
     const html = renderSongCard(song, 0, "ka");
-    expect(html).toContain('href="#/song/leave-a-mark"');
+    expect(html).toContain('href="/song/leave-a-mark/"');
     expect(html).toContain("ტექსტის გახსნა");
     expect(html).toContain(">TXT</a>");
   });
