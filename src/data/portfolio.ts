@@ -112,6 +112,11 @@ export function usePortfolio(portfolio: Portfolio): void {
   cached = Promise.resolve(portfolio);
 }
 
+/** The most watched public YouTube clip that the portfolio links to this song, if any. */
+export function videoIdFor(slug: string): string | null {
+  return loaded.videos.filter((video) => video.slug === slug).sort((a, b) => b.views - a.views)[0]?.id ?? null;
+}
+
 /** Spotify release for a published song, once the portfolio data has loaded. */
 export function spotifyUrlFor(slug: string): string | null {
   return loaded.spotify[slug] ?? null;

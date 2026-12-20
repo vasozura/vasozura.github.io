@@ -4,7 +4,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { renderHeader } from "../src/components/header";
 import { renderFooter } from "../src/components/footer";
 import { renderSongDetail } from "../src/components/song-detail";
-import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio } from "../src/data/portfolio";
+import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio, videoIdFor } from "../src/data/portfolio";
 import { songFromRow, songSelect, type SongRow } from "../src/data/song-row";
 import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from "../src/poetry/catalog";
 import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
@@ -47,7 +47,7 @@ const songs = allSongs.filter(song => {
   if (song.slug.includes("/") || song.slug.startsWith(".")) return false;
   seen.add(song.slug);
   return true;
-});
+}).map(song => song.youtubeVideoId ? song : { ...song, youtubeVideoId: videoIdFor(song.slug) });
 const template = await readFile("dist/index.html", "utf8");
 const toRootAnchors = (html: string): string => html.replaceAll('href="#', 'href="/#');
 const absolute = (value: string | null | undefined): string | null => value ? new URL(value, siteOrigin).href : null;
