@@ -9,6 +9,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import sys
+import types
 
 sys.path.insert(0, str(Path(__file__).parent))
 import film_builder as fb
@@ -161,25 +162,84 @@ class FilmTests(unittest.TestCase):
         with fb.idle_job(job['id']):
             self.assertEqual(client.post(f'/film-builder/jobs/{job["id"]}/edit', json={'scene': 1, 'regenerate': True}).status_code, 409)
 
-    def test_reference_queues_use_identity_model_and_separate_scene_prompts(self):
+    def test_direct_mode_uses_references_and_preserves_existing_image(self):
         runtime = fb.Runtime.__new__(fb.Runtime)
         runtime.app = self.runtime.app
-        fb.save(runtime.app / 'defaults' / (fb.REFERENCE_MODEL + '.json'),
-                {'model': {'architecture': fb.REFERENCE_MODEL}, 'num_inference_steps': 8})
-        job = fb.create(self.payload)
+        job = fb.create(self.payload | {'start_mode': 'direct'})
         image = fb.job_dir(job['id']) / 'reference.png'
         Image.new('RGB', (32, 32)).save(image)
-        for scene in job['scenes']:
-            scene['reference'] = 'reference.png'
-            queue = runtime.images(job, scene, self.root / 'queue.json')
-            settings = json.loads(queue.read_text())
-            self.assertEqual(settings['model_type'], 'krea2_turbo_edit')
-            self.assertEqual(settings['image_refs'], [str(image)])
-            self.assertEqual(settings['video_prompt_type'], 'I')
-            self.assertIsNone(settings['image_start'])
-            self.assertTrue(settings['prompt'].startswith(scene['prompt']))
-            self.assertEqual(settings['image_mode'], 1)
-        self.assertEqual(settings['num_inference_steps'], 8)
+        scene = job['scenes'][0]
+        scene.update(reference='reference.png', image='reference.png')
+        from unittest.mock import Mock
+        build = Mock(return_value=self.root / 'q.zip')
+        queue_module = types.SimpleNamespace(build_wan_queue=build)
+        with patch.dict(sys.modules, {'generator': types.ModuleType('generator'), 'generator.wan_queue': queue_module}):
+            runtime.base(job, scene, self.root / 'q.json')
+            item = build.call_args.args[0][0]
+            self.assertEqual(item['ref_images'], [str(image)])
+            self.assertNotIn('start_image_file', item)
+            fb.set_mode(job, 'generate')
+            runtime.base(job, scene, self.root / 'q.json')
+            self.assertEqual(build.call_args.args[0][0]['start_image_file'], str(image))
+        self.assertEqual(scene['image'], 'reference.png')
+        self.assertTrue(image.exists())
+
+    def test_save_retries_windows_sharing_failures_and_preserves_previous_on_exhaustion(self):
+        target = self.root / 'atomic.json'
+        fb.save(target, {'old': True})
+        denied = PermissionError('Access denied')
+        denied.winerror = 5
+        real_replace = os.replace
+        with patch.object(fb.os, 'replace') as replace, patch.object(fb.time, 'sleep'):
+            count = 0
+            def flaky(src, dst):
+                nonlocal count
+                count += 1
+                if count < 3:
+                    raise denied
+                return real_replace(src, dst)
+            replace.side_effect = flaky
+            fb.save(target, {'new': True})
+            self.assertEqual(replace.call_count, 3)
+        before = target.read_bytes()
+        with patch.object(fb.os, 'replace', side_effect=denied) as replace, patch.object(fb.time, 'sleep'):
+            with self.assertRaises(PermissionError):
+                fb.save(target, {'lost': True})
+            self.assertEqual(replace.call_count, 6)
+        self.assertEqual(target.read_bytes(), before)
+        self.assertEqual(list(self.root.glob('atomic.json.*.tmp')), [])
+        with patch.object(fb.os, 'replace', side_effect=PermissionError('non-Windows failure')) as replace:
+            with self.assertRaises(PermissionError):
+                fb.save(target, {})
+            self.assertEqual(replace.call_count, 1)
+
+    def test_dead_worker_status_recovers_without_writing_or_mislabeling_live_worker(self):
+        job = fb.create(self.payload)
+        job['state'] = 'waiting_gpu'
+        fb.persist(job)
+        with patch.object(fb.time, 'time', return_value=job['updated_at'] + 60):
+            with fb.idle_job(job['id']):
+                self.assertEqual(fb.status(job['id'])['state'], 'waiting_gpu')
+            with patch.object(fb, 'persist', side_effect=PermissionError('still denied')):
+                self.assertEqual(fb.status(job['id'])['state'], 'error')
+            self.assertEqual(fb.load(job['id'])['state'], 'waiting_gpu')
+        self.assertEqual(fb.status(job['id'])['state'], 'waiting_gpu')
+
+    def test_mode_endpoint_rejects_changes_after_base_generation(self):
+        app = FastAPI()
+        app.include_router(fb.router())
+        client = TestClient(app)
+        job = fb.create(self.payload)
+        path = f'/film-builder/jobs/{job["id"]}/mode'
+        self.assertEqual(client.post(path, json={'start_mode': 'direct'}).status_code, 200)
+        self.assertEqual(fb.load(job['id'])['start_mode'], 'direct')
+        self.assertEqual(client.post(path, json={'start_mode': 'invalid'}).status_code, 409)
+        with fb.idle_job(job['id']):
+            self.assertEqual(client.post(path, json={'start_mode': 'generate'}).status_code, 409)
+        job = fb.load(job['id'])
+        job['scenes'][0]['base'] = 'existing.mp4'
+        fb.persist(job)
+        self.assertEqual(client.post(path, json={'start_mode': 'generate'}).status_code, 409)
 
     def test_reference_upload_generates_all_scenes_and_manual_image_overrides(self):
         app = FastAPI()

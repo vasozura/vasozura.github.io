@@ -1,0 +1,21 @@
+{
+  "job": "7f28aaf851244d80b87cb5e457465892",
+  "scenes": 500,
+  "images_preserved": 50,
+  "isolated_mode_switches": [
+    "generate",
+    "direct",
+    "generate"
+  ],
+  "live_job_sha256": "f4f236bc81669225d9797bcf13f1a58536032421f32f1b43e182c0c154732aab",
+  "live_job_unchanged": true,
+  "gpu_sample": "100%, 5768 MiB",
+  "renders": 0,
+  "installation": {
+    "backup": "D:\\Prog\\MusicToVideo\\Program\\_film_builder_recovery_backup_20261220_044701",
+    "sha256": {
+      "film_builder.py": "0a3b5094e9486d59dd704ff94ddc0d4978ce578792bbee7d29c55fdfcdadc4cf",
+      "film_builder.html": "ea0b524f2dde7d62639ef74272539eaa8e922e37b288c1f48eef38a37ce3a1bd"
+    }
+  }
+}
