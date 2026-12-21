@@ -1,0 +1,1651 @@
+{
+  "date": "2026-12-21",
+  "scope": "Local renders only; nothing uploaded or published",
+  "dependencies": {
+    "python": "3.14",
+    "Pillow": "13.0.0",
+    "numpy": "2.5.5"
+  },
+  "songs": [
+    {
+      "number": 345,
+      "title": "მე ერთი სიტყვაც არ მახსოვს შენი",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი\\karaoke_vocal.mp4",
+          "bytes": 13079268,
+          "sha256": "22788675f98b1f55665df3fa32a857035aa0804c3611841cc966fad1015f9b3b",
+          "duration": 264.0,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი\\thumb_vocal.jpg",
+          "thumbnail_sha256": "acbecc8913eb54958a9d618a971abd3e73d20fe5453765b611bd1c717b756048",
+          "timing_source": "whisper vocal-stem alignment {'words': 164, 'matched': 139, 'whisper_words': 173}",
+          "line_count": 40
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი\\karaoke_minus.mp4",
+          "bytes": 13096076,
+          "sha256": "eaf228fea6b3026cf4fbf83f458333d87e5c41cf2467f833988ada7b431b665f",
+          "duration": 264.0,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მე_ერთი_სიტყვაც_არ_მახსოვს_შენი\\thumb_minus.jpg",
+          "thumbnail_sha256": "60ad02e60a3a9cfc3b53ec7cafa1a003defe3952429f9ee7415681892ad658f7",
+          "timing_source": "whisper vocal-stem alignment {'words': 164, 'matched': 139, 'whisper_words': 173}",
+          "line_count": 40
+        }
+      ],
+      "warnings": [
+        "Timing review: lines shorter than 1s: 22,34"
+      ],
+      "sources": {
+        "folder": "მე_ერთი_სიტყვაც_არ_მახსოვს_შენი",
+        "title": "მე ერთი სიტყვაც არ მახსოვს შენი",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/მე_ერთი_სიტყვაც_არ_მახსოვს_შენი",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\345 - მე ერთი სიტყვაც არ მახსოვს შენი - ლადო ასათიანი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/8e14b1ed45e6972c4c67a4bd57e1917a67c4794bf869e1daf0c9b0e17d55db9c/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/8e14b1ed45e6972c4c67a4bd57e1917a67c4794bf869e1daf0c9b0e17d55db9c/vocals.wav",
+        "bg": "",
+        "duration": 264.0
+      },
+      "timing_lines": [
+        {
+          "text": "ისე გავიდა ეს გაზაფხული...",
+          "start": 14.62,
+          "end": 21.54
+        },
+        {
+          "text": "მე ერთი სიტყვაც არ მახსოვს შენი,",
+          "start": 21.54,
+          "end": 25.62
+        },
+        {
+          "text": "მე ― სიყვარულით ვარ დაზაფრული,",
+          "start": 25.62,
+          "end": 32.08
+        },
+        {
+          "text": "კიდეც რომ გსურდეს, ვეღარ მიშველი.",
+          "start": 35.3,
+          "end": 38.79
+        },
+        {
+          "text": "ისე გავიდა ეს გაზაფხული,",
+          "start": 38.91,
+          "end": 49.47
+        },
+        {
+          "text": "მე ერთი სიტყვაც არ მახსოვს შენი.",
+          "start": 49.47,
+          "end": 52.95
+        },
+        {
+          "text": "რა დაგიშავე, მითხარი ბარემ,",
+          "start": 66.58,
+          "end": 69.32
+        },
+        {
+          "text": "რად ამითრთოლე მგზნებარე გული,",
+          "start": 70.05,
+          "end": 73.19
+        },
+        {
+          "text": "რისთვის მომიკალ, რად გამიმწარე",
+          "start": 73.49,
+          "end": 76.31
+        },
+        {
+          "text": "ეს სიჭაბუკე და გაზაფხული.",
+          "start": 76.9,
+          "end": 79.65
+        },
+        {
+          "text": "მე სიყვარული ამიტანს უცებ,",
+          "start": 80.39,
+          "end": 83.87
+        },
+        {
+          "text": "დაგეძებ, დამსდევს ფიქრთა კრებული,",
+          "start": 83.87,
+          "end": 87.08
+        },
+        {
+          "text": "დავიარ თბილის-ქალაქის ქუჩებს",
+          "start": 87.08,
+          "end": 91.01
+        },
+        {
+          "text": "და დავბრუნდები აცრემლებული.",
+          "start": 91.01,
+          "end": 94.21
+        },
+        {
+          "text": "ვაი, სად გნახო, საით იქნები,",
+          "start": 105.95,
+          "end": 116.43
+        },
+        {
+          "text": "ვიცი ― გარბიხარ და მემალები,",
+          "start": 116.43,
+          "end": 125.71
+        },
+        {
+          "text": "შენ დაგეძებენ ჩემი ფიქრები",
+          "start": 125.71,
+          "end": 134.51
+        },
+        {
+          "text": "და ამღვრეული ჩემი თვალები.",
+          "start": 134.52,
+          "end": 138.49
+        },
+        {
+          "text": "ჩემთვის ერთია, სადაც იქნები,",
+          "start": 138.52,
+          "end": 143.41
+        },
+        {
+          "text": "ჩემს სიყვარულში დაგაჯერებენ,",
+          "start": 143.4,
+          "end": 145.29
+        },
+        {
+          "text": "შემოგხვდებიან ჩემი ფიქრები",
+          "start": 145.29,
+          "end": 147.144
+        },
+        {
+          "text": "და ჩემს მაგივრად გაგაჩერებენ.",
+          "start": 147.144,
+          "end": 147.704
+        },
+        {
+          "text": "შენ შემომხედავ მწყრალი თვალებით,",
+          "start": 147.7,
+          "end": 151.04
+        },
+        {
+          "text": "გაიცქრიალებ და შებრუნდები;",
+          "start": 152.84,
+          "end": 154.69
+        },
+        {
+          "text": "მე ვნებიანი და ნამთვრალევი",
+          "start": 154.69,
+          "end": 158.38
+        },
+        {
+          "text": "გეტყვი: ― აროდეს არ შემძულდები!",
+          "start": 159.17,
+          "end": 162.37
+        },
+        {
+          "text": "ნუ გაფრინდები, ჩემო ოცნებავ,",
+          "start": 162.64,
+          "end": 165.33
+        },
+        {
+          "text": "ნუ გაგიტაცებს თრთოლვა ქალური,",
+          "start": 165.87,
+          "end": 169.03
+        },
+        {
+          "text": "მე შენთვის მინდა ეს საოცრება,",
+          "start": 169.83,
+          "end": 172.42
+        },
+        {
+          "text": "ეს სიჭაბუკე და სიყვარული.",
+          "start": 173.26,
+          "end": 178.1
+        },
+        {
+          "text": "ნუ მათქმევინებ ამ გაზაფხულზე:",
+          "start": 178.1,
+          "end": 184.7
+        },
+        {
+          "text": "― ნეტავი, მიწა მეყაროს გულზე!",
+          "start": 184.87,
+          "end": 195.31
+        },
+        {
+          "text": "ჰოდა, თუ მოხვალ ვარდებით ხელში",
+          "start": 195.31,
+          "end": 198.12
+        },
+        {
+          "text": "(პოეტებს უყვართ ვარდის სურნელი)",
+          "start": 198.12,
+          "end": 198.61
+        },
+        {
+          "text": "ვიმღერებ მუდამ მე, შენი ეშხით",
+          "start": 218.48,
+          "end": 227.81
+        },
+        {
+          "text": "და სიყვარულით განუკურნელი.",
+          "start": 227.81,
+          "end": 231.3
+        },
+        {
+          "text": "დავლევთ სიყვარულს, როგორც ტკბილ ღვინოს,",
+          "start": 231.3,
+          "end": 236.41
+        },
+        {
+          "text": "გეტყვი, რაც დამაქვს გულში ფარული,",
+          "start": 236.41,
+          "end": 238.98
+        },
+        {
+          "text": "მერე წავიდეთ, დავაგვირგვინოთ",
+          "start": 239.53,
+          "end": 241.95
+        },
+        {
+          "text": "ეს სიჭაბუკე და სიყვარული.",
+          "start": 242.43,
+          "end": 246.86
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "title": "გზაში",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\გზაში",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\გზაში\\karaoke_vocal.mp4",
+          "bytes": 9150260,
+          "sha256": "acbe96e59382a0750167147ec8d74a852cf26b4f87faf927409d294d01ef76aa",
+          "duration": 192.8,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\გზაში\\thumb_vocal.jpg",
+          "thumbnail_sha256": "171836c31fe51d35b6812522208c15a1546e1da55ee6c8c576d5179c1b1fb984",
+          "timing_source": "whisper vocal-stem alignment {'words': 83, 'matched': 78, 'whisper_words': 117}",
+          "line_count": 20
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\გზაში\\karaoke_minus.mp4",
+          "bytes": 9153350,
+          "sha256": "cf27e9170d6e545742f0213f9a5fe20fa91e48b7e5c4758664dd8a24a34ea64d",
+          "duration": 192.8,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\გზაში\\thumb_minus.jpg",
+          "thumbnail_sha256": "9b6e9f259e798a55e136c2a52f24a3cc722e58ad87d38ae6c307b3c7d573b88d",
+          "timing_source": "whisper vocal-stem alignment {'words': 83, 'matched': 78, 'whisper_words': 117}",
+          "line_count": 20
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 17"
+      ],
+      "sources": {
+        "folder": "გზაში",
+        "title": "გზაში",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/გზაში",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\346 - გზაში - ლადო ასათიანი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/fafa8a82d89d120df383a19846d19da898aaa0d04884c4df352fc5815a05d085/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/fafa8a82d89d120df383a19846d19da898aaa0d04884c4df352fc5815a05d085/vocals.wav",
+        "bg": "",
+        "duration": 192.8
+      },
+      "timing_lines": [
+        {
+          "text": "სიხარულს გთხოვ, — მწუხარებას მთავაზობ.",
+          "start": 21.14,
+          "end": 25.46
+        },
+        {
+          "text": "ნუთუ ასე დაგატყვევეს ფიქრებმა?",
+          "start": 26.8,
+          "end": 29.87
+        },
+        {
+          "text": "ცოტა კიდევ მოითმინე, ლამაზო,",
+          "start": 29.87,
+          "end": 35.04
+        },
+        {
+          "text": "და ნანატრი მთა-გორებიც იქნება!",
+          "start": 37.14,
+          "end": 41.14
+        },
+        {
+          "text": "ცოტა კიდევ, სალოცავო ხატებავ,",
+          "start": 63.48,
+          "end": 66.38
+        },
+        {
+          "text": "და ლაშქარი სვავების და ყორნების,",
+          "start": 66.38,
+          "end": 68.81
+        },
+        {
+          "text": "ვით ღრუბელი, ისე გაიფანტება",
+          "start": 74.13,
+          "end": 76.45
+        },
+        {
+          "text": "და თბილისის მიწას ვეამბორებით.",
+          "start": 76.45,
+          "end": 79.49
+        },
+        {
+          "text": "ხომ უყურებ, როგორც ხვადი ავაზა,",
+          "start": 81.83,
+          "end": 86.95
+        },
+        {
+          "text": "ორთქლმავალი ისე უტევს უკუნეთს,",
+          "start": 87.64,
+          "end": 90.13
+        },
+        {
+          "text": "ცოტა კიდევ მოითმინე,ლამაზო.",
+          "start": 95.37,
+          "end": 97.51
+        },
+        {
+          "text": "და ვიხილავთ ირმებსა და ბულბულებს.",
+          "start": 98.35,
+          "end": 101.76
+        },
+        {
+          "text": "ცოტა კიდევ — და იელვებს კრწანისი",
+          "start": 104.92,
+          "end": 108.44
+        },
+        {
+          "text": "და მეტეხის ეკლესიის თავანი,",
+          "start": 108.45,
+          "end": 111.32
+        },
+        {
+          "text": "სადაც წმინდა მაცხოვარის ხატის წინ",
+          "start": 111.32,
+          "end": 118.9
+        },
+        {
+          "text": "ფეხშიშველა ლოცულობდა თამარი.",
+          "start": 118.9,
+          "end": 121.91
+        },
+        {
+          "text": "სიხარულს გთხოვ, — მწუხარებას მთავაზობ.",
+          "start": 127.2,
+          "end": 152.5
+        },
+        {
+          "text": "ნუთუ ასე დაგატყვევეს ფიქრებმა?",
+          "start": 153.93,
+          "end": 157.37
+        },
+        {
+          "text": "ცოტა კიდევ მოითმინე, ლამაზო,",
+          "start": 159.0,
+          "end": 162.47
+        },
+        {
+          "text": "და ნანატრი მთა-გორებიც იქნება!",
+          "start": 164.25,
+          "end": 167.48
+        }
+      ]
+    },
+    {
+      "number": 347,
+      "title": "შორიდან",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\შორიდან",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\შორიდან\\karaoke_vocal.mp4",
+          "bytes": 11149883,
+          "sha256": "b07eaaa6b4fc5831dd933c5769ff185e34b74c3f9c00631c9778e221a65cc20f",
+          "duration": 242.4,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\შორიდან\\thumb_vocal.jpg",
+          "thumbnail_sha256": "fa247514666c23f85c16d1a7386dec8612b88a6fed4242807817eb7dca246171",
+          "timing_source": "whisper vocal-stem alignment {'words': 55, 'matched': 26, 'whisper_words': 34}",
+          "line_count": 12
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\შორიდან\\karaoke_minus.mp4",
+          "bytes": 11201150,
+          "sha256": "567f6ac3af8b181e9dd122c65391c04e71f24503ccb119255e8ad98952e95e4e",
+          "duration": 242.4,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\შორიდან\\thumb_minus.jpg",
+          "thumbnail_sha256": "e483a89d54af5b3ecedef1c30ee07691017897035b94673b873a697f216b9527",
+          "timing_source": "whisper vocal-stem alignment {'words': 55, 'matched': 26, 'whisper_words': 34}",
+          "line_count": 12
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 1,3,4,11",
+        "Timing review: lines shorter than 1s: 8"
+      ],
+      "sources": {
+        "folder": "შორიდან",
+        "title": "შორიდან",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/შორიდან",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\347 - შორიდან - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/e53be1eb538e09b938ce5715fbb1e81681d299af881ecce4df0eeb87818e7958/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/e53be1eb538e09b938ce5715fbb1e81681d299af881ecce4df0eeb87818e7958/vocals.wav",
+        "bg": "",
+        "duration": 242.4
+      },
+      "timing_lines": [
+        {
+          "text": "შორიდან შენ ჩემს ღიმილებს ზვერავ,",
+          "start": 22.74,
+          "end": 48.03
+        },
+        {
+          "text": "თუმც ეს ნაძვნარი უღრანი ტყეა,",
+          "start": 48.03,
+          "end": 67.12
+        },
+        {
+          "text": "და ჩემმა ცივმა, სასტიკმა მზერამ",
+          "start": 67.12,
+          "end": 94.91
+        },
+        {
+          "text": "შენ დაგჭრა, როგორც ფოლადის ტყვიამ.",
+          "start": 94.91,
+          "end": 127.782
+        },
+        {
+          "text": "დაჭრილი გული მკერდით მიგქონდა,",
+          "start": 127.782,
+          "end": 130.875
+        },
+        {
+          "text": "იყო ნაღველი ხმალივით მკვეთრი,",
+          "start": 130.875,
+          "end": 133.64
+        },
+        {
+          "text": "და იმ ყვავილებს, ხელში რომ მქონდა,",
+          "start": 133.65,
+          "end": 135.96
+        },
+        {
+          "text": "დაეცა ცრემლი ბროლივით თეთრი.",
+          "start": 135.96,
+          "end": 136.44
+        },
+        {
+          "text": "სულის სიმაღლე რამ დაგიკარგა,",
+          "start": 136.44,
+          "end": 137.6
+        },
+        {
+          "text": "როს გარეგნულად ამგვარად ჰშვენი?",
+          "start": 137.603,
+          "end": 138.97
+        },
+        {
+          "text": "რატომ არა ხარ ისეთი კარგი,",
+          "start": 141.69,
+          "end": 203.95
+        },
+        {
+          "text": "რომ სიყვარული შემეძლოს შენი?",
+          "start": 205.6,
+          "end": 209.28
+        }
+      ]
+    },
+    {
+      "number": 348,
+      "title": "სულს მწუხარება დაეცა ჩრდილად",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად\\karaoke_vocal.mp4",
+          "bytes": 10572237,
+          "sha256": "baab0cca48efb4fd9936a7d74ba4043edc3950e36b185ec3f8b8bf6fb6e53a22",
+          "duration": 234.8,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად\\thumb_vocal.jpg",
+          "thumbnail_sha256": "8e23d8a6880c9c56ccce34e3590d4459377680d27d647e1b76f1dddb3b09d5fe",
+          "timing_source": "whisper vocal-stem alignment {'words': 56, 'matched': 55, 'whisper_words': 128}",
+          "line_count": 12
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად\\karaoke_minus.mp4",
+          "bytes": 10589703,
+          "sha256": "61da824bedb634479dfe346d7bb3c09effbac2328817329263931b03a04772b1",
+          "duration": 234.8,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად\\thumb_minus.jpg",
+          "thumbnail_sha256": "0abc9ade73c257bb7f98126c254976f852ae376779511996b43fcc075e389f56",
+          "timing_source": "whisper vocal-stem alignment {'words': 56, 'matched': 55, 'whisper_words': 128}",
+          "line_count": 12
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 11,12"
+      ],
+      "sources": {
+        "folder": "სულს_მწუხარება_დაეცა_ჩრდილად",
+        "title": "სულს მწუხარება დაეცა ჩრდილად",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/სულს_მწუხარება_დაეცა_ჩრდილად",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/36168ca30c36057e4214a38bff844ccdcede355d1c06f7b8a30525c03f397d85/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/36168ca30c36057e4214a38bff844ccdcede355d1c06f7b8a30525c03f397d85/vocals.wav",
+        "bg": "",
+        "duration": 234.8
+      },
+      "timing_lines": [
+        {
+          "text": "სულს მწუხარება დაეცა ჩრდილად,",
+          "start": 31.07,
+          "end": 33.76
+        },
+        {
+          "text": "თვალებს დანისლულს დარდი დაშვენდა",
+          "start": 35.01,
+          "end": 37.79
+        },
+        {
+          "text": "და თეთრი განცდის თეთრი აჩრდილი,",
+          "start": 39.3,
+          "end": 41.79
+        },
+        {
+          "text": "კვლავ აღარასდროს არ მოვა შენთან.",
+          "start": 42.78,
+          "end": 45.97
+        },
+        {
+          "text": "მისდევ ბილიკებს, გზებს შეამოკლებ,",
+          "start": 47.0,
+          "end": 51.29
+        },
+        {
+          "text": "ასული ვინმე მოგიალერსებს,",
+          "start": 51.29,
+          "end": 53.6
+        },
+        {
+          "text": "ეცდება, მაგრამ მაინც ვერ მოკლავს.",
+          "start": 55.25,
+          "end": 57.58
+        },
+        {
+          "text": "შენში ჩემს სახელს, შენში ჩემს ლექსებს.",
+          "start": 58.04,
+          "end": 61.65
+        },
+        {
+          "text": "დახრი წამწამებს, დაღლილს, ნაღვლიანს",
+          "start": 79.4,
+          "end": 83.82
+        },
+        {
+          "text": "და ჰკითხავ ზეცას: - რა დავაშავე?!",
+          "start": 83.82,
+          "end": 87.24
+        },
+        {
+          "text": "შენ ჩემთვის მოკვდი დიდი ხანია",
+          "start": 87.24,
+          "end": 122.94
+        },
+        {
+          "text": "და მეც მას შემდეგ ვატარებ შავებს.",
+          "start": 126.84,
+          "end": 190.37
+        }
+      ]
+    },
+    {
+      "number": 349,
+      "title": "მოკვდი და ისევ შემიყვარდები",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები\\karaoke_vocal.mp4",
+          "bytes": 13012463,
+          "sha256": "66ccbfcbfbe02e3cb485788f730f844483ee87b122f3f3a95b27be0619b09cf9",
+          "duration": 293.36,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები\\thumb_vocal.jpg",
+          "thumbnail_sha256": "136d5addd26f7884ec44deef909fb84df01d4701ce214272e40d114eb5211584",
+          "timing_source": "whisper vocal-stem alignment {'words': 68, 'matched': 54, 'whisper_words': 89}",
+          "line_count": 16
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები\\karaoke_minus.mp4",
+          "bytes": 12985693,
+          "sha256": "4b8e7272ccadda5a7f8777edc687118ec8f85083403ab8af4255d7e3f1f6baae",
+          "duration": 293.36,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები\\thumb_minus.jpg",
+          "thumbnail_sha256": "ae672d1cecfed2e9795878806252621e9410aa5c754785a8caaad0eeeff287c0",
+          "timing_source": "whisper vocal-stem alignment {'words': 68, 'matched': 54, 'whisper_words': 89}",
+          "line_count": 16
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 4,5,7,8,15,16"
+      ],
+      "sources": {
+        "folder": "მოკვდი_და_ისევ_შემიყვარდები",
+        "title": "მოკვდი და ისევ შემიყვარდები",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/მოკვდი_და_ისევ_შემიყვარდები",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/aa59be2bc4f9e8a82ed595065592c201c5b1775cef1365d0cc97b54ffac7347e/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/aa59be2bc4f9e8a82ed595065592c201c5b1775cef1365d0cc97b54ffac7347e/vocals.wav",
+        "bg": "",
+        "duration": 293.36
+      },
+      "timing_lines": [
+        {
+          "text": "დღე იყო ჩუმი, უღრუბლო, წყნარი,",
+          "start": 14.78,
+          "end": 19.33
+        },
+        {
+          "text": "შენ იდექ ტყეში გარინდულ პოზით,",
+          "start": 19.32,
+          "end": 34.48
+        },
+        {
+          "text": "მე ამ დროს გვერდით გამოგიარე",
+          "start": 34.49,
+          "end": 42.58
+        },
+        {
+          "text": "ხელში წიგნებით, გულთან მიმოზით.",
+          "start": 42.58,
+          "end": 66.38
+        },
+        {
+          "text": "შენ გაფითრება, შეკრთომა, შიში,",
+          "start": 66.38,
+          "end": 92.46
+        },
+        {
+          "text": "ორთავეს გვჭვრეტდა მზე მოციმციმე,",
+          "start": 93.65,
+          "end": 109.17
+        },
+        {
+          "text": "ვიდოდი ობლად ხეების ჩრდილში",
+          "start": 109.17,
+          "end": 159.57
+        },
+        {
+          "text": "და მწუხარება დაგქონდა მძიმე.",
+          "start": 162.4,
+          "end": 182.71
+        },
+        {
+          "text": "ჩანს, შეგყვარდა თალხი ფერები",
+          "start": 185.5,
+          "end": 189.2
+        },
+        {
+          "text": "და მისდევ სადღაც უსახო დარდებს,",
+          "start": 192.53,
+          "end": 196.19
+        },
+        {
+          "text": "გნახავ სულთმობრძავს - მოგეფერები,",
+          "start": 199.15,
+          "end": 202.78
+        },
+        {
+          "text": "მოკვდები? მოვალ, მოგიტან ვარდებს.",
+          "start": 205.94,
+          "end": 209.5
+        },
+        {
+          "text": "დიდი ხანია ჩაქრა ოცნება",
+          "start": 209.51,
+          "end": 220.48
+        },
+        {
+          "text": "და დაიხურა ყველა ფარდები,",
+          "start": 220.47,
+          "end": 227.95
+        },
+        {
+          "text": "მოკვდი და გრძნობა კვლავ გაცოცხლდება,",
+          "start": 227.95,
+          "end": 249.17
+        },
+        {
+          "text": "მოკვდი და ისევ შემიყვარდები.",
+          "start": 252.19,
+          "end": 284.02
+        }
+      ]
+    },
+    {
+      "number": 350,
+      "title": "მგონია მოკვდა ჩემში რაღაცა",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მგონია_მოკვდა_ჩემში_რაღაცა",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მგონია_მოკვდა_ჩემში_რაღაცა\\karaoke_vocal.mp4",
+          "bytes": 11218712,
+          "sha256": "ae86f2da41d3a9c71565bdf9d231c6ed7aae42944589953b3ff303a3987034ae",
+          "duration": 247.44,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მგონია_მოკვდა_ჩემში_რაღაცა\\thumb_vocal.jpg",
+          "thumbnail_sha256": "48bd31118bca7f56bc1677e04b894aacdb1195965b2629b0f01381ad44998f02",
+          "timing_source": "whisper vocal-stem alignment {'words': 41, 'matched': 37, 'whisper_words': 86}",
+          "line_count": 8
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მგონია_მოკვდა_ჩემში_რაღაცა\\karaoke_minus.mp4",
+          "bytes": 11243748,
+          "sha256": "29089f26ae8c3cf1cc9cc2ab100f9ae5aea77c3731374eb17cc723e5a7438b99",
+          "duration": 247.44,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მგონია_მოკვდა_ჩემში_რაღაცა\\thumb_minus.jpg",
+          "thumbnail_sha256": "56c49e3bb1885a6d1362fccde09204a16e44f9155dfb7e7e4b4941c30ed7d7ff",
+          "timing_source": "whisper vocal-stem alignment {'words': 41, 'matched': 37, 'whisper_words': 86}",
+          "line_count": 8
+        }
+      ],
+      "warnings": [],
+      "sources": {
+        "folder": "მგონია_მოკვდა_ჩემში_რაღაცა",
+        "title": "მგონია მოკვდა ჩემში რაღაცა",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/მგონია_მოკვდა_ჩემში_რაღაცა",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\350 - მგონია მოკვდა ჩემში რაღაცა - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/b98120bb707ca61c3be1dea7ddefebd41c082bcb89b3df0ad511bde5aced069a/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/b98120bb707ca61c3be1dea7ddefebd41c082bcb89b3df0ad511bde5aced069a/vocals.wav",
+        "bg": "",
+        "duration": 247.44
+      },
+      "timing_lines": [
+        {
+          "text": "გრძნობას ვერ უძლებს ჩემი ოცნება,",
+          "start": 21.15,
+          "end": 28.22
+        },
+        {
+          "text": "ვერ უძებს ვნებას სურვილი ძველი,",
+          "start": 28.22,
+          "end": 32.15
+        },
+        {
+          "text": "მგონია მოკვდა ჩემში რაღაცა,",
+          "start": 34.53,
+          "end": 38.76
+        },
+        {
+          "text": "მგონია შენ ხარ იმისი მკვლელი...",
+          "start": 41.41,
+          "end": 46.23
+        },
+        {
+          "text": "მინდოდა გეგრძნო ჩემში სხვა რამე",
+          "start": 78.23,
+          "end": 85.21
+        },
+        {
+          "text": "და შენ კი ქალი იგრძენი მხოლოდ,",
+          "start": 85.21,
+          "end": 90.25
+        },
+        {
+          "text": "რა კარგი გრძნობა მოკვდა იმ ღამეს,",
+          "start": 91.87,
+          "end": 96.63
+        },
+        {
+          "text": "რა წარმტაც გრძნობას მოეღო ბოლო.",
+          "start": 97.68,
+          "end": 103.16
+        }
+      ]
+    },
+    {
+      "number": 351,
+      "title": "კამელიის თაიგული",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული\\karaoke_vocal.mp4",
+          "bytes": 11297741,
+          "sha256": "79d3c801dba57cb37f959f6a72ef80a4ffc470087d57f9aeda563680f357a91e",
+          "duration": 239.6,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული\\thumb_vocal.jpg",
+          "thumbnail_sha256": "ae8b36bf83ad22105d447320e1b392c64d6ed5ba48c8e15cc21717a6c795597c",
+          "timing_source": "whisper vocal-stem alignment {'words': 101, 'matched': 59, 'whisper_words': 92}",
+          "line_count": 22
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული\\karaoke_minus.mp4",
+          "bytes": 11281928,
+          "sha256": "bb9b9da0d2cfc9d76e7145f2ac36d997a2f2bb8b2125c47b6b845655c5eb2c98",
+          "duration": 239.6,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული\\thumb_minus.jpg",
+          "thumbnail_sha256": "11a8c4ace9d56d8d430366eefca421972960e7cabc5db2f552633843d52f0df1",
+          "timing_source": "whisper vocal-stem alignment {'words': 101, 'matched': 59, 'whisper_words': 92}",
+          "line_count": 22
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 21",
+        "Timing review: lines shorter than 1s: 5,6,7"
+      ],
+      "sources": {
+        "folder": "კამელიის_თაიგული",
+        "title": "კამელიის თაიგული",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/კამელიის_თაიგული",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/693e22f6be7de3bc5fc36e0393471c689eee8986bf3d284d433c230e15486131/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/693e22f6be7de3bc5fc36e0393471c689eee8986bf3d284d433c230e15486131/vocals.wav",
+        "bg": "",
+        "duration": 239.6
+      },
+      "timing_lines": [
+        {
+          "text": "ერთ მშვენიერ ზამთრის დილას",
+          "start": 18.31,
+          "end": 33.68
+        },
+        {
+          "text": "კამელიის მიძღვენ კონა,",
+          "start": 33.68,
+          "end": 48.53
+        },
+        {
+          "text": "წითელი და თეთრი ვარდი",
+          "start": 48.53,
+          "end": 62.14
+        },
+        {
+          "text": "შეგეხვია, შეგეკონა.",
+          "start": 62.14,
+          "end": 67.84
+        },
+        {
+          "text": "გადმომეცი და მითხარი:",
+          "start": 67.84,
+          "end": 68.21
+        },
+        {
+          "text": "\"ყვავილებით გირიგდები,",
+          "start": 68.2,
+          "end": 68.46
+        },
+        {
+          "text": "იმედი მაქვს, რომ ხსოვნასთან",
+          "start": 68.44,
+          "end": 68.93
+        },
+        {
+          "text": "მეგობრობას შემპირდები\".",
+          "start": 68.92,
+          "end": 70.88
+        },
+        {
+          "text": "შორს წახვედი, ცივ მხარეში,",
+          "start": 72.01,
+          "end": 75.13
+        },
+        {
+          "text": "დამიკოდე ამით გული",
+          "start": 75.48,
+          "end": 77.29
+        },
+        {
+          "text": "და შენს ნაცვლად დამიტოვე",
+          "start": 77.29,
+          "end": 91.75
+        },
+        {
+          "text": "კამელიის თაიგული.",
+          "start": 91.75,
+          "end": 99.78
+        },
+        {
+          "text": "წყალსა ვუსხამ, მაგრამ ვხედავ,",
+          "start": 104.59,
+          "end": 112.67
+        },
+        {
+          "text": "ის ყვავილი სულ მთლად ჭკნება,",
+          "start": 114.59,
+          "end": 121.34
+        },
+        {
+          "text": "ერთი დღეც და ის ფოთლები",
+          "start": 121.34,
+          "end": 124.04
+        },
+        {
+          "text": "ერთიანად დასცვივდება.",
+          "start": 125.83,
+          "end": 132.13
+        },
+        {
+          "text": "მითხარ ჩემო, იქნებ შენშიც,",
+          "start": 134.97,
+          "end": 137.62
+        },
+        {
+          "text": "გაქრა ხსოვნა, ვით ეს ვარდი,",
+          "start": 137.63,
+          "end": 142.22
+        },
+        {
+          "text": "იქნებ ჩქარა დამივიწყე,",
+          "start": 142.22,
+          "end": 148.25
+        },
+        {
+          "text": "როგორც ჩქარა შეგიყვარდი.",
+          "start": 150.06,
+          "end": 155.88
+        },
+        {
+          "text": "წყარო • სრული ტექსტი; წყაროს შენიშვნა; კრებული შედგენილია Aura.ge-ის ავტორის სახელით გამოქვეყნებული სრული ტექსტების მიხედვით. ისტორიული ბეჭდური გამოცემების ყველა ტექსტთან შეჯერება ვერ მოხერხდა. ლექსების სტრიქონებად განლაგება სარედაქციოა.; წყარო • ავტორის ლექსების საძიებო სია",
+          "start": 155.88,
+          "end": 192.283
+        },
+        {
+          "text": "ფაილი: Safo_Mgeladze_1894-1936_22_Poems.docx",
+          "start": 192.34,
+          "end": 193.8
+        }
+      ]
+    },
+    {
+      "number": 352,
+      "title": "დაკეტილ კართან",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან\\karaoke_vocal.mp4",
+          "bytes": 10428817,
+          "sha256": "57a5a6fac38704f122fe15745b5a008e7b70bf0cc67a67172a172f475b7343ad",
+          "duration": 229.36,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან\\thumb_vocal.jpg",
+          "thumbnail_sha256": "e98a967dba04480c1b93795055e2e3be5d48325c93177779a37e2964a714cbbd",
+          "timing_source": "whisper vocal-stem alignment {'words': 50, 'matched': 43, 'whisper_words': 106}",
+          "line_count": 8
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან\\karaoke_minus.mp4",
+          "bytes": 10508202,
+          "sha256": "87cc57d5b38ed185e64ea4b3fb360569719d07c4de2d815451a6278863d415a7",
+          "duration": 229.36,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან\\thumb_minus.jpg",
+          "thumbnail_sha256": "164193587814c3964501a35aa712381bdf6018789a4cbafbda78de49a81c92d7",
+          "timing_source": "whisper vocal-stem alignment {'words': 50, 'matched': 43, 'whisper_words': 106}",
+          "line_count": 8
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 6,7,8"
+      ],
+      "sources": {
+        "folder": "დაკეტილ_კართან",
+        "title": "დაკეტილ კართან",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/დაკეტილ_კართან",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/90574075b5564d43f18beb0cea6fee46a1694f222a630a2cc21c9368799fb7a0/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/90574075b5564d43f18beb0cea6fee46a1694f222a630a2cc21c9368799fb7a0/vocals.wav",
+        "bg": "",
+        "duration": 229.36
+      },
+      "timing_lines": [
+        {
+          "text": "დაგროვდა სიტყვა და ის გულმა ვერ დაიტია,",
+          "start": 6.8,
+          "end": 17.35
+        },
+        {
+          "text": "მოველ მეამბნა, შენ კი კარი დაგიკეტია,",
+          "start": 19.57,
+          "end": 24.05
+        },
+        {
+          "text": "წასულხარ სადღაც, და არც ვიცი გეძებო სადა!",
+          "start": 26.21,
+          "end": 31.56
+        },
+        {
+          "text": "იყო სიტყვების თითქმის მთელი კორიანტელი,",
+          "start": 31.56,
+          "end": 40.62
+        },
+        {
+          "text": "იყო ოცნება, ცისკარივით სუფთა, ნათელი...",
+          "start": 42.45,
+          "end": 54.77
+        },
+        {
+          "text": "დღეს კი ყველაფერს სათითაოდ დაეშვა ფარდა,",
+          "start": 56.93,
+          "end": 143.59
+        },
+        {
+          "text": "სადა ხარ, სადა და საუბრობ ვაჟთან თუ ქალთან,",
+          "start": 150.41,
+          "end": 189.03
+        },
+        {
+          "text": "მე ისევ ვდგევარ მოწყენილი დაკეტილ კართან.",
+          "start": 189.03,
+          "end": 214.44
+        }
+      ]
+    },
+    {
+      "number": 353,
+      "title": "აღარ შორდება ჩემს გულს ნაღველი",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი\\karaoke_vocal.mp4",
+          "bytes": 12338757,
+          "sha256": "c99fd80455aa66cd46172cd011312c5906a46a7b882d6086ede286793aac8613",
+          "duration": 269.88,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი\\thumb_vocal.jpg",
+          "thumbnail_sha256": "7e923baf7889408c7c828d93f531a75a47a2bcbe3d3b409c0a41bbe3e0231822",
+          "timing_source": "whisper vocal-stem alignment {'words': 85, 'matched': 56, 'whisper_words': 84}",
+          "line_count": 18
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი\\karaoke_minus.mp4",
+          "bytes": 12259865,
+          "sha256": "634913f983dcf4497ea2d7edb1c7e8a9afb08a69db3feed08eef98b6b6a6a6f3",
+          "duration": 269.88,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი\\thumb_minus.jpg",
+          "thumbnail_sha256": "391e1dac0a1d70b9b25acda9522cf6bed61852ac767a14829d90ad356bf1d12a",
+          "timing_source": "whisper vocal-stem alignment {'words': 85, 'matched': 56, 'whisper_words': 84}",
+          "line_count": 18
+        }
+      ],
+      "warnings": [
+        "Timing review: lines longer than 20s: 13,15,16"
+      ],
+      "sources": {
+        "folder": "აღარ_შორდება_ჩემს_გულს_ნაღველი",
+        "title": "აღარ შორდება ჩემს გულს ნაღველი",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/აღარ_შორდება_ჩემს_გულს_ნაღველი",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/1e74256cccf8dc9afb9416cf6992972681dc5290829f05523512b4b78fe749ed/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/1e74256cccf8dc9afb9416cf6992972681dc5290829f05523512b4b78fe749ed/vocals.wav",
+        "bg": "",
+        "duration": 269.88
+      },
+      "timing_lines": [
+        {
+          "text": "აღარ შორდება ჩემს გულს ნაღველი,",
+          "start": 23.4,
+          "end": 27.56
+        },
+        {
+          "text": "ვიღლები ფიქრით, დარდით ვიღლები,",
+          "start": 30.87,
+          "end": 34.69
+        },
+        {
+          "text": "სადა ხარ, სადა, ხმას არ იღებ და",
+          "start": 36.71,
+          "end": 40.27
+        },
+        {
+          "text": "სად დაიკარგე, გავიდა წლები.",
+          "start": 40.33,
+          "end": 49.99
+        },
+        {
+          "text": "იმ დროს დამტოვე, იმ დროს წახვედი,",
+          "start": 49.99,
+          "end": 55.53
+        },
+        {
+          "text": "რომ ვეშვებოდი ცხოვრების ზღვაში,",
+          "start": 55.63,
+          "end": 61.88
+        },
+        {
+          "text": "ჩემს უკეთესი აბა ვინ ჰპოვე",
+          "start": 63.48,
+          "end": 73.4
+        },
+        {
+          "text": "მაგ შენს უფერულ მარტოობაში?",
+          "start": 73.4,
+          "end": 85.41
+        },
+        {
+          "text": "ღირსი არა ხარ, არა ხარ ღირსი,",
+          "start": 85.41,
+          "end": 91.16
+        },
+        {
+          "text": "აგრე მიყვარდე სულით ლაჩარი,",
+          "start": 91.16,
+          "end": 97.03
+        },
+        {
+          "text": "გულს ვეკითხები: \"რა მოგწონს მისი?",
+          "start": 97.03,
+          "end": 102.75
+        },
+        {
+          "text": "ხომ იცი, ხომ გრძნობ იგი რაც არი?\"",
+          "start": 102.75,
+          "end": 107.8
+        },
+        {
+          "text": "ჰო, ვიცი, მაგრამ მაინც მიყვარხარ",
+          "start": 107.8,
+          "end": 128.93
+        },
+        {
+          "text": "სამარადისოდ, არა დროებით,",
+          "start": 130.9,
+          "end": 136.38
+        },
+        {
+          "text": "რაც მინდა იყო, შენ ის არა ხარ",
+          "start": 143.489,
+          "end": 173.36
+        },
+        {
+          "text": "და მეც მოვკვდები განმარტოებით.",
+          "start": 173.36,
+          "end": 229.7
+        },
+        {
+          "text": "წყარო • სრული ტექსტი",
+          "start": 229.7,
+          "end": 244.55
+        },
+        {
+          "text": "ფაილი: Safo_Mgeladze_1894-1936_22_Poems.docx",
+          "start": 244.55,
+          "end": 252.81
+        }
+      ]
+    },
+    {
+      "number": 354,
+      "title": "ქარო",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ქარო",
+      "files": [
+        {
+          "kind": "vocal",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ქარო\\karaoke_vocal.mp4",
+          "bytes": 10251484,
+          "sha256": "be7990ae7b064dcd8fef43bac98433702d7a3a9e84f20be7c8b6c948f5817ca9",
+          "duration": 212.44,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ქარო\\thumb_vocal.jpg",
+          "thumbnail_sha256": "a8cd3257a2aeed2fde4981e5577c8faab9f5e41deff13264cc4fe08b4334aea7",
+          "timing_source": "whisper vocal-stem alignment {'words': 133, 'matched': 99, 'whisper_words': 123}",
+          "line_count": 56
+        },
+        {
+          "kind": "minus",
+          "video": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ქარო\\karaoke_minus.mp4",
+          "bytes": 10336002,
+          "sha256": "106bd8c77ed8d678e317517843a098d7b6e45d5e1e71640ff220f331b84c6e2e",
+          "duration": 212.44,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "full_decode": "pass",
+          "thumbnail": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ქარო\\thumb_minus.jpg",
+          "thumbnail_sha256": "e87a5c5af75f20078608ed1ec2e0ffa839e0b592997a91836c2a537e856aaf42",
+          "timing_source": "whisper vocal-stem alignment {'words': 133, 'matched': 99, 'whisper_words': 123}",
+          "line_count": 56
+        }
+      ],
+      "warnings": [
+        "Timing review: lines shorter than 1s: 21,28,29,30,31,32,33,34"
+      ],
+      "sources": {
+        "folder": "ქარო",
+        "title": "ქარო",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/ქარო",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\354 - ქარო - ლადო ასათიანი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/376272e380cfab5c92296be0fa6dca863d4256a4c147ebea82546ef210be3a3a/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/376272e380cfab5c92296be0fa6dca863d4256a4c147ebea82546ef210be3a3a/vocals.wav",
+        "bg": "",
+        "duration": 212.44
+      },
+      "timing_lines": [
+        {
+          "text": "ქარო იზუზუნე...",
+          "start": 0.84,
+          "end": 6.29
+        },
+        {
+          "text": "ქარო იგრიალე..",
+          "start": 6.29,
+          "end": 11.54
+        },
+        {
+          "text": "ქარო დამანახე ფოთლების შრიალი",
+          "start": 11.54,
+          "end": 21.17
+        },
+        {
+          "text": "იგი შორს წასულა,",
+          "start": 21.65,
+          "end": 23.22
+        },
+        {
+          "text": "იგი იგვიანებს,",
+          "start": 24.27,
+          "end": 25.8
+        },
+        {
+          "text": "იგი გვიან მოვა,",
+          "start": 26.91,
+          "end": 28.25
+        },
+        {
+          "text": "საღამოს და მაშინ...",
+          "start": 29.24,
+          "end": 30.88
+        },
+        {
+          "text": "ნისლო აიშალე,",
+          "start": 32.43,
+          "end": 33.82
+        },
+        {
+          "text": "ზღვაზე იქრიალე,",
+          "start": 33.82,
+          "end": 35.46
+        },
+        {
+          "text": "ფრთები გაიშალე,",
+          "start": 35.46,
+          "end": 37.05
+        },
+        {
+          "text": "სახე გაიმშრალე,",
+          "start": 37.06,
+          "end": 38.9
+        },
+        {
+          "text": "გულის საბუდარი",
+          "start": 38.9,
+          "end": 41.15
+        },
+        {
+          "text": "დამიფიქრიანე.",
+          "start": 48.88,
+          "end": 53.07
+        },
+        {
+          "text": "ქარო გამიტაცე,",
+          "start": 53.59,
+          "end": 55.14
+        },
+        {
+          "text": "არ მინდა მიწაზე",
+          "start": 55.14,
+          "end": 56.89
+        },
+        {
+          "text": "ქარო წამიყვანე",
+          "start": 56.89,
+          "end": 58.52
+        },
+        {
+          "text": "აშარ ნისლიანად.",
+          "start": 58.52,
+          "end": 59.77
+        },
+        {
+          "text": "ქარო თუ გიყვარდე",
+          "start": 62.83,
+          "end": 64.84
+        },
+        {
+          "text": "მასთან მიმიყვანე,",
+          "start": 64.84,
+          "end": 66.94
+        },
+        {
+          "text": "ვინც გულის პერანგი",
+          "start": 66.94,
+          "end": 69.59
+        },
+        {
+          "text": "დამისისხლიანა.",
+          "start": 70.86,
+          "end": 71.78
+        },
+        {
+          "text": "გაფრინდი და მალე",
+          "start": 90.26,
+          "end": 94.79
+        },
+        {
+          "text": "ხელები დამალე,",
+          "start": 94.8,
+          "end": 98.81
+        },
+        {
+          "text": "უცხო კარნავალთან",
+          "start": 98.81,
+          "end": 104.68
+        },
+        {
+          "text": "არა ხარ ნავალი,",
+          "start": 104.68,
+          "end": 109.57
+        },
+        {
+          "text": "მთვარისკენ მიმავალ",
+          "start": 109.57,
+          "end": 116.02
+        },
+        {
+          "text": "ბილიკებს რა მოშლის,",
+          "start": 116.02,
+          "end": 119.8
+        },
+        {
+          "text": "თეთრ ქულებს ჩამოშლის",
+          "start": 119.8,
+          "end": 120.17
+        },
+        {
+          "text": "ღრუბლის ქარავანი",
+          "start": 120.16,
+          "end": 120.42
+        },
+        {
+          "text": "და შენც ,",
+          "start": 120.4,
+          "end": 120.64
+        },
+        {
+          "text": "მეგობარო ,",
+          "start": 120.64,
+          "end": 120.78
+        },
+        {
+          "text": "უნდა მოგებარო",
+          "start": 120.76,
+          "end": 121.02
+        },
+        {
+          "text": "ახელებს მნახველებს",
+          "start": 121.0,
+          "end": 121.25
+        },
+        {
+          "text": "ლექსის აგონია,",
+          "start": 121.24,
+          "end": 121.84
+        },
+        {
+          "text": "ო,სხვა სიხარული,",
+          "start": 121.84,
+          "end": 123.47
+        },
+        {
+          "text": "ო...სხვა აღმაფრენა",
+          "start": 123.93,
+          "end": 125.209
+        },
+        {
+          "text": "ლექსის სიყვარულთან",
+          "start": 125.209,
+          "end": 127.274
+        },
+        {
+          "text": "გამონაგონია.",
+          "start": 127.274,
+          "end": 128.578
+        },
+        {
+          "text": "ე...საით მიდიხარ?",
+          "start": 128.578,
+          "end": 134.66
+        },
+        {
+          "text": "თუ ღრუბლის ბინდი ხარ,",
+          "start": 134.66,
+          "end": 136.68
+        },
+        {
+          "text": "ვარამის ხიდი ხარ,",
+          "start": 136.69,
+          "end": 138.63
+        },
+        {
+          "text": "არარად მინდიხარ,",
+          "start": 138.63,
+          "end": 140.1
+        },
+        {
+          "text": "რატომ მიმატოვე?",
+          "start": 140.1,
+          "end": 141.51
+        },
+        {
+          "text": "მომკლავს სიმარტოვე,",
+          "start": 141.51,
+          "end": 143.42
+        },
+        {
+          "text": "რატომ მიმატოვე",
+          "start": 143.43,
+          "end": 144.76
+        },
+        {
+          "text": "ღრუბლის გავა-ტანო?",
+          "start": 144.77,
+          "end": 146.41
+        },
+        {
+          "text": "ზეცის სიფართოვე",
+          "start": 147.32,
+          "end": 149.62
+        },
+        {
+          "text": "და მის ქვეშ მარტო მე...",
+          "start": 149.62,
+          "end": 152.99
+        },
+        {
+          "text": "ახლა სიმღერები ვისღა გავატანო.",
+          "start": 152.99,
+          "end": 158.09
+        },
+        {
+          "text": "ქარო იზუზუნე,",
+          "start": 159.06,
+          "end": 174.2
+        },
+        {
+          "text": "ქარო იგრიალე,",
+          "start": 174.2,
+          "end": 176.47
+        },
+        {
+          "text": "ქარო დამანახე ფოთლების თამაში.",
+          "start": 176.47,
+          "end": 186.39
+        },
+        {
+          "text": "იგი შორს წასულა,",
+          "start": 188.26,
+          "end": 189.92
+        },
+        {
+          "text": "იგი იგვიანებს,",
+          "start": 190.31,
+          "end": 192.19
+        },
+        {
+          "text": "იგი გვიან მოვა",
+          "start": 192.19,
+          "end": 194.45
+        },
+        {
+          "text": "საღამოს და მაშინ...",
+          "start": 194.45,
+          "end": 200.25
+        }
+      ]
+    }
+  ]
+}
