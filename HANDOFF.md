@@ -648,3 +648,10 @@ Continued only the first eligible Codex task in the clean D:/Prog/_codex/site cl
 Song 348 was rendered directly with its exact archive stems after finding an unrelated cache with identical duration; corrected sources.json and preserved the failed receipt/temporary output in its _failed_20261221 folder. Song 347 has a serious timing problem (26/55 matched words); the 136-second frame renders Georgian text correctly, but synchronization needs correction. Per-song paths, all heuristic timing flags and rerun caveats: docs/KARAOKE_NEW10_2026-12-21.md; full hashes/timing/source receipt: docs/karaoke-new10-2026-12-21.json. Marked the render-and-check task done with the issues explicitly reported. Next for Claude: review timing, especially 347, and retain the exact stem mapping for 348 on any rerender.
 
 Repository changes are documentation/evidence only, so pnpm typecheck/test/build were not rerun. No second task, production database writes, release metadata changes, protected portfolio/covers edits, OneDrive access, uploads or publication. Commits use [skip ci]; checkpoint push succeeded.
+
+
+## Codex scheduled dependency check (2026-12-21 09:57 +04:00)
+
+Synced only the clean D:/Prog/_codex/site clone with pull --ff-only and pre-edit pull --rebase after authorized Git metadata access. Continued the first eligible Codex task, Film Builder Z-Image identity support. Read-only recheck found only Georgian-dress Z-Image LoRAs; project 500 has null faces, no job/scene identity or LoRA keys, 500 scenes / 50 images, state error. GPU sample: 100% / 6645 MiB. Task stays [~], blocked on a trained character identity asset and its character/scene mapping. Next for Claude/owner: supply that dependency; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
+
+Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, application/job/media edits, process restart, production changes, protected portfolio/covers edits, OneDrive access, uploads or publication. No second task started. Commit uses [skip ci].
