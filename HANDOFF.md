@@ -710,3 +710,10 @@ Added two result lines under this task only. Documentation-only; pnpm typecheck/
 Synced the clean D:/Prog/_codex/site clone with pull --ff-only and pre-edit pull --rebase. Continued only the first eligible Codex task, Film Builder Z-Image identity support. Read-only recheck: only Georgian-dress Z-Image LoRAs; project 500 has null faces, no job/scene identity or LoRA keys, 500 scenes / 50 images, state error. GPU 100% / 6408 MiB. Task remains [~], blocked on a trained character identity asset and its character/scene mapping. Next for Claude/owner: supply that dependency; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
 
 Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, application/job/media edits, production changes, protected portfolio/covers edits, OneDrive access, uploads or publication. No second task started. Commit uses [skip ci].
+
+
+## Codex scheduled dependency check (2026-12-22 15:12 +04:00)
+
+Synced the clean D:/Prog/_codex/site clone with pull --ff-only and pre-edit pull --rebase after authorized Git metadata access. Continued only the first eligible Codex task, Film Builder Z-Image identity support. Read-only recheck found only Georgian-dress Z-Image LoRAs; project 500 has null faces, no job/scene identity, LoRA or character keys, 500 scenes / 50 images, state error. GPU sample: 100% / 5928 MiB. Task remains [~], blocked on a trained character identity asset and its character/scene mapping. Next for Claude/owner: supply that dependency; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
+
+Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, application/job/media edits, production changes, protected portfolio/covers edits, OneDrive access, uploads or publication. No second task started. Commit uses [skip ci].
