@@ -1,0 +1,56 @@
+name: Audio migration (Supabase to GitHub release)
+
+# One-off copy of the site's song MP3s out of Supabase Storage, which is over
+# its free-plan quota, into a GitHub release. Read-only on Supabase: it lists
+# published songs and downloads their audio; it deletes and changes nothing there.
+
+on:
+  push:
+    branches: [audio-migration]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    env:
+      SB_URL: ${{ vars.VITE_SUPABASE_URL }}
+      SB_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      TAG: audio-v1
+    steps:
+      - name: List published songs with audio
+        run: |
+          curl -sSf "$SB_URL/rest/v1/songs?select=slug,audio_url&audio_url=not.is.null&order=slug&limit=1000" \
+            -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -o songs.json
+          echo "songs with audio: $(jq length songs.json)"
+
+      - name: Download MP3s from Supabase Storage
+        run: |
+          mkdir -p mp3
+          : > failed.txt
+          jq -r '.[] | [.slug, .audio_url] | @tsv' songs.json | while IFS=$'\t' read -r slug url; do
+            path="${url#*/object/public/audio/}"
+            if ! curl -sSf --retry 3 "$SB_URL/storage/v1/object/authenticated/audio/$path" \
+                 -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -o "mp3/$slug.mp3"; then
+              echo "$slug" >> failed.txt; rm -f "mp3/$slug.mp3"
+            fi
+          done
+          echo "downloaded: $(ls mp3 | wc -l), failed: $(wc -l < failed.txt)"
+          du -sh mp3
+          (cd mp3 && for f in *.mp3; do printf '%s\t%s\t%s\n' "$f" "$(stat -c %s "$f")" "$(sha256sum "$f" | cut -c1-64)"; done) > manifest.tsv
+
+      - name: Upload to release
+        run: |
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target main --prerelease \
+              --title "Site audio (MP3)" --notes "Song MP3 files played on zuraalexandria.com."
+          gh release upload "$TAG" -R "$GITHUB_REPOSITORY" --clobber mp3/*.mp3 manifest.tsv failed.txt
+          {
+            echo "### Audio migration"
+            echo "- songs listed: $(jq length songs.json)"
+            echo "- uploaded MP3s: $(ls mp3 | wc -l)"
+            echo "- failed: $(wc -l < failed.txt)"
+          } >> "$GITHUB_STEP_SUMMARY"
