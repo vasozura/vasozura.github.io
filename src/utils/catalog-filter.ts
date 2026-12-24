@@ -1,4 +1,5 @@
 import type { Song, SongFilters } from "../types/song";
+import { genreFor } from "../data/portfolio";
 
 function normalize(value: string | null | undefined): string {
   return value?.trim().toLocaleLowerCase() ?? "";
@@ -20,8 +21,9 @@ export function filterSongs(songs: Song[], filters: SongFilters): Song[] {
     if (filters.resource === "musicxml" && !song.musicXmlUrl) return false;
     if (filters.resource === "score" && !song.scorePdfUrl) return false;
     if (filters.resource === "lyrics" && !song.lyrics?.ka && !song.lyrics?.en) return false;
+    if (filters.genre && genreFor(song.slug) !== filters.genre) return false;
     return true;
   });
 }
 
-export const emptySongFilters: SongFilters = { query: "", language: "", lyricist: "", composer: "", difficulty: "", resource: "" };
+export const emptySongFilters: SongFilters = { query: "", language: "", lyricist: "", composer: "", difficulty: "", resource: "", genre: "" };

@@ -3586,3 +3586,59 @@ img {
 @media (max-width: 760px) {
   .poetry-teaser.has-image { grid-template-columns: 1fr; }
 }
+
+/* Genre buttons and headings (owner's catalog genres S01–S08). Full width of the section. */
+.genre-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+.genre-chip {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 4%);
+  color: var(--paper);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.genre-chip b {
+  min-width: 2ch;
+  color: #a5a5a5;
+  font-weight: 600;
+  text-align: right;
+}
+
+.genre-chip:hover { border-color: rgb(255 255 255 / 34%); }
+
+.genre-chip[aria-pressed="true"] {
+  border-color: var(--acid);
+  background: var(--acid);
+  color: #0d0f12;
+}
+
+.genre-chip[aria-pressed="true"] b { color: #0d0f12; }
+
+.genre-heading {
+  grid-column: 1 / -1;
+  margin: 26px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgb(255 255 255 / 12%);
+  color: #d8d2c7;
+  font-size: clamp(18px, 2vw, 24px);
+  letter-spacing: .02em;
+}
+
+.genre-heading:first-child { margin-top: 0; }

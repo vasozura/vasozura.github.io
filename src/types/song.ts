@@ -51,6 +51,8 @@ export interface SongFilters {
   composer: string;
   difficulty: string;
   resource: "" | "audio" | "midi" | "musicxml" | "score" | "lyrics";
+  /** Genre code (S01–S08), or "" for all genres. */
+  genre?: string;
 }
 
 export interface SongFileRecord {
