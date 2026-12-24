@@ -717,3 +717,13 @@ Added two result lines under this task only. Documentation-only; pnpm typecheck/
 Synced the clean D:/Prog/_codex/site clone with pull --ff-only and pre-edit pull --rebase after authorized Git metadata access. Continued only the first eligible Codex task, Film Builder Z-Image identity support. Read-only recheck found only Georgian-dress Z-Image LoRAs; project 500 has null faces, no job/scene identity, LoRA or character keys, 500 scenes / 50 images, state error. GPU sample: 100% / 5928 MiB. Task remains [~], blocked on a trained character identity asset and its character/scene mapping. Next for Claude/owner: supply that dependency; single-load batching and non-overwriting timing acceptance remain outstanding. Code checkpoint remains 83ff3fc.
 
 Added two result lines under this task only. Documentation-only; pnpm typecheck/test/build were not rerun because no code changed. No inference, application/job/media edits, production changes, protected portfolio/covers edits, OneDrive access, uploads or publication. No second task started. Commit uses [skip ci].
+
+
+## Claude: site genres (2026-12-24)
+
+Owner asked (2026-12-24) to sort the site's songs by genre like his local catalog, approved the plan, and asked Claude (not Codex, which is off) to do it, including the `src/` changes. Branch `site-genres`, PR waits for his yes before merge.
+
+- Genres are the owner's S01–S08 codes (`src/data/genres.ts`). Data: `public/data/portfolio.json` → `genres` (published slug → code), 172 of the 189 visible songs. Source: `D:\ComposerArchive\06_CATALOG\suno_catalog_2026-12-06.json` (`scat`, the original's category), matched by Suno ID (102), then by Georgian title (70, 12 checked by hand).
+- 17 visible songs are not in that catalog and show under „სხვა“ (Other) until the owner names their genre.
+- Music section: full-width genre buttons with counts; All = grouped by genre in S01–S08 order, newest first inside each; one genre = only its songs. Card facts and the song page show the genre.
+- No database change. Next: add a genre for each new song to `genres` when it is published (Claude, with the portfolio update).
