@@ -3,6 +3,8 @@
 // know: when each song was written (newest first) and which published rows are
 // duplicate takes of a song that is already listed.
 
+import { genreCodes, genreRank } from "./genres";
+
 export interface PortfolioVideo {
   id: string;
   title: string;
@@ -41,11 +43,13 @@ export interface Portfolio {
   /** Published slug -> cover art hosted with the site (/covers/<slug>.webp). */
   artwork: Record<string, string>;
   youtube?: PortfolioYouTube[];
+  /** Published slug -> genre code (S01–S08) from the owner's local catalog. */
+  genres?: Record<string, string>;
 }
 
 export const portfolioDataUrl = "/data/portfolio.json";
 
-const emptyPortfolio: Portfolio = { generated: "", featured: null, order: {}, hidden: [], videos: [], spotify: {}, apple: {}, covers: {}, artwork: {} };
+const emptyPortfolio: Portfolio = { generated: "", featured: null, order: {}, hidden: [], videos: [], spotify: {}, apple: {}, covers: {}, artwork: {}, genres: {} };
 
 const youtubeIdPattern = /^[A-Za-z0-9_-]{11}$/;
 
@@ -110,8 +114,14 @@ export function parsePortfolio(value: unknown): Portfolio {
       return [{ id: video.id, title: video.title, kind, published: typeof video.published === "string" ? video.published : null, views: typeof video.views === "number" ? video.views : 0, channel: typeof video.channel === "string" ? video.channel : "" }];
     })
     : [];
+  const genreMap: Record<string, string> = {};
+  if (raw.genres && typeof raw.genres === "object") {
+    for (const [slug, code] of Object.entries(raw.genres as Record<string, unknown>)) {
+      if (typeof code === "string" && genreCodes.has(code)) genreMap[slug] = code;
+    }
+  }
   const featured = typeof raw.featured === "string" && youtubeIdPattern.test(raw.featured) ? raw.featured : null;
-  return { generated: typeof raw.generated === "string" ? raw.generated : "", featured, order, hidden, videos, spotify, apple, covers, artwork, youtube };
+  return { generated: typeof raw.generated === "string" ? raw.generated : "", featured, order, hidden, videos, spotify, apple, covers, artwork, youtube, genres: genreMap };
 }
 
 let cached: Promise<Portfolio> | null = null;
@@ -158,6 +168,37 @@ export function clipFor(slug: string, title: string | null | undefined): { id: s
 /** Spotify release for a published song, once the portfolio data has loaded. */
 export function spotifyUrlFor(slug: string): string | null {
   return loaded.spotify[slug] ?? null;
+}
+
+/** Genre code (S01–S08) of a published song, once the portfolio data has loaded. */
+export function genreFor(slug: string): string | null {
+  return loaded.genres?.[slug] ?? null;
+}
+
+/** Published, visible slugs per genre code, for the catalog's genre buttons. */
+export function genreCounts(portfolio: Portfolio, visibleSlugs?: Iterable<string>): Record<string, number> {
+  const hidden = new Set(portfolio.hidden);
+  const counts: Record<string, number> = {};
+  const slugs = visibleSlugs ? [...visibleSlugs] : Object.keys(portfolio.genres ?? {});
+  for (const slug of slugs) {
+    if (hidden.has(slug)) continue;
+    const code = portfolio.genres?.[slug];
+    if (code) counts[code] = (counts[code] ?? 0) + 1;
+  }
+  return counts;
+}
+
+/** Genre counts from the portfolio data that has loaded. */
+export function loadedGenreCounts(): Record<string, number> {
+  return genreCounts(loaded);
+}
+
+/** Stable sort into the owner's genre order, keeping each genre newest first. */
+export function groupByGenre<T extends { slug: string }>(rows: T[], portfolio: Portfolio): T[] {
+  return rows
+    .map((row, index) => ({ row, index, rank: genreRank(portfolio.genres?.[row.slug]) }))
+    .sort((a, b) => a.rank - b.rank || a.index - b.index)
+    .map(({ row }) => row);
 }
 
 /** Apple Music release for a published song, once the portfolio data has loaded. */

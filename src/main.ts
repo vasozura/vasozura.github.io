@@ -5,7 +5,7 @@ import { renderHome } from "./components/home";
 import { bindVideos } from "./components/videos";
 import { loadPortfolio, type Portfolio } from "./data/portfolio";
 import { renderPlayerShell } from "./components/player-shell";
-import { renderSongCard } from "./components/song-card";
+import { renderSongList } from "./components/catalog";
 import { renderSongDetail, renderSongNotFound } from "./components/song-detail";
 import { loadSongs } from "./data/load-songs";
 import { getInitialLanguage, storeLanguage, type Language } from "./i18n";
@@ -148,6 +148,7 @@ function readCatalogFilters(): SongFilters {
     composer: document.querySelector<HTMLInputElement>("#catalog-composer")?.value ?? "",
     difficulty: document.querySelector<HTMLSelectElement>("#catalog-difficulty")?.value ?? "",
     resource: (document.querySelector<HTMLSelectElement>("#catalog-resource")?.value ?? "") as SongFilters["resource"],
+    genre: document.querySelector<HTMLButtonElement>(".genre-chip[aria-pressed='true']")?.dataset.genre ?? "",
   };
 }
 
@@ -162,7 +163,8 @@ function bindCatalogFilters(): void {
   let hasMore = false;
   const paint = (entries: Song[], total = entries.length): void => {
     visibleSongs = entries;
-    list.innerHTML = entries.map((song, index) => renderSongCard(song, index, language)).join("");
+    const grouped = !readCatalogFilters().genre && document.querySelector(".genre-bar") !== null;
+    list.innerHTML = renderSongList(entries, language, grouped);
     count.textContent = `${language === "ka" ? "ნაპოვნია" : "Showing"} ${entries.length} / ${total}`;
     if (!entries.length) list.innerHTML = `<p class="catalog-empty">${language === "ka" ? "ამ ფილტრებით ჩანაწერი ვერ მოიძებნა." : "No releases match these filters."}</p>`;
     more.hidden = !hasMore;
@@ -209,7 +211,10 @@ function bindCatalogFilters(): void {
   form.addEventListener("submit", (event) => event.preventDefault());
   form.addEventListener("input", debounce);
   form.addEventListener("change", () => { void requestPage(false); });
-  form.addEventListener("reset", () => window.setTimeout(() => { void requestPage(false); }, 0));
+  const chips = [...document.querySelectorAll<HTMLButtonElement>(".genre-chip")];
+  const pressGenre = (code: string): void => { for (const chip of chips) chip.setAttribute("aria-pressed", chip.dataset.genre === code ? "true" : "false"); };
+  for (const chip of chips) chip.addEventListener("click", () => { pressGenre(chip.dataset.genre ?? ""); void requestPage(false); });
+  form.addEventListener("reset", () => { pressGenre(""); window.setTimeout(() => { void requestPage(false); }, 0); });
   more.addEventListener("click", () => { void requestPage(true); });
   void requestPage(false);
 }

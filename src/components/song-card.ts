@@ -1,6 +1,7 @@
 import { localize, type Language } from "../i18n";
 import type { Song } from "../types/song";
-import { appleMusicUrlFor, releaseCoverFor, spotifyUrlFor } from "../data/portfolio";
+import { appleMusicUrlFor, genreFor, releaseCoverFor, spotifyUrlFor } from "../data/portfolio";
+import { genreByCode } from "../data/genres";
 import { escapeHtml } from "../utils/escape-html";
 import { songPath } from "../router";
 
@@ -23,7 +24,8 @@ export function renderSongCard(song: Song, index: number, language: Language): s
   const duration = song.durationSeconds
     ? `${Math.floor(song.durationSeconds / 60)}:${String(Math.round(song.durationSeconds % 60)).padStart(2, "0")}`
     : null;
-  const facts = [song.language, duration, song.musicalKey, song.bpm ? `${song.bpm} BPM` : null].filter(Boolean);
+  const genre = genreByCode(genreFor(song.slug));
+  const facts = [genre?.[language], song.language, duration, song.musicalKey, song.bpm ? `${song.bpm} BPM` : null].filter(Boolean);
   const resources = [song.audioUrl && "MP3", song.midiUrl && "MIDI", song.musicXmlUrl && "XML", song.scorePdfUrl && "PDF"].filter(Boolean);
   const lyricsResource = song.lyrics ? `<a class="resource-text-link" href="${escapeHtml(songPath(song.slug))}" aria-label="${language === "ka" ? `${title} — ტექსტის გახსნა` : `Open lyrics for ${title}`}">TXT</a>` : "";
 

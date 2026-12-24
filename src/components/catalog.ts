@@ -4,6 +4,43 @@ import { renderSongCard } from "./song-card";
 import { escapeHtml } from "../utils/escape-html";
 
 import { youtubeChannelUrl as channelUrl } from "./links";
+import { genres } from "../data/genres";
+import { genreFor, loadedGenreCounts } from "../data/portfolio";
+import { genreByCode } from "../data/genres";
+
+/**
+ * Song cards with a heading wherever the genre changes. With one genre selected
+ * the heading is left out, because the pressed button already names it.
+ */
+export function renderSongList(songs: Song[], language: Language, withGenreHeadings = true): string {
+  let previous: string | null | undefined;
+  return songs.map((song, index) => {
+    const code = genreFor(song.slug);
+    let heading = "";
+    if (withGenreHeadings && code !== previous) {
+      const genre = genreByCode(code);
+      const label = genre ? genre[language] : language === "ka" ? "სხვა" : "Other";
+      heading = `<h3 class="genre-heading">${escapeHtml(label)}</h3>`;
+    }
+    previous = code;
+    return heading + renderSongCard(song, index, language);
+  }).join("");
+}
+
+/** Full-width row of genre buttons; the selected one is pressed. */
+export function renderGenreButtons(language: Language, selected = ""): string {
+  const counts = loadedGenreCounts();
+  const total = Object.values(counts).reduce((sum, count) => sum + count, 0);
+  if (!total) return "";
+  const button = (code: string, label: string, count: number): string =>
+    `<button type="button" class="genre-chip" data-genre="${escapeHtml(code)}" aria-pressed="${selected === code ? "true" : "false"}"><span>${escapeHtml(label)}</span><b>${count}</b></button>`;
+  return `
+    <nav class="genre-bar" aria-label="${language === "ka" ? "ჟანრები" : "Genres"}">
+      ${button("", language === "ka" ? "ყველა" : "All", total)}
+      ${genres.filter((genre) => counts[genre.code]).map((genre) => button(genre.code, genre[language], counts[genre.code] ?? 0)).join("")}
+    </nav>
+  `;
+}
 
 export function renderCatalog(songs: Song[], language: Language): string {
   const heading = language === "ka" ? "მუსიკა" : "Music";
@@ -21,6 +58,7 @@ export function renderCatalog(songs: Song[], language: Language): string {
         <h2 id="music-title">${heading}</h2>
         <a class="all-releases" href="${channelUrl}" target="_blank" rel="noopener noreferrer">${allReleases} <span aria-hidden="true">↗</span></a>
       </div>
+      ${renderGenreButtons(language)}
       <form class="catalog-filters" id="catalog-filters" role="search">
         <label class="filter-search"><span>${labels.search}</span><input id="catalog-search" type="search" placeholder="${labels.searchPlaceholder}" autocomplete="off" /></label>
         <label><span>${labels.language}</span><select id="catalog-language"><option value="">${labels.all}</option>${languages.map((value) => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("")}</select></label>
@@ -33,7 +71,7 @@ export function renderCatalog(songs: Song[], language: Language): string {
       <p class="catalog-count" id="catalog-count" aria-live="polite">${labels.count} ${songs.length}</p>
       <p class="catalog-loading" id="catalog-loading" role="status" aria-live="polite" hidden></p>
       <div class="release-list" id="release-list" aria-label="${catalogLabel}">
-        ${songs.map((song, index) => renderSongCard(song, index, language)).join("")}
+        ${renderSongList(songs, language, Object.keys(loadedGenreCounts()).length > 0)}
       </div>
       <button class="catalog-more" type="button" data-catalog-more hidden>${language === "ka" ? "მეტის ჩატვირთვა" : "Load more"}</button>
       <p class="catalog-foundation">

@@ -1,6 +1,7 @@
 import { localize, type Language } from "../i18n";
 import type { LocalizedText, Song } from "../types/song";
-import { appleMusicUrlFor, releaseCoverFor, spotifyUrlFor, videoIdFor, youtubeFor } from "../data/portfolio";
+import { appleMusicUrlFor, genreFor, releaseCoverFor, spotifyUrlFor, videoIdFor, youtubeFor } from "../data/portfolio";
+import { genreByCode } from "../data/genres";
 import { escapeHtml } from "../utils/escape-html";
 import { youtubePrivacyEmbedUrl } from "../utils/youtube";
 
@@ -37,10 +38,11 @@ export function renderSongDetail(song: Song, language: Language, options: SongDe
   // the page, one disclosure below, and is never rendered twice.
   const karaoke = Boolean(song.audioUrl && lyrics);
   const labels = language === "ka"
-    ? { back: "კატალოგში დაბრუნება", composer: "კომპოზიტორი", poet: "ტექსტი / პოეტი", translator: "მთარგმნელი", language: "ენა", duration: "ხანგრძლივობა", bpm: "BPM", key: "ტონალობა", signature: "ზომა", difficulty: "სირთულე", fullLyrics: "სრული ტექსტი", youtube: "YouTube", suno: "Suno", play: "MP3 დაკვრა", lyrics: "ტექსტი", audio: "აუდიო", resources: "რესურსები", midi: "MIDI", score: "ინტერაქტიული ნოტები", openLearning: "გახსენით ინტერაქტიული სწავლა", ready: "ნოტები და სასწავლო რესურსები მზადაა — ჩამოიტვირთება მხოლოდ გახსნისას.", pdf: "PDF ნოტები", source: "MuseScore წყარო", pdfPreview: "PDF-ის ნახვა", availability: "რესურსების ხელმისაწვდომობა" }
-    : { back: "Back to catalog", composer: "Composer", poet: "Lyrics / poet", translator: "Translator", language: "Language", duration: "Duration", bpm: "BPM", key: "Key", signature: "Time signature", difficulty: "Difficulty", fullLyrics: "Full lyrics", youtube: "YouTube", suno: "Suno", play: "Play MP3", lyrics: "Lyrics", audio: "Audio", resources: "Resources", midi: "MIDI", score: "Interactive score", openLearning: "Open interactive learning", ready: "Score and learning resources are ready and load only when opened.", pdf: "PDF score", source: "MuseScore source", pdfPreview: "View PDF", availability: "Resource availability" };
+    ? { back: "კატალოგში დაბრუნება", genre: "ჟანრი", composer: "კომპოზიტორი", poet: "ტექსტი / პოეტი", translator: "მთარგმნელი", language: "ენა", duration: "ხანგრძლივობა", bpm: "BPM", key: "ტონალობა", signature: "ზომა", difficulty: "სირთულე", fullLyrics: "სრული ტექსტი", youtube: "YouTube", suno: "Suno", play: "MP3 დაკვრა", lyrics: "ტექსტი", audio: "აუდიო", resources: "რესურსები", midi: "MIDI", score: "ინტერაქტიული ნოტები", openLearning: "გახსენით ინტერაქტიული სწავლა", ready: "ნოტები და სასწავლო რესურსები მზადაა — ჩამოიტვირთება მხოლოდ გახსნისას.", pdf: "PDF ნოტები", source: "MuseScore წყარო", pdfPreview: "PDF-ის ნახვა", availability: "რესურსების ხელმისაწვდომობა" }
+    : { back: "Back to catalog", genre: "Genre", composer: "Composer", poet: "Lyrics / poet", translator: "Translator", language: "Language", duration: "Duration", bpm: "BPM", key: "Key", signature: "Time signature", difficulty: "Difficulty", fullLyrics: "Full lyrics", youtube: "YouTube", suno: "Suno", play: "Play MP3", lyrics: "Lyrics", audio: "Audio", resources: "Resources", midi: "MIDI", score: "Interactive score", openLearning: "Open interactive learning", ready: "Score and learning resources are ready and load only when opened.", pdf: "PDF score", source: "MuseScore source", pdfPreview: "View PDF", availability: "Resource availability" };
 
   const rows: DetailRow[] = [
+    { label: labels.genre, value: genreByCode(genreFor(song.slug))?.[language] ?? null },
     localizedRow(labels.composer, song.composer, language),
     localizedRow(labels.poet, song.lyricistOrPoet, language),
     localizedRow(labels.translator, song.translator, language),
