@@ -6,6 +6,7 @@ import { bindVideos } from "./components/videos";
 import { loadPortfolio, type Portfolio } from "./data/portfolio";
 import { renderPlayerShell } from "./components/player-shell";
 import { renderSongList } from "./components/catalog";
+import { otherGenre } from "./data/genres";
 import { renderSongDetail, renderSongNotFound } from "./components/song-detail";
 import { loadSongs } from "./data/load-songs";
 import { getInitialLanguage, storeLanguage, type Language } from "./i18n";
@@ -152,6 +153,24 @@ function readCatalogFilters(): SongFilters {
   };
 }
 
+/** With no filter set, the page total is every visible song: All shows it, Other shows the rest. */
+function updateGenreTotals(total: number): void {
+  const bar = document.querySelector<HTMLElement>(".genre-bar");
+  if (!bar) return;
+  const categorized = [...bar.querySelectorAll<HTMLButtonElement>(".genre-chip")]
+    .filter((chip) => chip.dataset.genre && chip.dataset.genre !== otherGenre)
+    .reduce((sum, chip) => sum + Number(chip.querySelector("b")?.textContent ?? 0), 0);
+  const all = bar.querySelector<HTMLButtonElement>('.genre-chip[data-genre=""] b');
+  const other = bar.querySelector<HTMLButtonElement>(`.genre-chip[data-genre="${otherGenre}"]`);
+  if (all) all.textContent = String(total);
+  if (other) {
+    const rest = Math.max(0, total - categorized);
+    const count = other.querySelector("b");
+    if (count) count.textContent = String(rest);
+    other.hidden = rest === 0;
+  }
+}
+
 function bindCatalogFilters(): void {
   const form = document.querySelector<HTMLFormElement>("#catalog-filters");
   const list = document.querySelector<HTMLElement>("#release-list");
@@ -190,6 +209,7 @@ function bindCatalogFilters(): void {
       for (const song of page.songs) if (!songs.some((entry) => entry.id === song.id)) songs.push(song);
       hasMore = page.hasMore;
       paint(entries, page.total);
+      if (!Object.values(readCatalogFilters()).some(Boolean)) updateGenreTotals(page.total);
       const heroCount = document.querySelector<HTMLElement>("#hero-release-count");
       const heroNote = document.querySelector<HTMLElement>(".hero-archive-note");
       if (heroCount) heroCount.textContent = String(page.total).padStart(2, "0");

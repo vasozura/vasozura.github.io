@@ -29,6 +29,8 @@ describe("song genres", () => {
     expect(genreFor("pop")).toBe("S04");
     const songs = [song("kids", "ბაყაყი"), song("pop", "ქარო"), song("jazz", "სანთელი")];
     expect(filterSongs(songs, { ...emptySongFilters, genre: "S08" }).map((entry) => entry.slug)).toEqual(["jazz"]);
+    expect(filterSongs([...songs, song("none", "უცნობი")], { ...emptySongFilters, genre: "other" }).map((entry) => entry.slug)).toEqual(["none"]);
+    expect(renderSongList([song("none", "უცნობი")], "ka")).toContain("სხვა");
     const html = renderSongList(songs, "ka");
     expect(html.match(/class="genre-heading"/g)).toHaveLength(3);
     expect(html).toContain("საბავშვო");

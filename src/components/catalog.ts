@@ -4,7 +4,9 @@ import { renderSongCard } from "./song-card";
 import { escapeHtml } from "../utils/escape-html";
 
 import { youtubeChannelUrl as channelUrl } from "./links";
-import { genres } from "../data/genres";
+import { genres, otherGenre } from "../data/genres";
+
+export const otherLabel = (language: Language): string => (language === "ka" ? "სხვა" : "Other");
 import { genreFor, loadedGenreCounts } from "../data/portfolio";
 import { genreByCode } from "../data/genres";
 
@@ -19,7 +21,7 @@ export function renderSongList(songs: Song[], language: Language, withGenreHeadi
     let heading = "";
     if (withGenreHeadings && code !== previous) {
       const genre = genreByCode(code);
-      const label = genre ? genre[language] : language === "ka" ? "სხვა" : "Other";
+      const label = genre ? genre[language] : otherLabel(language);
       heading = `<h3 class="genre-heading">${escapeHtml(label)}</h3>`;
     }
     previous = code;
@@ -38,6 +40,7 @@ export function renderGenreButtons(language: Language, selected = ""): string {
     <nav class="genre-bar" aria-label="${language === "ka" ? "ჟანრები" : "Genres"}">
       ${button("", language === "ka" ? "ყველა" : "All", total)}
       ${genres.filter((genre) => counts[genre.code]).map((genre) => button(genre.code, genre[language], counts[genre.code] ?? 0)).join("")}
+      ${button(otherGenre, otherLabel(language), 0).replace("<button ", "<button hidden ")}
     </nav>
   `;
 }

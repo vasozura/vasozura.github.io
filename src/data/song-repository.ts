@@ -2,6 +2,7 @@ import { getSupabase, requireSupabase } from "../lib/supabase";
 import type { Song, SongFilters } from "../types/song";
 import { fileRules, type UploadFileType } from "../utils/file-validation";
 import { groupByGenre, loadPortfolio, orderForPortfolio } from "./portfolio";
+import { otherGenre } from "./genres";
 import { songFromRow, songSelect, type SongRow } from "./song-row";
 
 export { songFromRow };
@@ -139,7 +140,7 @@ export async function loadPublishedSongPage(options: CatalogPageOptions = {}): P
   const newestFirst = orderForPortfolio((data ?? []).map((row) => ({ id: String(row.id), slug: String(row.slug), created_at: typeof row.created_at === "string" ? row.created_at : null })), portfolio);
   // One genre: only its songs, newest first. All genres: grouped in the owner's genre order.
   const ordered = filters?.genre
-    ? newestFirst.filter((row) => portfolio.genres?.[row.slug] === filters.genre)
+    ? newestFirst.filter((row) => (portfolio.genres?.[row.slug] ?? otherGenre) === filters.genre)
     : groupByGenre(newestFirst, portfolio);
   const pageIds = ordered.slice(offset, offset + limit).map((row) => row.id);
   let rows: SongRow[] = [];
