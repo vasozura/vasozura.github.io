@@ -3642,3 +3642,5 @@ img {
 }
 
 .genre-heading:first-child { margin-top: 0; }
+
+.genre-chip[hidden] { display: none; }

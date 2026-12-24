@@ -15,6 +15,9 @@ export const genres: Genre[] = [
   { code: "S08", ka: "Blues / Soul / Jazz", en: "Blues / Soul / Jazz" },
 ];
 
+/** Filter value for songs that have no genre yet (shown as „სხვა“ / Other). */
+export const otherGenre = "other";
+
 export const genreCodes = new Set(genres.map((genre) => genre.code));
 
 export function genreByCode(code: string | null | undefined): Genre | null {
