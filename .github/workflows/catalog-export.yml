@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Read published songs
         run: |
-          curl -sSf "$SB_URL/rest/v1/songs?select=id,slug,status,title_ka,title_en,language,lyricist,composer,display_credit,audio_url,created_at,published_at&order=created_at&limit=2000" \
+          curl -sSf "$SB_URL/rest/v1/songs?select=id,slug,status,title_ka,title_en,language,lyricist,composer,display_credit,audio_url,created_at,published_at,lyrics_ka&order=created_at&limit=2000" \
             -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -o catalog.json
           echo "rows: $(jq length catalog.json)"
           jq -r '[.[].status]|group_by(.)|map("\(.[0]): \(length)")|.[]' catalog.json
