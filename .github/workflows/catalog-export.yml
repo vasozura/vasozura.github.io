@@ -1,0 +1,35 @@
+name: Catalog export (read-only)
+
+# One-off read of the site's published song rows (public anon access, as the
+# site itself reads them). Writes catalog.json back to this branch only.
+# Changes nothing in Supabase.
+
+on:
+  push:
+    branches: [catalog-export]
+    paths: [.github/workflows/catalog-export.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    env:
+      SB_URL: ${{ vars.VITE_SUPABASE_URL }}
+      SB_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read published songs
+        run: |
+          curl -sSf "$SB_URL/rest/v1/songs?select=id,slug,status,title_ka,title_en,language,lyricist,composer,display_credit,audio_url,created_at,published_at&order=created_at&limit=2000" \
+            -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" -o catalog.json
+          echo "rows: $(jq length catalog.json)"
+          jq -r '[.[].status]|group_by(.)|map("\(.[0]): \(length)")|.[]' catalog.json
+      - name: Save to branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "catalog export [skip ci]"
+          git push
