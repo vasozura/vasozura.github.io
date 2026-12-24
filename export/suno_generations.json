@@ -1,0 +1,324 @@
+[
+  {
+    "song_id": "b3e3305f-b09d-4291-8e40-82e7f39ad842",
+    "generation_id": "80ccf1f1-a8d3-4b14-9393-5fdda4f9392c",
+    "relationship": "canonical",
+    "title": "Dream one up-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": "roots reggae, 90 BPM, warm baritone vocal, melodic bassline, soft Hammond organ, clean reggae/ska/pop-rock guitar, rimshot backbeat, hand percussion, spring reverb, tape saturation, late-afternoon warmth, bittersweet humor, singalong hook, repetitive chorus, one-drop groove"
+  },
+  {
+    "song_id": "b3e3305f-b09d-4291-8e40-82e7f39ad842",
+    "generation_id": "398b217a-61ef-4f98-a9e4-c98ee7f9f17a",
+    "relationship": "alternate",
+    "title": "Dream one up",
+    "style_prompt": null
+  },
+  {
+    "song_id": "b3e3305f-b09d-4291-8e40-82e7f39ad842",
+    "generation_id": "9fc844c4-dd8f-4af6-9a31-b8a438eca80b",
+    "relationship": "alternate",
+    "title": "Dream one up",
+    "style_prompt": null
+  },
+  {
+    "song_id": "b3e3305f-b09d-4291-8e40-82e7f39ad842",
+    "generation_id": "d9cf8f72-0ae2-4e34-9de1-6810f3d393df",
+    "relationship": "alternate",
+    "title": "Dream one up",
+    "style_prompt": null
+  },
+  {
+    "song_id": "524abd0c-2457-4ab7-a548-a7557c541a39",
+    "generation_id": "e925fe09-ed36-4092-81b6-ef4141d43d66",
+    "relationship": "canonical",
+    "title": "Don't come again-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": "Georgian acoustic ballad, panduri prelude, fingerpicked acoustic guitar, warm close-mic baritone, spoken-word intro, upright bass pedal tones, brushed frame drum, 1970s tape warmth, plate reverb, sparse room ambience, free-tempo parlando, rubato chorus, minor-7th harmonies, two-chord vamp, distant whisper duet, nocturnal confession, romantic defiance, melody-first phrasing, natural dynamics, whispered outro"
+  },
+  {
+    "song_id": "524abd0c-2457-4ab7-a548-a7557c541a39",
+    "generation_id": "b0ad54cd-d667-4cd1-9667-9c0f482a4d95",
+    "relationship": "alternate",
+    "title": "Don't come again",
+    "style_prompt": null
+  },
+  {
+    "song_id": "582985fb-fea8-43e2-97d7-927e2051acb7",
+    "generation_id": "ddff59b0-336a-44d5-b18b-2f301b83850b",
+    "relationship": "canonical",
+    "title": "Ne viens plus-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": "Georgian acoustic ballad, panduri prelude, fingerpicked acoustic guitar, warm close-mic baritone, spoken-word intro, upright bass pedal tones, brushed frame drum, 1970s tape warmth, plate reverb, sparse room ambience, free-tempo parlando, rubato chorus, minor-7th harmonies, two-chord vamp, distant whisper duet, nocturnal confession, romantic defiance, melody-first phrasing, natural dynamics, whispered outro"
+  },
+  {
+    "song_id": "582985fb-fea8-43e2-97d7-927e2051acb7",
+    "generation_id": "ac646d70-8392-49a4-b7d4-0010902ee026",
+    "relationship": "alternate",
+    "title": "French chanson arrangement",
+    "style_prompt": "French chanson"
+  },
+  {
+    "song_id": "582985fb-fea8-43e2-97d7-927e2051acb7",
+    "generation_id": "1b497e7f-42d5-4fd5-9603-829da38c3626",
+    "relationship": "alternate",
+    "title": "French chanson arrangement",
+    "style_prompt": "French chanson"
+  },
+  {
+    "song_id": "582985fb-fea8-43e2-97d7-927e2051acb7",
+    "generation_id": "a2cd5bd1-1085-4790-92d9-7855751001da",
+    "relationship": "alternate",
+    "title": "Georgian acoustic-ballad arrangement",
+    "style_prompt": "Georgian acoustic ballad"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "6b85f175-2289-4eac-88fb-5483153bd01b",
+    "relationship": "canonical",
+    "title": "The lightning seeks The tallest trees-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": "Georgian experimental chamber folk, minimal percussion groove, frame drum and body percussion, prepared piano textures, low drone, sparse panduri and bass clarinet, deep conversational baritone, simple repetitive melody, subtle polyrhythms, unexpected harmonic turns, philosophical and introspective atmosphere, modern reinterpretation of Georgian poetic recitation and folk song"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "619fdedd-e19c-4353-84c0-ebb2e5a50915",
+    "relationship": "alternate",
+    "title": "Irish chamber folk",
+    "style_prompt": "Irish chamber folk"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "8364aaa6-d936-484a-b907-34633385b7d4",
+    "relationship": "alternate",
+    "title": "Irish chamber folk",
+    "style_prompt": "Irish chamber folk"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "523f3328-89eb-4c08-a342-3b40550a12f7",
+    "relationship": "alternate",
+    "title": "Georgian chamber folk",
+    "style_prompt": "Georgian chamber folk"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "9b459acb-af51-4c69-9f15-862f4a3d56a1",
+    "relationship": "alternate",
+    "title": "Georgian chamber folk",
+    "style_prompt": "Georgian chamber folk"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "edd4fbb3-8b59-485b-9b4c-5d4f0f3ae08e",
+    "relationship": "alternate",
+    "title": "Georgian chamber folk",
+    "style_prompt": "Georgian chamber folk"
+  },
+  {
+    "song_id": "2388d8e7-dd95-4de9-b904-c728666982ca",
+    "generation_id": "81dc6c14-63c3-4104-a806-3efa99f38601",
+    "relationship": "alternate",
+    "title": "The lightning seeks The tallest trees-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": "Georgian indie folk"
+  },
+  {
+    "song_id": "70e898c7-b475-4780-adf8-de9fd3960fcf",
+    "generation_id": "4b855a49-af5a-4b3a-88d9-92a4ab4563bb",
+    "relationship": "canonical",
+    "title": "Ti amavo in silenzio...",
+    "style_prompt": "Italian melodic romantic ballad, 72–78 BPM, warm grand piano, soft strings, light pop drums, melodic electric bass, expressive non-operatic male vocal, clear lyrical phrasing, nostalgic atmosphere, memorable chorus, subtle orchestral lift, minimal jazz, cinematic 1980s Italian-pop mood, Mediterranean melancholy, smooth final build, gentle fade-out"
+  },
+  {
+    "song_id": "c47c6b5e-8ef1-48d4-ad6b-0ff13b724673",
+    "generation_id": "af9a4bab-9b42-4b12-bac0-30623387eae0",
+    "relationship": "canonical",
+    "title": "ბერდია ბერიაშვილი - აქსიომა",
+    "style_prompt": null
+  },
+  {
+    "song_id": "ce7a3612-1b47-4b42-84e1-f8d00b9bac14",
+    "generation_id": "304f1b29-075b-40d1-99a9-daf73aa33cbd",
+    "relationship": "canonical",
+    "title": "ბერდია ბერიაშვილი - საფიცარი",
+    "style_prompt": null
+  },
+  {
+    "song_id": "ecf78f42-f44e-4694-93cf-28b9cb1322e9",
+    "generation_id": "fdf581a0-889c-4d1e-a39d-936ac1e22b97",
+    "relationship": "canonical",
+    "title": "ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე",
+    "style_prompt": null
+  },
+  {
+    "song_id": "8c26b012-e3d6-450c-afd1-fe1e4aa4659a",
+    "generation_id": "4848401c-51fb-4680-acea-1c2e4b566b45",
+    "relationship": "canonical",
+    "title": "სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი",
+    "style_prompt": null
+  },
+  {
+    "song_id": "54169f48-8284-4e5e-bf8a-c16531bff899",
+    "generation_id": "f59d2437-d9cf-40ce-9d51-80de18a46d71",
+    "relationship": "canonical",
+    "title": "სხვისი გული - ბერდია ბერიაშვილი - გული",
+    "style_prompt": null
+  },
+  {
+    "song_id": "e535590a-7761-4768-b4cd-b84935ac7e97",
+    "generation_id": "4fdae2b6-e5b9-4233-963d-5bba1d0c5742",
+    "relationship": "canonical",
+    "title": "Another Heart-Based on the Poem by Berdia Beriashvili",
+    "style_prompt": null
+  },
+  {
+    "song_id": "0ea3b9b9-3a62-42cf-8f02-e1cc0684e08d",
+    "generation_id": "0d116a84-60f9-40a8-9e92-3fb7ec695076",
+    "relationship": "canonical",
+    "title": "მეხი დიდ ხეებს ეძებს - ბერდია ბერიაშვილი",
+    "style_prompt": null
+  },
+  {
+    "song_id": "1aa3e6d3-6db5-443c-88e8-52623c77aabe",
+    "generation_id": "1829ca46-999c-4702-ba35-6a8b26567886",
+    "relationship": "canonical",
+    "title": "როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი",
+    "style_prompt": null
+  },
+  {
+    "song_id": "a75d97b6-46ab-461e-95c9-8844d42604a6",
+    "generation_id": "77e62e25-d1aa-4b31-9557-ecc7bc5d8625",
+    "relationship": "canonical",
+    "title": "ხეივანთან ჩავიარე - ბერდია ბერიაშვილი",
+    "style_prompt": null
+  },
+  {
+    "song_id": "b867478c-d622-4bdb-a870-758043acff2d",
+    "generation_id": "cdf81aba-c26c-4d0a-80e8-29f0e7d5415b",
+    "relationship": "canonical",
+    "title": "სანთელი-დნება",
+    "style_prompt": null
+  },
+  {
+    "song_id": "00d8760f-e426-4e92-98a8-4dc8b0895ca6",
+    "generation_id": "cff0def8-3981-4076-910b-e92ec12dca9e",
+    "relationship": "canonical",
+    "title": "ჟღალი მიმინო",
+    "style_prompt": null
+  },
+  {
+    "song_id": "5901505f-79c1-4bd4-89c0-03b1bdd7cc3a",
+    "generation_id": "1b43514d-76e3-474c-8532-7364474e276c",
+    "relationship": "canonical",
+    "title": "Neige en Duel",
+    "style_prompt": null
+  },
+  {
+    "song_id": "5901505f-79c1-4bd4-89c0-03b1bdd7cc3a",
+    "generation_id": "f89e850e-f8c3-4e23-b6a4-2b20d9a19b9e",
+    "relationship": "alternate",
+    "title": "Neige en Duel",
+    "style_prompt": null
+  },
+  {
+    "song_id": "800e12df-d9c8-4b24-9b9a-0f5aefaeded6",
+    "generation_id": "868a58e9-16ff-4194-a974-4c8a4f47a75b",
+    "relationship": "canonical",
+    "title": "Я любил молча...",
+    "style_prompt": null
+  },
+  {
+    "song_id": "53c0119a-3783-4738-b550-e705577c22c0",
+    "generation_id": "b1c35a84-bf24-4441-a7b5-c497fc0999cd",
+    "relationship": "canonical",
+    "title": "Too late…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "53c0119a-3783-4738-b550-e705577c22c0",
+    "generation_id": "30297d57-efcc-421d-a11d-4fea93c023ab",
+    "relationship": "alternate",
+    "title": "Too late…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "53c0119a-3783-4738-b550-e705577c22c0",
+    "generation_id": "a5c9baae-ce7a-4a91-8994-bb9218bd7658",
+    "relationship": "alternate",
+    "title": "Too late…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "53c0119a-3783-4738-b550-e705577c22c0",
+    "generation_id": "14f91584-80ee-4d04-b9ae-4abbbd1f1bbd",
+    "relationship": "alternate",
+    "title": "Too late…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "53c0119a-3783-4738-b550-e705577c22c0",
+    "generation_id": "3c2fc98e-6bb4-41ee-bf8f-1de0a9361947",
+    "relationship": "alternate",
+    "title": "Too late…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "75039e15-162f-4c49-a458-0b2148b59e0a",
+    "generation_id": "83535f74-c946-4b80-9206-7ef42420e4fb",
+    "relationship": "canonical",
+    "title": "oставь след любви",
+    "style_prompt": null
+  },
+  {
+    "song_id": "75039e15-162f-4c49-a458-0b2148b59e0a",
+    "generation_id": "086919d1-d96d-4b3b-93f9-76a3eac638b6",
+    "relationship": "alternate",
+    "title": "oставь след любви",
+    "style_prompt": null
+  },
+  {
+    "song_id": "7f95d3ea-c035-4d5d-b375-9f446869bcc4",
+    "generation_id": "5e8c4dfc-ec1c-44f5-ab43-0b15eb5fe561",
+    "relationship": "canonical",
+    "title": "Blue-Cloud Blanket",
+    "style_prompt": null
+  },
+  {
+    "song_id": "a2ba5472-4678-4349-bb05-a45a01f8b600",
+    "generation_id": "eef7eb6f-bbf7-40d6-8a53-c54e2985c10a",
+    "relationship": "canonical",
+    "title": "Just two small words…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "a2ba5472-4678-4349-bb05-a45a01f8b600",
+    "generation_id": "477eaf82-a84e-46f1-9144-b4374ec69077",
+    "relationship": "alternate",
+    "title": "Just two small words…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "9c241e3f-f19c-4b0a-8e41-5e0dcc446151",
+    "generation_id": "f0b9a135-5cfa-4f28-ac16-3c39b90e8d34",
+    "relationship": "canonical",
+    "title": "Que me voulais-tu",
+    "style_prompt": null
+  },
+  {
+    "song_id": "2cee12d7-52c9-4b1e-b956-b5ed309cdfd5",
+    "generation_id": "4cd7f85c-5f2c-48a4-bca1-a1bf98566d76",
+    "relationship": "canonical",
+    "title": "Всего два слова…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "2cee12d7-52c9-4b1e-b956-b5ed309cdfd5",
+    "generation_id": "2286810e-a0d1-4180-a7a7-f52da893ea5f",
+    "relationship": "alternate",
+    "title": "Всего два слова…",
+    "style_prompt": null
+  },
+  {
+    "song_id": "b509a29f-0091-420c-816c-f117a1f363ac",
+    "generation_id": "2017ae41-bc61-481b-b471-f596623fb3e0",
+    "relationship": "canonical",
+    "title": "ბერდია ბერიაშვილი - ჩემგან შორს არი",
+    "style_prompt": null
+  }
+]
