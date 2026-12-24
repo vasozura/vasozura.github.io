@@ -1,0 +1,38 @@
+name: Genre data export (read-only)
+
+# One-off read of published songs and their Suno generations, so genres can be
+# matched to site songs. Read-only on Supabase: public (anon) selects only.
+# The result is committed to this branch only (export/), never to main.
+
+on:
+  push:
+    branches: [genre-data]
+    paths: [".github/workflows/genre-data.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    env:
+      SB_URL: ${{ vars.VITE_SUPABASE_URL }}
+      SB_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Read published songs and Suno generations
+        run: |
+          mkdir -p export
+          curl -sSf "$SB_URL/rest/v1/songs?select=id,slug,title_ka,title_en,language,lyricist,suno_url,created_at,published_at&status=eq.published&order=slug&limit=2000" \
+            -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" | jq '.' > export/songs.json
+          curl -sSf "$SB_URL/rest/v1/suno_generations?select=song_id,generation_id,relationship,title,style_prompt&limit=5000" \
+            -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY" | jq '.' > export/suno_generations.json
+          echo "songs: $(jq length export/songs.json), generations: $(jq length export/suno_generations.json)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit export to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add export
+          git commit -m "Genre data export (published songs, read-only)" || echo "nothing to commit"
+          git push origin HEAD:genre-data
