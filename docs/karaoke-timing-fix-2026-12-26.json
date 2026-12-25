@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-26",
+  "scope": "Local rerenders only. No uploads or publication.",
+  "method": "Direct make_karaoke.py with exact verified source receipts; supplied batch bypassed because duration-only matcher chooses wrong stems for 348.",
+  "songs": [
+    {
+      "number": 348,
+      "title": "სულს მწუხარება დაეცა ჩრდილად",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\სულს_მწუხარება_დაეცა_ჩრდილად",
+      "backup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\old_v2\\სულს_მწუხარება_დაეცა_ჩრდილად_20261226_034401",
+      "sources": {
+        "folder": "სულს_მწუხარება_დაეცა_ჩრდილად",
+        "title": "სულს მწუხარება დაეცა ჩრდილად",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/სულს_მწუხარება_დაეცა_ჩრდილად",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/36168ca30c36057e4214a38bff844ccdcede355d1c06f7b8a30525c03f397d85/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/36168ca30c36057e4214a38bff844ccdcede355d1c06f7b8a30525c03f397d85/vocals.wav",
+        "bg": "",
+        "duration": 234.8
+      },
+      "edit_sha256": "0a07e24da93b7ccdd31267d6b5b93f747c0bf449d6fa1d100c6eb240455c7409",
+      "seconds": 92.3,
+      "files": [
+        {
+          "kind": "vocal",
+          "sha256": "bce856e3981adbe5a50756b03916b78884c8a2242681468cf4c5a9fa2878bb5d",
+          "duration": 234.8,
+          "full_decode": "pass",
+          "line_count": 29,
+          "previous_sha256": "5d46af9d9a296e10bf858886d35146fc1c8cedcc9ddd76e14af8ba40970b3d39"
+        },
+        {
+          "kind": "minus",
+          "sha256": "f92146695450dd999b88776550a8441b9a90ac924459c5f1bee677891b48f83a",
+          "duration": 234.8,
+          "full_decode": "pass",
+          "line_count": 29,
+          "previous_sha256": "d29b6cb8247b324fb47779bc0669fb51fe687203be3137c1ef6bdd51ca8cc344"
+        }
+      ]
+    },
+    {
+      "number": 349,
+      "title": "მოკვდი და ისევ შემიყვარდები",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მოკვდი_და_ისევ_შემიყვარდები",
+      "backup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\old_v2\\მოკვდი_და_ისევ_შემიყვარდები_20261226_034401",
+      "sources": {
+        "folder": "მოკვდი_და_ისევ_შემიყვარდები",
+        "title": "მოკვდი და ისევ შემიყვარდები",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/მოკვდი_და_ისევ_შემიყვარდები",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/aa59be2bc4f9e8a82ed595065592c201c5b1775cef1365d0cc97b54ffac7347e/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/aa59be2bc4f9e8a82ed595065592c201c5b1775cef1365d0cc97b54ffac7347e/vocals.wav",
+        "bg": "",
+        "duration": 293.36
+      },
+      "edit_sha256": "690e593964df3cbb5d13e7f2e3e8e4c0da8445c452d4ab81178e4f319d6c7d90",
+      "seconds": 114.0,
+      "files": [
+        {
+          "kind": "vocal",
+          "sha256": "35aaeac6fe76e5ea4a448113eed89d29543fb50a645cebf18e99ff977736e15e",
+          "duration": 293.36,
+          "full_decode": "pass",
+          "line_count": 33,
+          "previous_sha256": "f5828172dda2523b1e313ed652c781f74cbd78ed3393caf58325b20b1cde14b2"
+        },
+        {
+          "kind": "minus",
+          "sha256": "5b929d86b39d484055f1b1893a28ae1514069b246bc091863e96899c2fb84374",
+          "duration": 293.36,
+          "full_decode": "pass",
+          "line_count": 33,
+          "previous_sha256": "37ba7686cd5577c4bef089fd22945b1eef5f46adfeaf73a0d6735cfe33a698d6"
+        }
+      ]
+    },
+    {
+      "number": 351,
+      "title": "კამელიის თაიგული",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\კამელიის_თაიგული",
+      "backup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\old_v2\\კამელიის_თაიგული_20261226_034401",
+      "sources": {
+        "folder": "კამელიის_თაიგული",
+        "title": "კამელიის თაიგული",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/კამელიის_თაიგული",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/693e22f6be7de3bc5fc36e0393471c689eee8986bf3d284d433c230e15486131/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/693e22f6be7de3bc5fc36e0393471c689eee8986bf3d284d433c230e15486131/vocals.wav",
+        "bg": "",
+        "duration": 239.6
+      },
+      "edit_sha256": "560a88ba96e9218cd364dc978e6cf4371d288b46d7254aa6317c989f891d081d",
+      "seconds": 86.2,
+      "files": [
+        {
+          "kind": "vocal",
+          "sha256": "04acfece1f71decacc9f40556889fc99ce2edf9c3d8fc7d143e8fcbd80d8bb32",
+          "duration": 239.6,
+          "full_decode": "pass",
+          "line_count": 20,
+          "previous_sha256": "be938b90df8113c213249cb81fff78ffa0034776d15c5b51fbb7cd5555dc6394",
+          "last_40_seconds_source_note": "absent from every generated ASS event and timing line; four video frames inspected"
+        },
+        {
+          "kind": "minus",
+          "sha256": "379d915de47b8cc035f0ade7a71520d497f215f71c9354128053454bc528dcb3",
+          "duration": 239.6,
+          "full_decode": "pass",
+          "line_count": 20,
+          "previous_sha256": "6cf6f3b3733b62d9d6bc448e3579090870560ac6e98641af959cb1c67db7715d",
+          "last_40_seconds_source_note": "absent from every generated ASS event and timing line; four video frames inspected"
+        }
+      ]
+    },
+    {
+      "number": 352,
+      "title": "დაკეტილ კართან",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\დაკეტილ_კართან",
+      "backup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\old_v2\\დაკეტილ_კართან_20261226_034401",
+      "sources": {
+        "folder": "დაკეტილ_კართან",
+        "title": "დაკეტილ კართან",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/დაკეტილ_კართან",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/90574075b5564d43f18beb0cea6fee46a1694f222a630a2cc21c9368799fb7a0/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/90574075b5564d43f18beb0cea6fee46a1694f222a630a2cc21c9368799fb7a0/vocals.wav",
+        "bg": "",
+        "duration": 229.36
+      },
+      "edit_sha256": "a6ea652bc4b30dbd7ec128558eae356a45e2db7a473c7c09c998c1653e791262",
+      "seconds": 95.9,
+      "files": [
+        {
+          "kind": "vocal",
+          "sha256": "01825ca81a539f5cd17ce5b853a6412b05b63d7eab883d81c109b4bd965bcbbb",
+          "duration": 229.36,
+          "full_decode": "pass",
+          "line_count": 27,
+          "previous_sha256": "5c424d94c6f20ea6b7aede5bf24d600650bfbb67e4e521ae4c87c4c0c6828b18"
+        },
+        {
+          "kind": "minus",
+          "sha256": "5c9df87655df14e8b99ebbb679564d6cf9d412bd75805c4c9bf87f4b0195ebd0",
+          "duration": 229.36,
+          "full_decode": "pass",
+          "line_count": 27,
+          "previous_sha256": "66a116d0723de61725eafd6e71010a1f28fde5aa4557fdfd9c6906d3f5eddab8"
+        }
+      ]
+    },
+    {
+      "number": 353,
+      "title": "აღარ შორდება ჩემს გულს ნაღველი",
+      "directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი",
+      "backup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\old_v2\\აღარ_შორდება_ჩემს_გულს_ნაღველი_20261226_034401",
+      "sources": {
+        "folder": "აღარ_შორდება_ჩემს_გულს_ნაღველი",
+        "title": "აღარ შორდება ჩემს გულს ნაღველი",
+        "sheet": "LIB:_agent/sheets/new10_2026-12-20/აღარ_შორდება_ჩემს_გულს_ნაღველი",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/1e74256cccf8dc9afb9416cf6992972681dc5290829f05523512b4b78fe749ed/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/1e74256cccf8dc9afb9416cf6992972681dc5290829f05523512b4b78fe749ed/vocals.wav",
+        "bg": "",
+        "duration": 269.88
+      },
+      "edit_sha256": "30a0245ced003deb06237a06a9ecf408796b7ed34ac3d4de83a69e44d009602d",
+      "seconds": 106.1,
+      "files": [
+        {
+          "kind": "vocal",
+          "sha256": "1262b9db879ef3bb98b6b9f75c25645aebf1aeab35b8a020919f773b06e43c40",
+          "duration": 269.88,
+          "full_decode": "pass",
+          "line_count": 24,
+          "previous_sha256": "7f3fddfb729c257d2d6ea0a5839d6a76e159f751d7bca5257c2c6ce48c713ec5",
+          "last_40_seconds_source_note": "absent from every generated ASS event and timing line; four video frames inspected"
+        },
+        {
+          "kind": "minus",
+          "sha256": "5c6e5871419d65238fbc5509fb420a8b8aa40070562c5932a78ff3769bd3a8bf",
+          "duration": 269.88,
+          "full_decode": "pass",
+          "line_count": 24,
+          "previous_sha256": "71a5d1a96efcf5d0e186353ea223ed58a06d6b9f9cd0e0b31d8e50cc634e9ec7",
+          "last_40_seconds_source_note": "absent from every generated ASS event and timing line; four video frames inspected"
+        }
+      ]
+    }
+  ]
+}
