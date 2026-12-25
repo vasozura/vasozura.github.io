@@ -1,0 +1,49 @@
+name: Songs snapshot
+
+# Copies the published songs from Supabase into public/data/songs.json, so the
+# site and its build keep working when Supabase is unavailable. Runs at night
+# (Tbilisi) before the daily poem commit; can also be started by hand.
+on:
+  schedule:
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: songs-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Export published songs
+        run: pnpm songs:export
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+      - name: Scan for credentials
+        run: pnpm audit:secrets
+      - name: Commit the snapshot if it changed
+        run: |
+          if git diff --quiet -- public/data/songs.json && git ls-files --error-unmatch public/data/songs.json >/dev/null 2>&1; then
+            echo "No change."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/songs.json
+          git commit -m "Songs snapshot $(date -u +%F) [skip ci]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 10
+          done
+          exit 1
