@@ -727,3 +727,13 @@ Owner asked (2026-12-24) to sort the site's songs by genre like his local catalo
 - 17 visible songs are not in that catalog and show under „სხვა“ (Other) until the owner names their genre.
 - Music section: full-width genre buttons with counts; All = grouped by genre in S01–S08 order, newest first inside each; one genre = only its songs. Card facts and the song page show the genre.
 - No database change. Next: add a genre for each new song to `genres` when it is published (Claude, with the portfolio update).
+
+## Codex five-song karaoke timing rerender completed (2026-12-26)
+
+Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone. Followed the scheduled run's first-open-from-top instruction and completed only the first open Codex task: the five-song timing rerender (348, 349, 351, 352, 353). Verification commit 48ba6fb, pushed successfully. The task's older after-poetry sequencing was superseded for this run by the owner's explicit first-open-from-top instruction; no poetry, Film Builder or other task was started.
+
+All ten vocal/minus videos passed complete FFmpeg decoding, H.264 1920x1080, original-duration and revised lyric-sequence checks (29/33/20/27/24 lines). Previous MP4s and timings are preserved in karaoke/old_v2/*_20261226_034401. For 351/353, generated timing lines and every ASS event contain no source notes or DOCX filename; inspected both versions at end-39/-25/-10/-1 seconds and confirmed no source note. Report, exact sources, hashes and tail contact sheet: docs/KARAOKE_TIMING_FIX_2026-12-26.md and linked evidence.
+
+Bypassed the supplied batch because its unchanged duration-only stem matcher would reintroduce 348's previously verified wrong-song collision. Called existing make_karaoke.py with exact verified source paths and Claude's edits, rendering into staging before preserving/replacing originals. Requested new10/render_timing_fix_20261225.out records this exact-source batch. No launcher, renderer, draft, source-receipt or thumbnail edits. Next for Claude/owner: listen to the inferred timing regions in 349/352 listed in the report; renders are not a claim of verified vocal synchronization.
+
+Repository changes are documentation/evidence only; pnpm typecheck/test/build were not rerun. No production writes, protected portfolio/covers edits, OneDrive checkout access, uploads or publication. Commits use [skip ci]. Task marked done with 48ba6fb and two result lines for Claude. No second task started.
