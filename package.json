@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "audit:secrets": "node scripts/check-no-secrets.mjs",
+    "songs:export": "tsx scripts/export-songs.ts",
     "import:song": "tsx scripts/import-song.ts",
     "import:song:dry-run": "tsx scripts/import-song.ts --dry-run",
     "import:batch": "tsx scripts/import-batch.ts",

@@ -3,7 +3,8 @@ import type { Song, SongFilters } from "../types/song";
 import { fileRules, type UploadFileType } from "../utils/file-validation";
 import { groupByGenre, loadPortfolio, orderForPortfolio } from "./portfolio";
 import { otherGenre } from "./genres";
-import { songFromRow, songSelect, type SongRow } from "./song-row";
+import { learningSelect, songFromRow, songSelect, withLearningFromRow, type SongRow } from "./song-row";
+import { filterSnapshot, isSnapshot, songSnapshotUrl } from "./song-snapshot";
 
 export { songFromRow };
 
@@ -44,13 +45,12 @@ export function songToRow(song: Song): Record<string, unknown> {
 
 async function hydrateLearningConfiguration(songs: Song[]): Promise<Song[]> {
   if (!songs.length) return songs;
-  const { data, error } = await requireSupabase().from("songs").select("id,learning_enabled,learning_instruments,learning_source_type,learning_mapping,learning_fingering").in("id", songs.map((song) => song.id));
+  const { data, error } = await requireSupabase().from("songs").select(`id,${learningSelect}`).in("id", songs.map((song) => song.id));
   if (error) return songs;
   const configs = new Map((data as SongRow[]).map((row) => [String(row.id), row]));
   return songs.map((song) => {
     const row = configs.get(song.id);
-    if (!row) return song;
-    return { ...song, learningEnabled: row.learning_enabled === true, learningInstruments: Array.isArray(row.learning_instruments) ? row.learning_instruments.filter((entry): entry is "piano" | "guitar" | "accordion" => ["piano", "guitar", "accordion"].includes(String(entry))) : [], learningSource: row.learning_source_type === "midi" ? "midi" : "musicxml", learningMapping: row.learning_mapping && typeof row.learning_mapping === "object" ? row.learning_mapping as Record<string, unknown> : {}, learningFingering: row.learning_fingering && typeof row.learning_fingering === "object" ? row.learning_fingering as Record<string, unknown> : {} };
+    return row ? withLearningFromRow(song, row) : song;
   });
 }
 
@@ -114,11 +114,47 @@ function safeSearchTerm(value: string): string {
   return value.normalize("NFC").trim().replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").slice(0, 120);
 }
 
+let snapshotRequest: Promise<SongRow[] | null> | null = null;
+
+/** The published songs copied into the site at build time (public/data/songs.json). */
+function loadSnapshot(): Promise<SongRow[] | null> {
+  snapshotRequest ??= fetch(songSnapshotUrl)
+    .then(async (response) => {
+      if (!response.ok) return null;
+      const rows: unknown = await response.json();
+      return isSnapshot(rows) && rows.length ? rows : null;
+    })
+    .catch(() => null);
+  return snapshotRequest;
+}
+
+/** Signed links for private files still come from Supabase; without it the snapshot's links stay. */
+async function hydrateSnapshotSongs(songs: Song[]): Promise<Song[]> {
+  if (!songs.length || !getSupabase()) return songs;
+  try { return await hydrateSignedResources(songs); } catch { return songs; }
+}
+
+async function loadSnapshotPage(rows: SongRow[], options: CatalogPageOptions, offset: number, limit: number): Promise<CatalogPage> {
+  const filters = options.filters;
+  const portfolio = await loadPortfolio();
+  const matching = filterSnapshot(rows, filters);
+  const byId = new Map(matching.map((row) => [String(row.id), row]));
+  const newestFirst = orderForPortfolio(matching.map((row) => ({ id: String(row.id), slug: String(row.slug), created_at: typeof row.created_at === "string" ? row.created_at : null })), portfolio);
+  const ordered = filters?.genre
+    ? newestFirst.filter((row) => (portfolio.genres?.[row.slug] ?? otherGenre) === filters.genre)
+    : groupByGenre(newestFirst, portfolio);
+  const pageRows = ordered.slice(offset, offset + limit).map((row) => byId.get(row.id)).filter((row): row is SongRow => Boolean(row));
+  const songs = await hydrateSnapshotSongs(pageRows.map((row) => withLearningFromRow(songFromRow(row), row)));
+  return { songs, total: ordered.length, offset, limit, hasMore: offset + songs.length < ordered.length };
+}
+
 export async function loadPublishedSongPage(options: CatalogPageOptions = {}): Promise<CatalogPage | null> {
-  const supabase = getSupabase();
-  if (!supabase) return null;
   const offset = Math.max(0, options.offset ?? 0);
   const limit = Math.min(48, Math.max(1, options.limit ?? 24));
+  const snapshot = await loadSnapshot();
+  if (snapshot) return loadSnapshotPage(snapshot, options, offset, limit);
+  const supabase = getSupabase();
+  if (!supabase) return null;
   const filters = options.filters;
   // Only light columns are fetched for the whole filtered catalog so it can be
   // de-duplicated and ordered newest-written first; full rows are then loaded
@@ -158,6 +194,8 @@ export async function loadPublishedSongPage(options: CatalogPageOptions = {}): P
 }
 
 export async function loadPublishedSongBySlug(slug: string, signal?: AbortSignal): Promise<Song | null> {
+  const row = (await loadSnapshot())?.find((entry) => entry.slug === slug && (entry.status === undefined || entry.status === "published"));
+  if (row) return (await hydrateSnapshotSongs([withLearningFromRow(songFromRow(row), row)]))[0] ?? null;
   const supabase = getSupabase();
   if (!supabase) return null;
   let query = supabase.from("songs").select(songSelect).eq("status", "published").eq("slug", slug);

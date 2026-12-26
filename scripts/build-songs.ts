@@ -5,29 +5,49 @@ import { renderHeader } from "../src/components/header";
 import { renderFooter } from "../src/components/footer";
 import { renderSongDetail } from "../src/components/song-detail";
 import { appleMusicUrlFor, parsePortfolio, releaseCoverFor, spotifyUrlFor, usePortfolio, clipFor, youtubeFor } from "../src/data/portfolio";
-import { songFromRow, songSelect, type SongRow } from "../src/data/song-row";
+import { songFromRow, withLearningFromRow, type SongRow } from "../src/data/song-row";
+import { fetchPublishedRows, isSnapshot, serializeSnapshot, songSnapshotFile } from "../src/data/song-snapshot";
 import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from "../src/poetry/catalog";
 import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
 import { escapeHtml as e } from "../src/utils/escape-html";
 import type { Song } from "../src/types/song";
 
+async function readSnapshot(): Promise<SongRow[] | null> {
+  try {
+    const rows: unknown = JSON.parse(await readFile(songSnapshotFile, "utf8"));
+    return isSnapshot(rows) && rows.length ? rows : null;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
+    throw error;
+  }
+}
+
+// Fresh rows from Supabase when it answers; otherwise the repository copy
+// (public/data/songs.json). The rows used are written to dist/data/songs.json,
+// which the public site reads first.
 async function loadSongs(): Promise<Song[]> {
   const url = process.env.VITE_SUPABASE_URL?.trim();
   const key = process.env.VITE_SUPABASE_ANON_KEY?.trim();
-  if (!url || !key || !/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(url)) {
-    console.log("Songs: Supabase is not configured, using public/data/demo-songs.json.");
-    return JSON.parse(await readFile("public/data/demo-songs.json", "utf8")) as Song[];
+  let rows: SongRow[] | null = null;
+  if (url && key && /^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(url)) {
+    try {
+      rows = await fetchPublishedRows(url, key);
+    } catch (error) {
+      rows = await readSnapshot();
+      if (!rows) throw error;
+      console.warn(`${(error as Error).message} Using the repository copy ${songSnapshotFile} (${rows.length} songs).`);
+    }
+  } else {
+    rows = await readSnapshot();
+    if (!rows) {
+      console.log("Songs: Supabase is not configured, using public/data/demo-songs.json.");
+      return JSON.parse(await readFile("public/data/demo-songs.json", "utf8")) as Song[];
+    }
+    console.log(`Songs: Supabase is not configured, using ${songSnapshotFile} (${rows.length} songs).`);
   }
-  const rows: SongRow[] = [];
-  for (let offset = 0; offset < 10_000; offset += 500) {
-    const query = new URLSearchParams({ select: songSelect, status: "eq.published", order: "published_at.desc.nullslast,id.asc", limit: "500", offset: String(offset) });
-    const response = await fetch(`${url}/rest/v1/songs?${query}`, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
-    if (!response.ok) throw new Error(`Songs: Supabase answered ${response.status} ${response.statusText}.`);
-    const page = await response.json() as SongRow[];
-    rows.push(...page);
-    if (page.length < 500) break;
-  }
-  return rows.map(songFromRow);
+  await mkdir("dist/data", { recursive: true });
+  await writeFile("dist/data/songs.json", serializeSnapshot(rows));
+  return rows.map((row) => withLearningFromRow(songFromRow(row), row));
 }
 
 async function loadPoetry(): Promise<PoetryCatalog> {
