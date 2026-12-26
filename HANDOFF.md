@@ -737,3 +737,10 @@ All ten vocal/minus videos passed complete FFmpeg decoding, H.264 1920x1080, ori
 Bypassed the supplied batch because its unchanged duration-only stem matcher would reintroduce 348's previously verified wrong-song collision. Called existing make_karaoke.py with exact verified source paths and Claude's edits, rendering into staging before preserving/replacing originals. Requested new10/render_timing_fix_20261225.out records this exact-source batch. No launcher, renderer, draft, source-receipt or thumbnail edits. Next for Claude/owner: listen to the inferred timing regions in 349/352 listed in the report; renders are not a claim of verified vocal synchronization.
 
 Repository changes are documentation/evidence only; pnpm typecheck/test/build were not rerun. No production writes, protected portfolio/covers edits, OneDrive checkout access, uploads or publication. Commits use [skip ci]. Task marked done with 48ba6fb and two result lines for Claude. No second task started.
+
+
+## Codex local-library task blocked (2026-12-26)
+
+Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and the task board's pre-edit git pull --rebase; both report already up to date. Took only the first open Codex task: prevent song-less unknown-title folders in local-master-library. Its two target files are in the OneDrive checkout explicitly excluded by this scheduled run, and neither implementation nor test exists in this clean clone. Marked the task [~] with this instruction conflict and two result lines for Claude. Next: supply an authorized working copy outside OneDrive or an explicit owner exception; no second task started.
+
+Documentation-only blocker report; pnpm typecheck/test/build not run because no code changed. No OneDrive access, archive changes, production writes, protected portfolio/covers edits or publication. Commit uses [skip ci] to avoid triggering deployment.
