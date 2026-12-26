@@ -749,3 +749,8 @@ Documentation-only blocker report; pnpm typecheck/test/build not run because no 
 ## Codex scheduled run blocked (2026-12-26 10:12 +04:00)
 
 Both git pull --ff-only and pre-edit git pull --rebase report already up to date. The first open Codex task remains the local-library unknown-folder fix, marked [~]. Its target worktree is inside the OneDrive checkout excluded by this run; no category-library files exist in the clean clone. Updated only this task's result line. Next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task started, OneDrive access, code/archive changes, production writes, protected portfolio/covers edits or publication. No code changed, so pnpm checks were not run. Documentation commit uses [skip ci].
+
+
+## Codex scheduled run blocked (2026-12-26 13:13 +04:00)
+
+Pulled --ff-only and pre-edit --rebase successfully; both already up to date. The first open Codex task, the local-library unknown-folder fix, remains [~]: its target is in the OneDrive worktree explicitly excluded by this run. No category-library files exist in this clean clone. Updated only that task result line; next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task started or OneDrive access. Documentation only; no code/archive/production/protected-file changes or publication; pnpm checks not run. Commit uses [skip ci].
