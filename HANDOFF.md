@@ -754,3 +754,8 @@ Both git pull --ff-only and pre-edit git pull --rebase report already up to date
 ## Codex scheduled run blocked (2026-12-26 13:13 +04:00)
 
 Pulled --ff-only and pre-edit --rebase successfully; both already up to date. The first open Codex task, the local-library unknown-folder fix, remains [~]: its target is in the OneDrive worktree explicitly excluded by this run. No category-library files exist in this clean clone. Updated only that task result line; next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task started or OneDrive access. Documentation only; no code/archive/production/protected-file changes or publication; pnpm checks not run. Commit uses [skip ci].
+
+
+## Codex scheduled run blocked (2026-12-26 16:27 +04:00)
+
+Pulled --ff-only and pre-edit --rebase successfully; both already up to date. Continued only the first open Codex task, the local-library unknown-folder fix. It remains [~] because its target worktree is inside the OneDrive checkout explicitly excluded by this run; no category-library files exist in this clean clone. Updated only its result timestamp. Next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task or OneDrive access. Documentation only; no code/archive/production/protected-file changes or publication; pnpm checks not run. Commit uses [skip ci].
