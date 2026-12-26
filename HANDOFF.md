@@ -744,3 +744,8 @@ Repository changes are documentation/evidence only; pnpm typecheck/test/build we
 Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and the task board's pre-edit git pull --rebase; both report already up to date. Took only the first open Codex task: prevent song-less unknown-title folders in local-master-library. Its two target files are in the OneDrive checkout explicitly excluded by this scheduled run, and neither implementation nor test exists in this clean clone. Marked the task [~] with this instruction conflict and two result lines for Claude. Next: supply an authorized working copy outside OneDrive or an explicit owner exception; no second task started.
 
 Documentation-only blocker report; pnpm typecheck/test/build not run because no code changed. No OneDrive access, archive changes, production writes, protected portfolio/covers edits or publication. Commit uses [skip ci] to avoid triggering deployment.
+
+
+## Codex scheduled run blocked (2026-12-26 10:12 +04:00)
+
+Both git pull --ff-only and pre-edit git pull --rebase report already up to date. The first open Codex task remains the local-library unknown-folder fix, marked [~]. Its target worktree is inside the OneDrive checkout excluded by this run; no category-library files exist in the clean clone. Updated only this task's result line. Next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task started, OneDrive access, code/archive changes, production writes, protected portfolio/covers edits or publication. No code changed, so pnpm checks were not run. Documentation commit uses [skip ci].
