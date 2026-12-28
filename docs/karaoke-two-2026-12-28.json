@@ -1,0 +1,116 @@
+[
+  {
+    "id": "eacd09d6-73ac-4c06-a120-a034f533e17c",
+    "folder": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მიყვარდი",
+    "source_receipt_sha256": "01c36734527d8fcbe4454083b9ab3e3770c2a3ae94f15b9135ec8d1dbfc3ac70",
+    "timing_sha256": "d3e0a436e881071311380202e82ee45d5f3cb12b26529a0a52b76bcfc0e9c2cc",
+    "audio_sha256": "45619f331bc4769543e2108a2fcc8017c29f8050837d3f1c51e21eedfac001f5",
+    "existing_video_sha256": {},
+    "title": "მიყვარდი",
+    "timing_source": "whisper alignment, full lyrics {'words': 212, 'matched': 134, 'whisper_words': 152}",
+    "line_count": 88,
+    "uncovered_vocal_activity_seconds": 4.46,
+    "uncovered_contiguous_regions_over_1s": [
+      [
+        126.62,
+        127.98
+      ],
+      [
+        222.66,
+        223.76
+      ],
+      [
+        225.2,
+        227.2
+      ]
+    ],
+    "long_lines_over_15s": [
+      {
+        "line": 35,
+        "start": 159.07,
+        "end": 174.475
+      },
+      {
+        "line": 36,
+        "start": 174.475,
+        "end": 192.162
+      },
+      {
+        "line": 37,
+        "start": 192.162,
+        "end": 208.138
+      }
+    ],
+    "syllables_under_100ms": 81,
+    "syllables_over_3s": 8,
+    "files": [
+      {
+        "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მიყვარდი\\karaoke_vocal.mp4",
+        "checked_path": "D:\\Prog\\_codex\\site\\tmp\\karaoke-two-20261228\\karaoke_vocal.mp4",
+        "bytes": 17339638,
+        "sha256": "b8133444fb2d15feb018934c098dc3e5f65d5e62127aad541f7913f0460a8d45",
+        "duration": 377.56,
+        "full_decode": "pass"
+      },
+      {
+        "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\მიყვარდი\\karaoke_minus.mp4",
+        "checked_path": "D:\\Prog\\_codex\\site\\tmp\\karaoke-two-20261228\\karaoke_minus.mp4",
+        "bytes": 17339901,
+        "sha256": "fbe9d883236a80881c8aab99d845b9f8f63af7a24198fe53ca30ddd51183f93a",
+        "duration": 377.56,
+        "full_decode": "pass"
+      }
+    ],
+    "updated_source_receipt_sha256": "c35548aa372adc4b3710807d8cb51f2c7d7470d725aa1068897e02defaadb812",
+    "stem_paths": {
+      "vocals.wav": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\stems_auto\\miyvardi_codex_20261228\\vocals.wav",
+      "no_vocals.wav": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\stems_auto\\miyvardi_codex_20261228\\no_vocals.wav"
+    }
+  },
+  {
+    "id": "1829ca46-999c-4702-ba35-6a8b26567886",
+    "folder": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\როცა_ძალიან_მოგენატრები",
+    "source_receipt_sha256": "f32334b14fe4012081aed141add3a12fb44e6b329f38b17c60ce06081306954f",
+    "timing_sha256": "3f9299b4bd5d2c37e5aa058af211c1583efe8856c6dc59dc843ca49253e35d30",
+    "audio_sha256": "b7ae6fefdfab25d8997c297397760900cd3cba67a5e3373ec95979287448d749",
+    "existing_video_sha256": {
+      "karaoke_minus.mp4": "05e176c1e9f7f31976b6e70bdb0ddd6b2d7ac1edc9925276bb8d2d51bbcceb4c",
+      "karaoke_vocal.mp4": "69c0a33c35ad4ad79e40d59339ff19fc0efb931549d2585391a4486f2d51326c"
+    },
+    "title": "როცა ძალიან მოგენატრები",
+    "timing_source": "clip_karaoke 2026-12-26: Whisper + vocal stem, repeats included, NOT listened {'lines': 20, 'poem': 20, 'guess': 3, 'match': 0.87, 'cover': 0.94, 'gap': 5.8, 'fast': 0, 'poem_used': 1.0, 'ok': True}",
+    "line_count": 20,
+    "uncovered_vocal_activity_seconds": 6.34,
+    "uncovered_contiguous_regions_over_1s": [
+      [
+        92.84,
+        95.76
+      ],
+      [
+        96.36,
+        98.64
+      ]
+    ],
+    "long_lines_over_15s": [],
+    "syllables_under_100ms": 12,
+    "syllables_over_3s": 0,
+    "files": [
+      {
+        "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\როცა_ძალიან_მოგენატრები\\karaoke_vocal.mp4",
+        "checked_path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\როცა_ძალიან_მოგენატრები\\karaoke_vocal.mp4",
+        "bytes": 69954084,
+        "sha256": "69c0a33c35ad4ad79e40d59339ff19fc0efb931549d2585391a4486f2d51326c",
+        "duration": 187.466667,
+        "full_decode": "pass"
+      },
+      {
+        "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\როცა_ძალიან_მოგენატრები\\karaoke_minus.mp4",
+        "checked_path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\როცა_ძალიან_მოგენატრები\\karaoke_minus.mp4",
+        "bytes": 69971893,
+        "sha256": "05e176c1e9f7f31976b6e70bdb0ddd6b2d7ac1edc9925276bb8d2d51bbcceb4c",
+        "duration": 187.466667,
+        "full_decode": "pass"
+      }
+    ]
+  }
+]
