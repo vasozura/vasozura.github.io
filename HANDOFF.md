@@ -806,3 +806,10 @@ Pulled --ff-only and pre-edit --rebase successfully; both already up to date aft
 ## Codex scheduled run blocked (2026-12-28 00:57 +04:00)
 
 Pulled --ff-only and pre-edit --rebase successfully; both already up to date after authorized Git metadata access. Continued only the first open Codex task, the local-library unknown-folder fix. It remains [~]: its target files are in the OneDrive checkout explicitly excluded by this run, and no category-library files exist in this clean clone. Updated only its result timestamp. Next for Claude/owner: provide an authorized working copy outside OneDrive or an explicit owner exception. No second task or OneDrive access. Documentation only; no code/archive/production/protected-file changes or publication; pnpm checks not run because no code changed. Commit uses [skip ci].
+
+
+## Codex poetry metadata checkpoint (2026-12-28)
+
+Pulled --ff-only and pre-edit --rebase in the clean clone. Worked only on the first open Codex task, poetry. Pushed code/evidence checkpoint 3c04f0c [skip ci]: Claude's 35 verified entries, Sapo, Berdia's recorded permission and four newly sourced records; numeric Word headings, explicit source aliases, hash-bound editorial review and labelled assessment-tail handling. Same 204 sources: local candidates 15 poets / 1,183 poems → 57 / 2,240. All source hashes unchanged; repeat import byte-identical. 11 Python regressions, 491 project tests, pnpm typecheck and build pass. Locked dependencies restored without lockfile changes; checks needed normal Git/temp/dependency-store permissions outside the restricted sandbox.
+
+Task remains [~]: 1,014 held items / 147 source files still need identity/date/translator evidence or owner permission; 53 candidate bodies retain ambiguous assessment markers for manual review. Evidence and next steps: docs/poetry/2026-12-28-metadata-checkpoint.md and docs/poetry/needs-permission.md. Staged corpus stays in ignored tmp/poetry-20261228/after; no public corpus changes or scheduled sync invocation. Nothing published/uploaded, no production DB or protected portfolio/covers edits, no OneDrive access and no second task. Code checkpoint push succeeded.
