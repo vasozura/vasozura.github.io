@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-28",
+  "session": 2,
+  "ordering": "ledger.done at descending; stable insertion order on ties; continued after dffb03de",
+  "ledger_total": 66,
+  "previous_decisions": 33,
+  "new_decisions": 33,
+  "new_plans": 0,
+  "total_existing_plans": 5,
+  "remaining_eligible_verified_songs": 0,
+  "sources": [
+    {
+      "path": "D:\\ComposerArchive\\00_INBOX\\suno_downloads\\ledger.json",
+      "sha256": "4c34603a316b53d3024f81dcc03a92e44caba8f3f0d41ef5ac7bf1c365a2bb4a"
+    },
+    {
+      "path": "D:\\Prog\\MusicToVideo\\Library\\clips\\library_index.json",
+      "sha256": "4e5c8df0a8a7203eb66c04571dec6266445b1dec66b4c7b0340876da01363021"
+    },
+    {
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\catalog\\catalog.json",
+      "sha256": "e8ee3b9b777ad9b96d72d251da28874d7db6087f8175c4ad12333e1340d2e0d5"
+    },
+    {
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\yt_alexandria_state.json",
+      "sha256": "cc2a1487ec466ddfc88b74f93bb88f12fea2c809272bdac05aed0205edd84fb8"
+    },
+    {
+      "path": "D:\\Prog\\YT_Upload\\slides_state.json",
+      "sha256": "c71ce33e12a42b64c90b44169897c4d11d5a89ed33ad7d6dbd55f0d38f6eefe2"
+    },
+    {
+      "path": "D:\\Prog\\YT_Upload\\youtube_upload\\slides_state.json",
+      "sha256": "9e460d78b9a03bbd747b2068ff8209bac2c4a17587c94919132619b5cb5007ac"
+    }
+  ],
+  "prior_selection_audit_sha256": "6b890218e9c9ce73c346558cd892604ea0951e2b1139584eeb4d61fa0fb82e98",
+  "remaining_ledger_audit": [
+    {
+      "suno_id": "06010dd7-006e-4520-9afa-ac82fbf4f46e",
+      "title": "Dos Palabras",
+      "at": "2026-12-07 21:48",
+      "ledger_note": "already present; matched by title - version not verified",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "https://www.youtube.com/watch?v=6Zj1fNxABNg",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "9567c696-44fc-4d94-b25d-05b31433666c",
+      "title": "ос-тавь сле-д люб-ви",
+      "at": "2026-12-07 21:48",
+      "ledger_note": "already present; matched by title - version not verified",
+      "decision": "held",
+      "reason": "Ledger explicitly says title-matched audio, version not verified. Do not build an exact-Published plan from this audio until its identity is verified. Related title oставь след любви has catalog video Hjn62A3HSqA, but identity with this take is not established.",
+      "required": "Claude/owner: verify exact Published audio for 9567c696 or confirm existing video covers this song.",
+      "clip_library_matches": 103
+    },
+    {
+      "suno_id": "7df47c95-5563-4450-bbbd-0756d6e3336a",
+      "title": "Masks",
+      "at": "2026-12-07 21:48",
+      "ledger_note": "already present; matched by title - version not verified",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "Library/outputs/final/96127ad7_FHD.mp4; https://www.youtube.com/watch?v=8iKVHQnHzf4",
+      "clip_library_matches": 1354
+    },
+    {
+      "suno_id": "4a2aece9-f2ef-41c1-89ee-353918c99837",
+      "title": "ამოდის მთვარე, პირ-მომცინარე",
+      "at": "2026-12-05 21:48",
+      "ledger_note": "already present",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "MP4/22a75c53_FHD.mp4; https://www.youtube.com/watch?v=Hh0zff9_77I",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "8410d794-7a92-4ed6-95ae-57bf939efb9f",
+      "title": "ვალერიან გაფრინდაშვილი — მიზეზიანი ტრფობა",
+      "at": "2026-12-05 21:48",
+      "ledger_note": "already present",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "MP4/afa922f8_FHD.mp4; https://www.youtube.com/watch?v=WruI_fR80JU",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "12ac1ba6-93a1-45e3-9378-42f6e728ef72",
+      "title": "მალე, მალე-",
+      "at": "2026-12-05 21:48",
+      "ledger_note": "already present",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "MP4/5f788019_FHD (1).mp4; https://www.youtube.com/watch?v=jRh7REYFuo4",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "cf403e2e-055f-4d3a-b1a3-b1f1eb5b658d",
+      "title": "მეზვრის ღიღინი - იროდიონ ევდოშვილი",
+      "at": "2026-12-05 21:48",
+      "ledger_note": "already present",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "https://www.youtube.com/watch?v=E5HRvh--66E",
+      "clip_library_matches": 1001
+    },
+    {
+      "suno_id": "8aeefba2-bdfe-4fb4-90f6-4bd79778877d",
+      "title": "ვარდი ატირდა - გრიგოლ აბაშიძე",
+      "at": "2026-12-05 12:44",
+      "ledger_note": "saved when the browser pane was opened (night run had the pane hidden)",
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "vardi_902_FHD.mp4; https://youtu.be/Uuo0HosjhqQ",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "f4a725aa-5041-42f4-8472-d87e16569caf",
+      "title": "ახალ წლის მილოცვა - იოსებ დავითაშვილი",
+      "at": "2026-11-30 21:53",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "milotsva_903_v3_FHD.mp4; https://youtu.be/SYTAlLZOCnE",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "5eff3fc1-d30d-4a61-8f79-01040568de02",
+      "title": "ახალი წელი - შიო მღვიმელი",
+      "at": "2026-11-30 21:50",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "akhaliweli_911_FHD.mp4; https://youtu.be/Azss0uXa39w",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "a91795db-5320-4620-a1cc-6b64eb13bb71",
+      "title": "ღმერთო - პაოლო იაშვილი",
+      "at": "2026-11-28 21:57",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "ghmerto_906_v2_FHD.mp4; https://youtu.be/BM0Clt9XQmQ",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "cfffaee4-8b3f-4d63-b112-e27bd7afb599",
+      "title": "გული გავგზავნე ქვეყნადა - ვაჟა-ფშაველა",
+      "at": "2026-11-28 21:54",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "guli_905_v2_FHD.mp4; https://youtu.be/tNE4geEwCec",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "21cc8902-7699-41af-9f77-431fe23a4082",
+      "title": "ზამთარი - ივანე ყიფიანი",
+      "at": "2026-11-28 21:52",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "zamtkip_904_v2_FHD.mp4; https://youtu.be/TucdjJ702qE",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "b753bed4-fbbc-45f5-9087-7fcfa1a3a1a4",
+      "title": "შენი სიყვარული მშივა — იეთიმ გურჯი",
+      "at": "2026-11-27 22:30",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "mshiva_344_FHD.mp4",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "5d77ce5e-fff2-4470-8714-c4f4bc1d72dd",
+      "title": "ხმით მშვენიერით",
+      "at": "2026-11-27 22:29",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "khmit_343_FHD.mp4",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "f04937d0-beb2-40b5-9f3a-a5f2cd17f0c2",
+      "title": "Kerzenflamme-Geist",
+      "at": "2026-11-27 22:27",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "kerzen_341_FHD.mp4; https://youtu.be/VMUPHylG4yo (same-text alternate take)",
+      "clip_library_matches": 100
+    },
+    {
+      "suno_id": "6697e9b0-5401-4f71-8218-f8ab5a7114c8",
+      "title": "Kerzenflamme-Geist",
+      "at": "2026-11-27 22:26",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "kerzen_341_FHD.mp4; https://youtu.be/VMUPHylG4yo",
+      "clip_library_matches": 100
+    },
+    {
+      "suno_id": "b9780895-0ef7-4975-ac75-379ef0899b03",
+      "title": "სამშობლო უცხოეთში - სიმონ ბერეჟიანი",
+      "at": "2026-11-27 22:24",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "samshob_340_FHD.mp4; https://youtu.be/BvLdcXNmLr0",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "8deb5c70-8063-47d8-a982-0665d7929807",
+      "title": "სიყვარული ჩრდილოეთში - სიმონ ბერეჟიანი",
+      "at": "2026-11-27 22:23",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "chrdilo_339_FHD.mp4; https://youtu.be/KCMGv8bRpyU",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "6aabf9ef-c9d2-49bc-8e1d-5368acf7b769",
+      "title": "შენი თვალები - შალვა კარმელი",
+      "at": "2026-11-27 22:21",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "tvalebi_338_FHD.mp4; https://youtu.be/pzt2S-1nVkE",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "1e6463d2-39e5-446d-951a-89ce5884b2de",
+      "title": "გოგოს ჭირიმე - რაფიელ ერისთავი",
+      "at": "2026-11-27 22:20",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "gogos_337_v2_FHD.mp4; https://youtu.be/C_eBEhVnrQ8",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "96adcb66-f214-4e9f-8eef-1567dbb31241",
+      "title": "მთვრალი თვალები - შალვა კარმელი",
+      "at": "2026-11-27 22:15",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "mtvrali_336_FHD.mp4; https://youtu.be/x8QEIou5Ng4",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "e4ac3b07-8b2d-4a2e-9a05-ca15f266c21e",
+      "title": "სიმღერა - რაფიელ ერისთავი",
+      "at": "2026-11-27 22:12",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "simghb_335_FHD.mp4; https://youtu.be/t380dKKLhdw",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "5ba15ddd-d1b1-4b08-999f-26a12ac3fa95",
+      "title": "სიმღერა - რაფიელ ერისთავი",
+      "at": "2026-11-27 22:10",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "simgha_334_FHD.mp4; https://youtu.be/WxsMlkxA7gk",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "c50cc454-deae-488a-a18d-94d2a2c1cb6e",
+      "title": "სიმღერა - გიორგი შარვაშიძე",
+      "at": "2026-11-27 22:08",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "simghsh_333_FHD.mp4; https://youtu.be/ayvTkgTDZFc",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "c0b8303b-3ffb-4cb5-85d4-963bb08aabe9",
+      "title": "ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე",
+      "at": "2026-11-27 22:05",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "mtsodnoda_332_FHD.mp4; https://youtu.be/qbPE43-YhmM",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "1ace504d-69b2-4370-a481-56ed9e28e297",
+      "title": "გასათხოვარს - გიორგი შარვაშიძე",
+      "at": "2026-11-27 22:03",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "gasatkh_331_v3_FHD.mp4; https://youtu.be/uxW_KH_52Js",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "3f2a4f58-2dda-4a8b-82cf-efa2564b376d",
+      "title": "ლერწამი - სოფო მგელაძე",
+      "at": "2026-11-27 22:01",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "lertsami_330_FHD.mp4; https://youtu.be/tkHs5N_v7ko",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "d09ba33b-49bb-421d-b1d0-7d73bc6dcdcf",
+      "title": "თეთრი გედი - სოფო მგელაძე",
+      "at": "2026-11-27 21:59",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "gedi_329_FHD.mp4; https://youtu.be/A_bHTPr_7Xw",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "42b3b724-5c2c-4293-a4d5-1dd37585643f",
+      "title": "არაფერია - ალექსანდრე საჯაია",
+      "at": "2026-11-27 21:56",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "araferia_328_FHD.mp4; https://youtu.be/oUboN7wtMCs",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "03eb2741-f6e0-463a-825b-f5b3a7fc909d",
+      "title": "ახალი წელი კახელებთან - ალექსანდრე საჯაია",
+      "at": "2026-11-27 21:54",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "kakhel_327_v2_FHD.mp4; https://youtu.be/WKMXSYJMNx4",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "720c6033-4ca6-44bc-92ae-be39ba810460",
+      "title": "თოვლი თოვს - ალექსანდრე საჯაია",
+      "at": "2026-11-27 21:53",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "tovli_326_v2_FHD.mp4; https://youtu.be/ut-JUtkxCV0",
+      "clip_library_matches": 0
+    },
+    {
+      "suno_id": "d5a565d0-ef3c-46b1-a941-280b90efb465",
+      "title": "ცისარტყელა - ალექსანდრე საჯაია",
+      "at": "2026-11-27 18:08",
+      "ledger_note": null,
+      "decision": "skipped_finished",
+      "reason": "Existing full-song video or same-text finished take; no duplicate prompt package.",
+      "evidence": "tsisart_325_FHD.mp4; https://youtu.be/gY-UBfDW2gE",
+      "clip_library_matches": 0
+    }
+  ],
+  "local_finished_outputs": [
+    {
+      "suno_id": "b753bed4-fbbc-45f5-9087-7fcfa1a3a1a4",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\mshiva_344_FHD.mp4",
+      "size": 296852460,
+      "sha256": "e3ef27842da1052e3c25177e53de3f547b88d4a02a688f5a604508434d929744",
+      "duration_seconds": 231.97,
+      "streams": "H.264 1920x1080 + audio",
+      "source_audio_assets": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\344 - შენი სიყვარული მშივა — იეთიმ გურჯი\\audio\\original.mp3",
+          "duration_seconds": 231.984
+        },
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\344 - შენი სიყვარული მშივა — იეთიმ გურჯი\\audio\\original.wav",
+          "duration_seconds": 231.96
+        }
+      ],
+      "limit": "Container/stream/duration check; no visual or listening certification. Existing finished output; not modified."
+    },
+    {
+      "suno_id": "5d77ce5e-fff2-4470-8714-c4f4bc1d72dd",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\khmit_343_FHD.mp4",
+      "size": 260363425,
+      "sha256": "d7ce6062e658467cd12b519fe3875f2de8aaa65ea8854849e16f392221c00f6a",
+      "duration_seconds": 229.13,
+      "streams": "H.264 1920x1080 + audio",
+      "source_audio_assets": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\343 - ხმით მშვენიერით\\audio\\original.mp3",
+          "duration_seconds": 229.152
+        },
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\343 - ხმით მშვენიერით\\audio\\original.wav",
+          "duration_seconds": 229.12
+        }
+      ],
+      "limit": "Container/stream/duration check; no visual or listening certification. Existing finished output; not modified."
+    }
+  ],
+  "ready_draft_releases": [
+    {
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\releases\\მინდა_იცოდე_რომ_აღარა_ვარ.json",
+      "sha256": "b6f9bd10029573a9ce54288c88486dd0d39e43f9b96d45c62caa66da73fa3833",
+      "title": "მინდა იცოდე რომ აღარა ვარ",
+      "status": "draft",
+      "suno_url": "https://suno.com/song/d21e3fcd-0b39-4ecd-b19b-1683b85bcd35",
+      "decision": "held_rejected_take",
+      "note": "Existing source hold c1234400; do not substitute rejected take."
+    },
+    {
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\distrokid\\releases\\რა_გული_დავაგე_შენად_სარებლად.json",
+      "sha256": "1fd3f0003ab4ca319259a6cd4a43828c89be91fd4505379f1d86188bdba6ef27",
+      "title": "რა გული დავაგე შენად სარებლად",
+      "status": "draft",
+      "suno_url": "",
+      "decision": "already_planned",
+      "note": "Existing package 04 for Published 737d6018; no duplicate."
+    }
+  ],
+  "final_output_inventory": {
+    "count": 224,
+    "sha256": "30620bf02add380658c5f283efc1a9f9bdbd3e8f1d8da3b8862099a6c64503e3"
+  },
+  "blocked_ids": [
+    "c1234400",
+    "9567c696"
+  ],
+  "next": "Skip this task until Claude supplies verified source evidence or adds new Published songs. All other current ledger entries are planned or have finished videos. No third-song source substitution.",
+  "generated_media": false,
+  "gpu_inference": false,
+  "uploads": false,
+  "local_session_audit": "D:/Prog/MusicToVideo/Library/_agent/clip_prompts/selection-audit-session2-2026-12-28.json",
+  "updated_index_sha256": "7ff9891e4fb5b6850c5008d1d39ee28dbc7debd39fa584ff77e46b7c2f8777e7"
+}
