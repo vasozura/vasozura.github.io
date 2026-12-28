@@ -1,5 +1,22 @@
 [
   {
+    "slug": "adam-bobghiashvili-alvaneli",
+    "name": {
+      "ka": "ადამ ბობღიაშვილი-ალვანელი",
+      "en": "Adam Bobghiashvili-Alvaneli"
+    },
+    "birthYear": 1912,
+    "deathYear": 1943,
+    "bio": {
+      "ka": "ადამ ბობღიაშვილი-ალვანელი — ქართველი პოეტი (1912–1943).",
+      "en": "Adam Bobghiashvili-Alvaneli was a Georgian poet (1912–1943)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/24351"
+    ],
+    "poemCount": 11
+  },
+  {
     "slug": "akaki-tsereteli",
     "name": {
       "ka": "აკაკი წერეთელი",
@@ -31,7 +48,42 @@
     "sources": [
       "https://www.georgianencyclopedia.ge/ka/form/21029"
     ],
-    "poemCount": 47
+    "poemCount": 45
+  },
+  {
+    "slug": "aleksandre-sajaia",
+    "name": {
+      "ka": "ალექსანდრე საჯაია",
+      "en": "Aleksandre Sajaia"
+    },
+    "birthYear": 1916,
+    "deathYear": 1944,
+    "bio": {
+      "ka": "ალექსანდრე საჯაია — ქართველი პოეტი (1916–1944).",
+      "en": "Aleksandre Sajaia was a Georgian poet (1916–1944)."
+    },
+    "sources": [
+      "https://geonecropol.ge/aleqsandre-sajaia/",
+      "https://dspace.nplg.gov.ge/handle/1234/200962"
+    ],
+    "poemCount": 16
+  },
+  {
+    "slug": "aleksandre-kazbegi",
+    "name": {
+      "ka": "ალექსანდრე ყაზბეგი",
+      "en": "Aleksandre Kazbegi"
+    },
+    "birthYear": 1848,
+    "deathYear": 1893,
+    "bio": {
+      "ka": "ალექსანდრე ყაზბეგი — ქართველი პოეტი (1848–1893).",
+      "en": "Aleksandre Kazbegi was a Georgian poet (1848–1893)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Kazbegi"
+    ],
+    "poemCount": 14
   },
   {
     "slug": "aleksandre-chavchavadze",
@@ -49,6 +101,23 @@
       "https://www.nplg.gov.ge/chavchavadze/ka/alexandrechav.html"
     ],
     "poemCount": 34
+  },
+  {
+    "slug": "archil-ii",
+    "name": {
+      "ka": "არჩილ II",
+      "en": "Archil II (King of Imereti and Kakheti)"
+    },
+    "birthYear": 1647,
+    "deathYear": 1713,
+    "bio": {
+      "ka": "არჩილ II — ქართველი პოეტი (1647–1713).",
+      "en": "Archil II (King of Imereti and Kakheti) was a Georgian poet (1647–1713)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archil_II"
+    ],
+    "poemCount": 28
   },
   {
     "slug": "barbare-jorjadze",
@@ -85,6 +154,109 @@
     "poemCount": 19
   },
   {
+    "slug": "berdia-beriashvili",
+    "name": {
+      "ka": "ბერდია ბერიაშვილი",
+      "en": "Berdia Beriashvili"
+    },
+    "birthYear": 1938,
+    "deathYear": null,
+    "bio": {
+      "ka": "ბერდია ბერიაშვილი ქართველი პოეტია. ლექსების გამოქვეყნების ნებართვა მფლობელმა 2026 წლის 12 დეკემბერს დაადასტურა.",
+      "en": "Berdia Beriashvili is a Georgian poet. The owner recorded his permission to publish the poems on 12 December 2026."
+    },
+    "sources": [
+      "https://tsu.ge/en/library/lib-authors/42190"
+    ],
+    "poemCount": 63
+  },
+  {
+    "slug": "besiki",
+    "name": {
+      "ka": "ბესიკი (ბესარიონ გაბაშვილი)",
+      "en": "Besiki (Besarion Gabashvili)"
+    },
+    "birthYear": 1750,
+    "deathYear": 1791,
+    "bio": {
+      "ka": "ბესიკი (ბესარიონ გაბაშვილი) — ქართველი პოეტი (1750–1791).",
+      "en": "Besiki (Besarion Gabashvili) was a Georgian poet (1750–1791)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Besiki"
+    ],
+    "poemCount": 65
+  },
+  {
+    "slug": "giorgi-nafetvaridze",
+    "name": {
+      "ka": "გიორგი ნაფეტვარიძე",
+      "en": "Giorgi Napetvaridze"
+    },
+    "birthYear": 1919,
+    "deathYear": 1942,
+    "bio": {
+      "ka": "გიორგი ნაფეტვარიძე ქართველი პოეტი იყო (1919–1942).",
+      "en": "Giorgi Napetvaridze was a Georgian poet (1919–1942)."
+    },
+    "sources": [
+      "https://dlab.ug.edu.ge/authors/detail/8091"
+    ],
+    "poemCount": 9
+  },
+  {
+    "slug": "giorgi-sharvashidze",
+    "name": {
+      "ka": "გიორგი შარვაშიძე",
+      "en": "Giorgi Sharvashidze"
+    },
+    "birthYear": 1846,
+    "deathYear": 1918,
+    "bio": {
+      "ka": "გიორგი შარვაშიძე — ქართველი პოეტი (1846–1918).",
+      "en": "Giorgi Sharvashidze was a Georgian poet (1846–1918)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giorgi_Mikhailovitch_Sharvashidze",
+      "https://www.wikiwand.com/en/articles/Giorgi_Mikhailovitch_Shervashidze"
+    ],
+    "poemCount": 14
+  },
+  {
+    "slug": "grigol-orbeliani",
+    "name": {
+      "ka": "გრიგოლ ორბელიანი",
+      "en": "Grigol Orbeliani"
+    },
+    "birthYear": 1804,
+    "deathYear": 1883,
+    "bio": {
+      "ka": "გრიგოლ ორბელიანი — ქართველი პოეტი (1804–1883).",
+      "en": "Grigol Orbeliani was a Georgian poet (1804–1883)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grigol_Orbeliani"
+    ],
+    "poemCount": 39
+  },
+  {
+    "slug": "davit-givishvili",
+    "name": {
+      "ka": "დავით გივიშვილი",
+      "en": "Davit Givishvili"
+    },
+    "birthYear": 1850,
+    "deathYear": 1916,
+    "bio": {
+      "ka": "დავით გივიშვილი — ქართველი პოეტი (1850–1916).",
+      "en": "Davit Givishvili was a Georgian poet (1850–1916)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/25267"
+    ],
+    "poemCount": 4
+  },
+  {
     "slug": "davit-guramishvili",
     "name": {
       "ka": "დავით გურამიშვილი",
@@ -100,6 +272,93 @@
       "https://manuscripts.archive.gov.ge/ka/person/show/1276"
     ],
     "poemCount": 61
+  },
+  {
+    "slug": "davit-machabeli",
+    "name": {
+      "ka": "დავით მაჩაბელი",
+      "en": "Davit Machabeli"
+    },
+    "birthYear": 1814,
+    "deathYear": 1873,
+    "bio": {
+      "ka": "დავით მაჩაბელი — ქართველი პოეტი (1814–1873).",
+      "en": "Davit Machabeli was a Georgian poet (1814–1873)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/ka/pdf-export/30160"
+    ],
+    "poemCount": 12
+  },
+  {
+    "slug": "dimitri-machkhaneli",
+    "name": {
+      "ka": "დიმიტრი მაჩხანელი",
+      "en": "Dimitri Machkhaneli"
+    },
+    "birthYear": 1861,
+    "deathYear": 1903,
+    "bio": {
+      "ka": "დიმიტრი მაჩხანელი — ქართველი პოეტი (1861–1903).",
+      "en": "Dimitri Machkhaneli was a Georgian poet (1861–1903)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/12249?locale=en",
+      "https://dspace.nplg.gov.ge/handle/1234/4347"
+    ],
+    "poemCount": 7
+  },
+  {
+    "slug": "დომენტი-თომაშვილი",
+    "name": {
+      "ka": "დომენტი თომაშვილი",
+      "en": "Domenti Tomashvili"
+    },
+    "birthYear": 1876,
+    "deathYear": 1952,
+    "bio": {
+      "ka": "დომენტი თომაშვილი — ქართველი პოეტი (1876–1952).",
+      "en": "Domenti Tomashvili was a Georgian poet (1876–1952)."
+    },
+    "sources": [
+      "https://dlab.ug.edu.ge/authors/detail/5846"
+    ],
+    "poemCount": 14
+  },
+  {
+    "slug": "dominika-eristavi",
+    "name": {
+      "ka": "დომინიკა ერისთავი",
+      "en": "Dominika Eristavi (Gandegili)"
+    },
+    "birthYear": 1864,
+    "deathYear": 1929,
+    "bio": {
+      "ka": "დომინიკა ერისთავი — ქართველი პოეტი (1864–1929).",
+      "en": "Dominika Eristavi (Gandegili) was a Georgian poet (1864–1929)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/ka/form/24730",
+      "https://en.wikipedia.org/wiki/List_of_Georgian_writers"
+    ],
+    "poemCount": 11
+  },
+  {
+    "slug": "dutu-megreli",
+    "name": {
+      "ka": "დუტუ მეგრელი",
+      "en": "Dutu Megreli"
+    },
+    "birthYear": 1867,
+    "deathYear": 1938,
+    "bio": {
+      "ka": "დუტუ მეგრელი — ქართველი პოეტი (1867–1938).",
+      "en": "Dutu Megreli was a Georgian poet (1867–1938)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/30522"
+    ],
+    "poemCount": 46
   },
   {
     "slug": "valerian-gaprindashvili",
@@ -119,6 +378,23 @@
     "poemCount": 105
   },
   {
+    "slug": "vanler-daiseli",
+    "name": {
+      "ka": "ვანლერ დაისელი",
+      "en": "Vanler Daiseli"
+    },
+    "birthYear": 1901,
+    "deathYear": 1937,
+    "bio": {
+      "ka": "ვანლერ დაისელი — ქართველი პოეტი (1901–1937).",
+      "en": "Vanler Daiseli was a Georgian poet (1901–1937)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/ka/form/2162"
+    ],
+    "poemCount": 10
+  },
+  {
     "slug": "vazha-pshavela",
     "name": {
       "ka": "ვაჟა-ფშაველა",
@@ -133,7 +409,145 @@
     "sources": [
       "https://www.nplg.gov.ge/bios/ka/00000741"
     ],
-    "poemCount": 97
+    "poemCount": 93
+  },
+  {
+    "slug": "varlam-rukhadze",
+    "name": {
+      "ka": "ვარლამ რუხაძე",
+      "en": "Varlam Rukhadze"
+    },
+    "birthYear": 1874,
+    "deathYear": 1935,
+    "bio": {
+      "ka": "ვარლამ რუხაძე — ქართველი პოეტი (1874–1935).",
+      "en": "Varlam Rukhadze was a Georgian poet (1874–1935)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/503970"
+    ],
+    "poemCount": 16
+  },
+  {
+    "slug": "vakhtang-vi",
+    "name": {
+      "ka": "ვახტანგ VI",
+      "en": "Vakhtang VI"
+    },
+    "birthYear": 1675,
+    "deathYear": 1737,
+    "bio": {
+      "ka": "ვახტანგ VI — ქართველი პოეტი (1675–1737).",
+      "en": "Vakhtang VI was a Georgian poet (1675–1737)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vakhtang_VI_of_Kartli"
+    ],
+    "poemCount": 14
+  },
+  {
+    "slug": "vakhtang-orbeliani",
+    "name": {
+      "ka": "ვახტანგ ორბელიანი",
+      "en": "Vakhtang Orbeliani"
+    },
+    "birthYear": 1812,
+    "deathYear": 1890,
+    "bio": {
+      "ka": "ვახტანგ ორბელიანი — ქართველი პოეტი (1812–1890).",
+      "en": "Vakhtang Orbeliani was a Georgian poet (1812–1890)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vakhtang_Orbeliani"
+    ],
+    "poemCount": 16
+  },
+  {
+    "slug": "vladimer-ubilava",
+    "name": {
+      "ka": "ვლადიმერ უბილავა",
+      "en": "Vladimer Ubilava"
+    },
+    "birthYear": 1914,
+    "deathYear": 1942,
+    "bio": {
+      "ka": "ვლადიმერ უბილავა — ქართველი პოეტი (1914–1942).",
+      "en": "Vladimer Ubilava was a Georgian poet (1914–1942)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/205571?locale=en",
+      "https://sputnik-georgia.com/20210508/frontze-dagupuli-qartveli-poetebi-245178942.html"
+    ],
+    "poemCount": 23
+  },
+  {
+    "slug": "tedo-razikashvili",
+    "name": {
+      "ka": "თედო რაზიკაშვილი",
+      "en": "Tedo Razikashvili"
+    },
+    "birthYear": 1869,
+    "deathYear": 1922,
+    "bio": {
+      "ka": "თედო რაზიკაშვილი — ქართველი პოეტი (1869–1922).",
+      "en": "Tedo Razikashvili was a Georgian poet (1869–1922)."
+    },
+    "sources": [
+      "https://www.antinikotini.com/b-a/tedo-razikashvili",
+      "https://webmix.ge/tedo1/natesavebi.html"
+    ],
+    "poemCount": 16
+  },
+  {
+    "slug": "teimuraz-i",
+    "name": {
+      "ka": "თეიმურაზ I",
+      "en": "Teimuraz I"
+    },
+    "birthYear": 1589,
+    "deathYear": 1663,
+    "bio": {
+      "ka": "თეიმურაზ I — ქართველი პოეტი (1589–1663).",
+      "en": "Teimuraz I was a Georgian poet (1589–1663)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teimuraz_I"
+    ],
+    "poemCount": 12
+  },
+  {
+    "slug": "teimuraz-ii",
+    "name": {
+      "ka": "თეიმურაზ II",
+      "en": "Teimuraz II"
+    },
+    "birthYear": 1695,
+    "deathYear": 1762,
+    "bio": {
+      "ka": "თეიმურაზ II — ქართველი პოეტი (1695–1762).",
+      "en": "Teimuraz II was a Georgian poet (1695–1762)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teimuraz_II_of_Kakheti"
+    ],
+    "poemCount": 8
+  },
+  {
+    "slug": "ietim-gurji",
+    "name": {
+      "ka": "იეთიმ გურჯი",
+      "en": "Ietim Gurji"
+    },
+    "birthYear": 1875,
+    "deathYear": 1940,
+    "bio": {
+      "ka": "იეთიმ გურჯი — ქართველი პოეტი (1875–1940).",
+      "en": "Ietim Gurji was a Georgian poet (1875–1940)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/form_eng/956"
+    ],
+    "poemCount": 39
   },
   {
     "slug": "ilia-chavchavadze",
@@ -153,6 +567,92 @@
     "poemCount": 59
   },
   {
+    "slug": "ilo-mosashvili",
+    "name": {
+      "ka": "ილო მოსაშვილი",
+      "en": "Ilo Mosashvili"
+    },
+    "birthYear": 1896,
+    "deathYear": 1954,
+    "bio": {
+      "ka": "ილო მოსაშვილი — ქართველი პოეტი (1896–1954).",
+      "en": "Ilo Mosashvili was a Georgian poet (1896–1954)."
+    },
+    "sources": [
+      "https://www.wikiwand.com/en/articles/Ilo_Mosashvili"
+    ],
+    "poemCount": 17
+  },
+  {
+    "slug": "ioseb-bakradze",
+    "name": {
+      "ka": "იოსებ ბაქრაძე",
+      "en": "Ioseb Bakradze"
+    },
+    "birthYear": 1850,
+    "deathYear": 1904,
+    "bio": {
+      "ka": "იოსებ ბაქრაძე — ქართველი პოეტი (1850–1904).",
+      "en": "Ioseb Bakradze was a Georgian poet (1850–1904)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/23608"
+    ],
+    "poemCount": 29
+  },
+  {
+    "slug": "ioseb-davitashvili",
+    "name": {
+      "ka": "იოსებ დავითაშვილი",
+      "en": "Ioseb Davitashvili"
+    },
+    "birthYear": 1850,
+    "deathYear": 1887,
+    "bio": {
+      "ka": "იოსებ დავითაშვილი — ქართველი პოეტი (1850–1887).",
+      "en": "Ioseb Davitashvili was a Georgian poet (1850–1887)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/28486"
+    ],
+    "poemCount": 37
+  },
+  {
+    "slug": "irodion-evdoshvili",
+    "name": {
+      "ka": "იროდიონ ევდოშვილი",
+      "en": "Irodion Evdoshvili"
+    },
+    "birthYear": 1873,
+    "deathYear": 1916,
+    "bio": {
+      "ka": "იროდიონ ევდოშვილი — ქართველი პოეტი (1873–1916).",
+      "en": "Irodion Evdoshvili was a Georgian poet (1873–1916)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/146988"
+    ],
+    "poemCount": 60
+  },
+  {
+    "slug": "kote-makashvili",
+    "name": {
+      "ka": "კოტე მაყაშვილი",
+      "en": "Kote Makashvili"
+    },
+    "birthYear": 1875,
+    "deathYear": 1927,
+    "bio": {
+      "ka": "კოტე მაყაშვილი — ქართველი პოეტი (1875–1927).",
+      "en": "Kote Makashvili was a Georgian poet (1875–1927)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/30142",
+      "https://parliament.ge/en/media/news/parlamentshi-kote-maqashvilis-150-tslis-iubilesadmi-midzghvnili-ghonisdzieba-gaimarta"
+    ],
+    "poemCount": 22
+  },
+  {
     "slug": "lado-asatiani",
     "name": {
       "ka": "ლადო ასათიანი",
@@ -170,6 +670,24 @@
     "poemCount": 85
   },
   {
+    "slug": "mamia-gurieli",
+    "name": {
+      "ka": "მამია გურიელი",
+      "en": "Mamia Gurieli"
+    },
+    "birthYear": 1836,
+    "deathYear": 1891,
+    "bio": {
+      "ka": "მამია გურიელი — ქართველი პოეტი (1836–1891).",
+      "en": "Mamia Gurieli was a Georgian poet (1836–1891)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/form_eng/685",
+      "https://georgianencyclopedia.ge/en/pdf-export/26949"
+    ],
+    "poemCount": 4
+  },
+  {
     "slug": "mirza-gelovani",
     "name": {
       "ka": "მირზა გელოვანი",
@@ -184,7 +702,43 @@
     "sources": [
       "https://dspace.nplg.gov.ge/handle/1234/97661"
     ],
-    "poemCount": 77
+    "poemCount": 76
+  },
+  {
+    "slug": "mikha-khelashvili",
+    "name": {
+      "ka": "მიხა ხელაშვილი",
+      "en": "Mikha Khelashvili"
+    },
+    "birthYear": 1900,
+    "deathYear": 1925,
+    "bio": {
+      "ka": "მიხა ხელაშვილი — ქართველი პოეტი (1900–1925).",
+      "en": "Mikha Khelashvili was a Georgian poet (1900–1925)."
+    },
+    "sources": [
+      "https://geonecropol.ge/mixa-xelashvili/",
+      "https://www.primetime.ge/news/kultura/mikha-khelashvilis-aqamde-utsnobi-faqti-25-ianvari-ert-dghes-dabadebul-gardatsvlili-poetis-dghea",
+      "https://dspace.nplg.gov.ge/handle/1234/231505"
+    ],
+    "poemCount": 32
+  },
+  {
+    "slug": "nikolo-mitsishvili",
+    "name": {
+      "ka": "ნიკოლო მიწიშვილი",
+      "en": "Nikolo Mitsishvili"
+    },
+    "birthYear": 1896,
+    "deathYear": 1937,
+    "bio": {
+      "ka": "ნიკოლო მიწიშვილი — ქართველი პოეტი (1896–1937).",
+      "en": "Nikolo Mitsishvili was a Georgian poet (1896–1937)."
+    },
+    "sources": [
+      "https://intelekti.ge/author.php?id=32"
+    ],
+    "poemCount": 42
   },
   {
     "slug": "nikoloz-baratashvili",
@@ -204,6 +758,24 @@
     "poemCount": 65
   },
   {
+    "slug": "noe-chkhikvadze",
+    "name": {
+      "ka": "ნოე ჩხიკვაძე",
+      "en": "Noe Chkhikvadze"
+    },
+    "birthYear": 1883,
+    "deathYear": 1920,
+    "bio": {
+      "ka": "ნოე ჩხიკვაძე — ქართველი პოეტი (1883–1920).",
+      "en": "Noe Chkhikvadze was a Georgian poet (1883–1920)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/500043",
+      "https://dspace.nplg.gov.ge/handle/1234/1884"
+    ],
+    "poemCount": 13
+  },
+  {
     "slug": "paolo-iashvili",
     "name": {
       "ka": "პაოლო იაშვილი",
@@ -218,7 +790,24 @@
     "sources": [
       "https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"
     ],
-    "poemCount": 80
+    "poemCount": 63
+  },
+  {
+    "slug": "razden-gvetadze",
+    "name": {
+      "ka": "რაჟდენ გვეტაძე",
+      "en": "Razhden Gvetadze"
+    },
+    "birthYear": 1897,
+    "deathYear": 1952,
+    "bio": {
+      "ka": "რაჟდენ გვეტაძე — ქართველი პოეტი (1897–1952).",
+      "en": "Razhden Gvetadze was a Georgian poet (1897–1952)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Razhden_Gvetadze"
+    ],
+    "poemCount": 48
   },
   {
     "slug": "rafiel-eristavi",
@@ -235,7 +824,75 @@
     "sources": [
       "https://www.nplg.gov.ge/ilia/ka/00001081"
     ],
-    "poemCount": 93
+    "poemCount": 92
+  },
+  {
+    "slug": "sandro-tsirekidze",
+    "name": {
+      "ka": "სანდრო ცირეკიძე",
+      "en": "Sandro Tsirekidze"
+    },
+    "birthYear": 1894,
+    "deathYear": 1923,
+    "bio": {
+      "ka": "სანდრო ცირეკიძე — ქართველი პოეტი (1894–1923).",
+      "en": "Sandro Tsirekidze was a Georgian poet (1894–1923)."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandro_Tsirekidze"
+    ],
+    "poemCount": 11
+  },
+  {
+    "slug": "sapo-mgeladze",
+    "name": {
+      "ka": "საფო მგელაძე-გიგინეიშვილი",
+      "en": "Sapo Mgeladze-Gigineishvili"
+    },
+    "birthYear": 1894,
+    "deathYear": 1936,
+    "bio": {
+      "ka": "საფო მგელაძე-გიგინეიშვილი ქართველი პოეტი და ბელეტრისტი იყო (1894–1936).",
+      "en": "Sapo Mgeladze-Gigineishvili was a Georgian poet and fiction writer (1894–1936)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/205209"
+    ],
+    "poemCount": 27
+  },
+  {
+    "slug": "silovan-khundadze",
+    "name": {
+      "ka": "სილოვან ხუნდაძე",
+      "en": "Silovan Khundadze"
+    },
+    "birthYear": 1860,
+    "deathYear": 1928,
+    "bio": {
+      "ka": "სილოვან ხუნდაძე — ქართველი პოეტი (1860–1928).",
+      "en": "Silovan Khundadze was a Georgian poet (1860–1928)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/899"
+    ],
+    "poemCount": 4
+  },
+  {
+    "slug": "solomon-razmadze",
+    "name": {
+      "ka": "სოლომონ რაზმაძე",
+      "en": "Solomon Razmadze"
+    },
+    "birthYear": 1797,
+    "deathYear": 1860,
+    "bio": {
+      "ka": "სოლომონ რაზმაძე — ქართველი პოეტი (1797–1860).",
+      "en": "Solomon Razmadze was a Georgian poet (1797–1860)."
+    },
+    "sources": [
+      "https://dspace.nplg.gov.ge/handle/1234/1472"
+    ],
+    "poemCount": 12
   },
   {
     "slug": "terenti-graneli",
@@ -252,7 +909,7 @@
     "sources": [
       "https://www.nplg.gov.ge/bios/en/00000816/"
     ],
-    "poemCount": 204
+    "poemCount": 202
   },
   {
     "slug": "titsian-tabidze",
@@ -269,6 +926,58 @@
     "sources": [
       "https://archive.gov.ge/ge/pavilioni/represiebi-sakartveloshi-1"
     ],
-    "poemCount": 109
+    "poemCount": 110
+  },
+  {
+    "slug": "shalva-amirejibi",
+    "name": {
+      "ka": "შალვა ამირეჯიბი",
+      "en": "Shalva Amirejibi"
+    },
+    "birthYear": 1887,
+    "deathYear": 1943,
+    "bio": {
+      "ka": "შალვა ამირეჯიბი — ქართველი პოეტი (1887–1943).",
+      "en": "Shalva Amirejibi was a Georgian poet (1887–1943)."
+    },
+    "sources": [
+      "https://www.georgianencyclopedia.ge/en/pdf-export/20494"
+    ],
+    "poemCount": 26
+  },
+  {
+    "slug": "shalva-karmeli",
+    "name": {
+      "ka": "შალვა კარმელი",
+      "en": "Shalva Karmeli"
+    },
+    "birthYear": 1899,
+    "deathYear": 1923,
+    "bio": {
+      "ka": "შალვა კარმელი — ქართველი პოეტი (1899–1923).",
+      "en": "Shalva Karmeli was a Georgian poet (1899–1923)."
+    },
+    "sources": [
+      "https://georgianencyclopedia.ge/en/pdf-export/16849"
+    ],
+    "poemCount": 52
+  },
+  {
+    "slug": "shio-mghvimeli",
+    "name": {
+      "ka": "შიო მღვიმელი",
+      "en": "Shio Mghvimeli"
+    },
+    "birthYear": 1866,
+    "deathYear": 1933,
+    "bio": {
+      "ka": "შიო მღვიმელი — ქართველი პოეტი (1866–1933).",
+      "en": "Shio Mghvimeli was a Georgian poet (1866–1933)."
+    },
+    "sources": [
+      "https://www.allgeo.org/index.php/ka/2018-12-12-16-13-02/2020-01-12-22-04-41",
+      "https://dspace.nplg.gov.ge/handle/1234/186102"
+    ],
+    "poemCount": 55
   }
 ]
