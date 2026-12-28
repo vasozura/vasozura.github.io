@@ -1,0 +1,259 @@
+{
+  "batch": {
+    "date": "2026-12-28",
+    "status": "five-song batch complete; remaining catalog open",
+    "songs": [
+      {
+        "number": 1,
+        "title": "ქარი ბორჯომში",
+        "suno_id": "21593f15-59fc-4b2c-95e1-88f621d2506e",
+        "folder": "01_ქარი ბორჯომში",
+        "clips": 57,
+        "duration": 282.6,
+        "tempo": 129.2,
+        "sections": 15,
+        "lint": [
+          {
+            "check": "noun_gap",
+            "severity": "warn",
+            "message": "57/57 სლოტს ლირიკიდან ვერცერთი კონკრეტული საგანი ამოვიღეთ — სცენა ლირიკას აღარ ეყრდნობა.",
+            "count": 57,
+            "total": 57,
+            "examples": [
+              "#0",
+              "#1",
+              "#2"
+            ]
+          },
+          {
+            "check": "duplicate_scene",
+            "severity": "warn",
+            "message": "16 სლოტი 3 განმეორებულ სცენას იზიარებს.",
+            "count": 16,
+            "total": 57,
+            "examples": [
+              "take the opposite side of the established axis, preserving recognizabl…",
+              "follow the dominant movement from a slightly lower viewpoint, allowing…",
+              "return to a broad concluding angle from farther away, allowing the sce…"
+            ]
+          }
+        ],
+        "sha256": {
+          "analysis.json": "b75ec63d00dddb2ee62f67cca33681d02784c0edd3cc2937298923f7d874d406",
+          "image_queue.zip": "a1c3bbce3b3bf20a673c54a5965e3cbe432e5c6375f1fdae39d2fbc519380e38",
+          "lyrics.source.txt": "78ef119ee927f31b948625cfe496e49bdec6338db32adbcec20086e51f3eb2ef",
+          "montage-prompts.json": "39e92086ea55020c360b3d9068dae32d31e72110eda61e8c894a3c7412639b2f",
+          "prompt-lint.json": "57a50f1a3e8357f7c0db544476b5ca80125918f223317dddb392a116eb231688",
+          "prompts.json": "4c087d1d3a8ff092835b530cb4b8897e72116d03c2395b8f4e6c56b55d3c8a22",
+          "README.md": "751b21fe860597cacb668b2fd56f7d42c057ed1085aba4689716d606d22838d6",
+          "sources.json": "6887f99b23811e75f37c7910b845dfadc15077d534b27d5c1ceb7d4756399931",
+          "storyboard.json": "12c2cfc9a762ecf141a71d131ad0ec13e1398eca4c83d78b59a371b733933110"
+        }
+      },
+      {
+        "number": 2,
+        "title": "ჩიტთა გუნდებით",
+        "suno_id": "5bb31f2e-c7be-40bb-b101-743c1c65d7fd",
+        "folder": "02_ჩიტთა გუნდებით",
+        "clips": 43,
+        "duration": 214.28,
+        "tempo": 152.0,
+        "sections": 6,
+        "lint": [
+          {
+            "check": "noun_gap",
+            "severity": "warn",
+            "message": "43/43 სლოტს ლირიკიდან ვერცერთი კონკრეტული საგანი ამოვიღეთ — სცენა ლირიკას აღარ ეყრდნობა.",
+            "count": 43,
+            "total": 43,
+            "examples": [
+              "#0",
+              "#1",
+              "#2"
+            ]
+          },
+          {
+            "check": "duplicate_scene",
+            "severity": "warn",
+            "message": "10 სლოტი 2 განმეორებულ სცენას იზიარებს.",
+            "count": 10,
+            "total": 43,
+            "examples": [
+              "take the opposite side of the established axis, preserving recognizabl…",
+              "return to a broad concluding angle from farther away, allowing the sce…"
+            ]
+          }
+        ],
+        "sha256": {
+          "analysis.json": "254b8939ada3f4c54e720d9e1e73a40ddad5526181d0bce8e43bc42f10221216",
+          "image_queue.zip": "70c8d6ab9c8ab5b634824b97c6d78b1736d79daec8e2196f030497a6c5726c85",
+          "lyrics.source.txt": "69adba22cf127c83bfab242cd6ffddd5036055bc309e11740884c9accda42df0",
+          "montage-prompts.json": "5502c17a24192910a23ebd4005b58163e1fe6e893afb88339e325e951a84ddce",
+          "prompt-lint.json": "e8ac21f578f1a89600d4d72f3683b9e5574461f92579bf7fa791158d81276885",
+          "prompts.json": "e977796d5c7a699b8abe9cb3e0e39617cc80ec510e1d95a9e0c09cca187cf443",
+          "README.md": "5b4f319be25ea0c67016332635376bfdd8423e39cda080415f59d583fddceed8",
+          "sources.json": "8dcf23bb41c457fd01f1dc73cf1b78d389f60e7d23597ffc63826ff0ffe11b7a",
+          "storyboard.json": "26c19ce99072329de694eebf81e42401ab98a958ec83ba8082829633b4d56fc7"
+        }
+      },
+      {
+        "number": 3,
+        "title": "За любовь, дуэль",
+        "suno_id": "3db55022-d849-4390-adc9-5db0384a5ef9",
+        "folder": "03_За любовь, дуэль",
+        "clips": 57,
+        "duration": 284.04,
+        "tempo": 152.0,
+        "sections": 8,
+        "lint": [
+          {
+            "check": "noun_gap",
+            "severity": "warn",
+            "message": "57/57 სლოტს ლირიკიდან ვერცერთი კონკრეტული საგანი ამოვიღეთ — სცენა ლირიკას აღარ ეყრდნობა.",
+            "count": 57,
+            "total": 57,
+            "examples": [
+              "#0",
+              "#1",
+              "#2"
+            ]
+          },
+          {
+            "check": "mood_collapse",
+            "severity": "warn",
+            "message": "46/57 სლოტს ერთი განწყობა აქვს ('calm'). mood-ბონუსი და განწყობით დივერსიფიკაცია მკვდარია.",
+            "count": 46,
+            "total": 57,
+            "examples": [
+              "{'reflective': 3, 'building': 6, 'calm': 46, 'intense': 2}"
+            ]
+          },
+          {
+            "check": "duplicate_scene",
+            "severity": "warn",
+            "message": "14 სლოტი 2 განმეორებულ სცენას იზიარებს.",
+            "count": 14,
+            "total": 57,
+            "examples": [
+              "take the opposite side of the established axis, preserving recognizabl…",
+              "return to a broad concluding angle from farther away, allowing the sce…"
+            ]
+          }
+        ],
+        "sha256": {
+          "analysis.json": "3e6cd7ff0e2a8026cc1b65d3f01a25e2ab1e5738c426aa835b8932ee18962a41",
+          "image_queue.zip": "e16d6dba2e0f48deccd11cc539c4995df6b30bab63e14eac2a839494b96dd3b6",
+          "lyrics.source.txt": "5e96872c420aebe84f9eb4e97eb449b67c6d6d26dd32ab62285ac889956aa433",
+          "montage-prompts.json": "0587586b38c00a3b4fa5af079d203e35b24c57663c3966947a91235ce0eb6c9e",
+          "prompt-lint.json": "1f6d31efcc49477270bcf192247159ee8d9e58981401b80c01875929866f9c45",
+          "prompts.json": "ab7d426acc72ae851834f354d0f1ee1d9613f7a0c1e0bf53318c83e2d3864651",
+          "README.md": "711c5f07dcae814670ce019764ddd222b7bd9d2815b5e496575172bba57c6898",
+          "sources.json": "6b2ecfb0d410638bb943b4e301a69e6f9098cf57628d9e8d5bdce5e620709eb8",
+          "storyboard.json": "cd67834256eb76a2b57127e55b7e3c83c25e80484b74c420a33eec9f0e9f6f1f"
+        }
+      },
+      {
+        "number": 4,
+        "title": "რა გული დავაგე შენად სარებლად",
+        "suno_id": "737d6018-31a5-4f88-859d-9f1fcafbe81a",
+        "folder": "04_რა გული დავაგე შენად სარებლად",
+        "clips": 57,
+        "duration": 284.04,
+        "tempo": 123.0,
+        "sections": 12,
+        "lint": [
+          {
+            "check": "noun_gap",
+            "severity": "warn",
+            "message": "57/57 სლოტს ლირიკიდან ვერცერთი კონკრეტული საგანი ამოვიღეთ — სცენა ლირიკას აღარ ეყრდნობა.",
+            "count": 57,
+            "total": 57,
+            "examples": [
+              "#0",
+              "#1",
+              "#2"
+            ]
+          },
+          {
+            "check": "duplicate_scene",
+            "severity": "warn",
+            "message": "21 სლოტი 5 განმეორებულ სცენას იზიარებს.",
+            "count": 21,
+            "total": 57,
+            "examples": [
+              "view this action across a foreground edge, allowing the important subj…",
+              "take the opposite side of the established axis, preserving recognizabl…",
+              "return to a broad concluding angle from farther away, allowing the sce…"
+            ]
+          }
+        ],
+        "sha256": {
+          "analysis.json": "1cd7f1c52372ac5e48c8a1a3a42e267022db4b1dd43b1a716010c65c61bae1fa",
+          "image_queue.zip": "721f905f1a8dbb6312805638a8e1b72cd3e6a8c2c4daee91f28455601b99527e",
+          "lyrics.source.txt": "02b7bc575a9d7cfc2b1599990bdcbc8df0157728a0fed95614cfc6823526f61d",
+          "montage-prompts.json": "7d9ce3ac0cdfc731cefad7c14d425c35a5b768cd2399cc1ce4c0b8bb010113fd",
+          "prompt-lint.json": "2183628e32abd5ea18b0a68ef8bf01c26d7710f14de95eb7072252a892f0f064",
+          "prompts.json": "87f08d1b2f9748d0239738c324fe0d3c4788aae8ca066e5df5342d5e9fcb0ed6",
+          "README.md": "5c3c46e3d2ef75286c74d311afa0838dc32d8f33015003cca96ce3d6cb69d334",
+          "sources.json": "63bee97aec58d0e42e682370903b10103a3908084659b5749b389158c92d23fd",
+          "storyboard.json": "7b500531768dffb4b2698ceb226e586ada3af706ed4a8e6e8aea34f347e2ff7c"
+        }
+      },
+      {
+        "number": 5,
+        "title": "Balle perdue",
+        "suno_id": "dffb03de-9a48-435e-b403-63fffd06d7ec",
+        "folder": "05_Balle perdue",
+        "clips": 76,
+        "duration": 376.8,
+        "tempo": 172.3,
+        "sections": 14,
+        "lint": [
+          {
+            "check": "noun_gap",
+            "severity": "warn",
+            "message": "76/76 სლოტს ლირიკიდან ვერცერთი კონკრეტული საგანი ამოვიღეთ — სცენა ლირიკას აღარ ეყრდნობა.",
+            "count": 76,
+            "total": 76,
+            "examples": [
+              "#0",
+              "#1",
+              "#2"
+            ]
+          },
+          {
+            "check": "duplicate_scene",
+            "severity": "warn",
+            "message": "23 სლოტი 4 განმეორებულ სცენას იზიარებს.",
+            "count": 23,
+            "total": 76,
+            "examples": [
+              "take the opposite side of the established axis, preserving recognizabl…",
+              "follow the dominant movement from a slightly lower viewpoint, allowing…",
+              "return to a broad concluding angle from farther away, allowing the sce…"
+            ]
+          }
+        ],
+        "sha256": {
+          "analysis.json": "48b99bb05fe7edd39610e293ee66dc8cdd40df22657d3bf424b09d98487bbf4a",
+          "image_queue.zip": "16b263c3a391fed4acb1b6609b0626460f69e235ea0247c9633ed2cd70f57fcb",
+          "lyrics.source.txt": "031ca9904bf379cb7639d1d7098481ec6af86760217fca70117ce7b35b713036",
+          "montage-prompts.json": "a04e12709662ce69a061848315883ebc5b15ef287d1b82d18317eaa74c3886d5",
+          "prompt-lint.json": "77a9c2e2486d295cbfc6f3bb4cf20e7985e0bfcaa97da7dcfa20eb157b448f0f",
+          "prompts.json": "e6ccd4f0b997a56092e480aa2d4651404958b5de09c7f1f6df03a55f17617189",
+          "README.md": "2e44dc7ef8771ab0ab4aaeadffbbd085f292343071a3c357f5d3a59d8fdc250a",
+          "sources.json": "dca82bfedde97970c672b14b3ee141d0dee5e769fbf9358ca400be23eea1b41f",
+          "storyboard.json": "bb9685ce2cb6bf915f7e6f27f7310a7a9f2933f07b08ea59e7de7f3f0924f478"
+        }
+      }
+    ],
+    "generated_audio": false,
+    "gpu_inference": false,
+    "submitted_queue": false
+  },
+  "selection_audit_sha256": "6b890218e9c9ce73c346558cd892604ea0951e2b1139584eeb4d61fa0fb82e98",
+  "index_sha256": "19a02ded09124c31235015f74ada05166f5b2c5a491624c888dfe490a485bfeb",
+  "local_root": "D:/Prog/MusicToVideo/Library/_agent/clip_prompts",
+  "source_count": 33,
+  "notes": "Text-only, five-song session complete; task remains open for older songs. Native queue/loaders validated. No inference or uploads."
+}
