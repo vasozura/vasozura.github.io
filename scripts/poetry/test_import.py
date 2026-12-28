@@ -2,6 +2,7 @@ import importlib.util
 import unittest
 import tempfile
 import json
+import hashlib
 from zipfile import ZipFile
 from pathlib import Path
 
@@ -11,6 +12,82 @@ spec.loader.exec_module(module)
 
 
 class IntakeTests(unittest.TestCase):
+    def test_labelled_assessment_is_kept_as_notes_and_translator_credit_stays_gated(self):
+        poem = {"title": "ლექსი", "text": "  ქართული, \n\nშეფასება\nჟანრი — ბალადა | 76 BPM\nთარგმნა უცნობმა",
+                "sourceNotes": [], "translation": False}
+        module.separate_editorial_tail(poem)
+        self.assertEqual(poem["text"], "  ქართული, ")
+        self.assertIn("76 BPM", poem["sourceNotes"][0])
+        self.assertTrue(poem["translation"])
+        self.assertIsNotNone(module.rights_reason({"nameKa": "ა", "nameEn": "A", "deathYear": 1900,
+                                                  "translationStatus": "original"}, "Author_1.docx", poem, 2026))
+        ordinary = {"title": "ლექსი", "text": "ქართული\nშეფასება\nუბრალო სტრიქონი", "sourceNotes": [], "translation": False}
+        module.separate_editorial_tail(ordinary)
+        self.assertEqual(ordinary["text"], "ქართული\nშეფასება\nუბრალო სტრიქონი")
+        continuation = {"title": "ლექსი", "text": "ქართული\nშეფასება\nკიდევ ერთი სტრიქონი\nჟანრი — 76 BPM", "sourceNotes": [], "translation": False}
+        module.separate_editorial_tail(continuation)
+        self.assertIn("კიდევ ერთი სტრიქონი\nჟანრი", continuation["text"])
+
+    def test_numeric_word_style_is_resolved_by_explicit_heading_name(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sample.docx"
+            with ZipFile(path, "w") as archive:
+                archive.writestr("word/styles.xml", '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:style w:styleId="1"><w:name w:val="heading 1"/></w:style></w:styles>')
+                archive.writestr("word/document.xml", '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:pPr><w:pStyle w:val="1"/></w:pPr><w:r><w:t>სათაური</w:t></w:r></w:p><w:p><w:r><w:t>ქართული ტექსტი</w:t></w:r></w:p></w:body></w:document>')
+            self.assertEqual(module.parse_poems(module.paragraphs(path), path.name)[0]["title"], "სათაური")
+
+    def test_owner_permission_is_author_specific_and_does_not_clear_translations(self):
+        meta = {"nameKa": "ბერდია ბერიაშვილი", "nameEn": "Berdia Beriashvili",
+                "translationStatus": "original", "permission": "owner 2026-12-12"}
+        poem = {"title": "ლექსი"}
+        file = "Berdia_Beriashvili_63_leqsi.docx"
+        self.assertIsNone(module.rights_reason(meta, file, poem, 2026))
+        self.assertIsNotNone(module.rights_reason(meta, "Another_Author_1.docx", poem, 2026))
+        self.assertIsNotNone(module.rights_reason({**meta, "permission": "yes"}, file, poem, 2026))
+        self.assertIsNotNone(module.rights_reason(meta, file, {**poem, "translation": True}, 2026))
+
+    def test_editorial_review_is_bound_to_exact_source_and_keeps_real_verse(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            source = base / "source"
+            source.mkdir()
+            filename = "Alias_1.docx"
+            title = "ლექსი სურათებით"
+            verse = "ქართული ტექსტი"
+            body = verse + "\n\nშეფასება\nმთარგმნელი უცნობია"
+            with ZipFile(source / filename, "w") as archive:
+                archive.writestr("word/document.xml", '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>' + title + '</w:t></w:r></w:p><w:p><w:r><w:t>' + body + '</w:t></w:r></w:p></w:body></w:document>')
+            review = {"sourceFile": filename, "title": title, "sha256": hashlib.sha256(body.encode()).hexdigest(),
+                      "textEnd": len(verse), "reason": "Reviewed verse before appended notes"}
+            meta = {"author": {"sourceKeys": ["alias"], "nameKa": "ავტორი", "nameEn": "Author",
+                               "deathYear": 1900, "translationStatus": "original", "reviewedPoems": [review]}}
+            metadata = base / "meta.json"
+            metadata.write_text(json.dumps(meta), encoding="utf-8")
+            summary = module.run(source, base / "out", metadata, base / "review.md", 2026)
+            self.assertEqual(summary["eligiblePoems"], 1)
+            poem = json.loads((base / "out/author.json").read_text(encoding="utf-8"))["poems"][0]
+            self.assertEqual(poem["text"], verse)
+            self.assertNotIn("_editorialReviewed", poem)
+            self.assertTrue(poem["slug"].endswith(hashlib.sha256(verse.encode()).hexdigest()[:12]))
+            review["sha256"] = "changed"
+            metadata.write_text(json.dumps(meta), encoding="utf-8")
+            summary = module.run(source, base / "changed", metadata, base / "changed-review.md", 2026)
+            self.assertEqual(summary["eligiblePoems"], 0)
+            self.assertEqual(summary["heldItems"], 1)
+
+            # A reviewed source-credit exclusion must also stop matching changed content.
+            meta["author"]["reviewedPoems"] = []
+            meta["author"]["excludedEditorial"] = [{**review, "sha256": hashlib.sha256(body.encode()).hexdigest()}]
+            metadata.write_text(json.dumps(meta), encoding="utf-8")
+            summary = module.run(source, base / "excluded", metadata, base / "excluded-review.md", 2026)
+            self.assertEqual(summary["reviewedEditorialExcluded"], 1)
+            self.assertEqual(summary["heldItems"], 0)
+            meta["author"]["excludedEditorial"][0]["sha256"] = "changed"
+            metadata.write_text(json.dumps(meta), encoding="utf-8")
+            summary = module.run(source, base / "changed-exclusion", metadata, base / "changed-exclusion-review.md", 2026)
+            self.assertEqual(summary["reviewedEditorialExcluded"], 0)
+            self.assertEqual(summary["heldItems"], 1)
+
     def test_docx_breaks_and_tabs(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "sample.docx"

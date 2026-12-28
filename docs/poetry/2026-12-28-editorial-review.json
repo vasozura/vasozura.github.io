@@ -1,0 +1,108 @@
+[
+  {
+    "author": "paolo-iashvili",
+    "sourceFile": "Paolo_Iashvili_81_leqsi_gaertianebuli.docx",
+    "title": "რეალური ფოტო-წყაროები",
+    "sha256": "6f7f6bcb9b56b3725ff765d8610564f1d09ab118a3737f92a1f7a87c0917129e",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "titsian-tabidze",
+    "sourceFile": "Titsian_Tabidze_110_leqsi_gaertianebuli.docx",
+    "title": "ლექსი სურათებით",
+    "sha256": "3f1c6577fe6b9553eeec516712f2e6ed241e1d5908f61865b5d512f8f99bb727",
+    "textEnd": 485,
+    "reason": "Reviewed actual 14-line poem, not editorial. Preserve exact verse before the appended შეფასება/bio/source section; source DOCX unchanged."
+  },
+  {
+    "author": "aleksandre-abasheli",
+    "sourceFile": "Aleksandre_Abasheli_48_leqsi_gaertianebuli.docx",
+    "title": "რეალური პორტრეტის წყარო",
+    "sha256": "dd56bfd9955254ddca1761d80833cb06ad97e4102261935c0d77625b29ee6561",
+    "reason": "Reviewed portrait/source credits; not a poem."
+  },
+  {
+    "author": "aleksandre-chavchavadze",
+    "sourceFile": "Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx",
+    "title": "რეალური საარქივო პორტრეტის წყარო",
+    "sha256": "5182f67adaa644ecbe141bc7d7cfe03c5de3236e6ab1e962415caae459cf6c2a",
+    "reason": "Reviewed portrait/source credits; not a poem."
+  },
+  {
+    "author": "aleksandre-chavchavadze",
+    "sourceFile": "Aleksandre_Chavchavadze_36_leqsi_gaertianebuli.docx",
+    "title": "ქართული ლირიკა • 30 სრული ლექსი",
+    "sha256": "cc62edf64d96534c27fee53a72983253331691162599c9f54e97ac2964019eec",
+    "reason": "Reviewed anthology wrapper containing a numbered 30-poem collection, not one poem. Retained in source DOCX; individual Heading1 poems imported independently. No automatic splitting or variant replacement."
+  },
+  {
+    "author": "nikoloz-baratashvili",
+    "sourceFile": "Nikoloz_Baratashvili_66_leqsi_gaertianebuli.docx",
+    "title": "პორტრეტების წყაროები",
+    "sha256": "e1a188f68847b093ca4ec6e1f9018a9ef7307e065b378beb3bf6f19123441453",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "terenti-graneli",
+    "sourceFile": "Terenti_Graneli_207_leqsi_gaertianebuli.docx",
+    "title": "ტერენტი გრანელის რეალური ფოტოები — საარქივო წყაროები",
+    "sha256": "5c90634aa567c485afe77c667f5e9e1c992652451f5682cfcc881a4425f01d33",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "lado-asatiani",
+    "sourceFile": "Lado_Asatiani_86_leqsi_gaertianebuli.docx",
+    "title": "რეალური საარქივო პორტრეტები",
+    "sha256": "8efe35c49871fb74161eaf53c6d91e09ff22850479b0606a7c994ed9daa88570",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "shio-mghvimeli",
+    "sourceFile": "Shio_Mghvimeli_56_leqsi_gaertianebuli.docx",
+    "title": "რეალური პორტრეტების წყაროები",
+    "sha256": "09d11cb8e18fb2ff293be00a3e593b6ad51325c1e970deb9568721ef2a3298a0",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "nikolo-mitsishvili",
+    "sourceFile": "Nikolo_Mitsishvili_43_leqsi_gaertianebuli.docx",
+    "title": "რეალური ფოტოებისა და პორტრეტების წყაროები",
+    "sha256": "e0ce5a6f221e73a53b7f0351261d1a6caf5dc971da58d09a00e136581ca1adf7",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "dutu-megreli",
+    "sourceFile": "Dutu_Megreli_47_leqsi_gaertianebuli.docx",
+    "title": "რეალური პორტრეტების წყაროები",
+    "sha256": "f0c3c85da180f60dea1791cf838d3b4459c097f1649093760205ef1c5896782e",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "grigol-orbeliani",
+    "sourceFile": "Grigol_Orbeliani_43_leqsi_gaertianebuli.docx",
+    "title": "რეალური ფოტოპორტრეტების წყაროები",
+    "sha256": "83eb487c1204162113e52217bd3f5e48602a23e3edc7a8e58540c550a52608e8",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "ioseb-davitashvili",
+    "sourceFile": "Ioseb_Davitashvili_38_leqsi_gaertianebuli.docx",
+    "title": "რეალური საარქივო ფოტო-წყაროებით",
+    "sha256": "a2234c9e6d5424abff3589f5935f88f017050a7889e46fd667e982554aa1be94",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "mikha-khelashvili",
+    "sourceFile": "Mikha_Khelashvili_33_leqsi_gaertianebuli.docx",
+    "title": "რეალური პორტრეტების წყაროები",
+    "sha256": "11a48a04883acd5815fc4d86ef93eef9380295db3aa8223e27dcc65806c6aed8",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  },
+  {
+    "author": "archil-ii",
+    "sourceFile": "Archil_Ii_29_leqsi_gaertianebuli.docx",
+    "title": "ისტორიული პორტრეტის / ბიოგრაფიული წყარო",
+    "sha256": "0a758489dcc35bb0027f4d2502d64f95c798f4504c3c181816837b45636b0a3f",
+    "reason": "Reviewed portrait/biographical source credits, not verse. Original text retained in source DOCX."
+  }
+]
