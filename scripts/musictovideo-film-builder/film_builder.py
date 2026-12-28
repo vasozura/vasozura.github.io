@@ -26,6 +26,7 @@ RESOLUTIONS = {480: '832x480', 720: '1280x720', 1080: '1920x1080'}
 MODEL = 'vace_14B_fusionix'
 REFERENCE_MODEL = 'krea2_turbo_edit'
 FLAGS = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
+ACTIVE = ('queued', 'waiting_gpu', 'running', 'paused')
 
 
 def save(path, value):
@@ -34,14 +35,16 @@ def save(path, value):
     tmp = path.with_name(path.name + '.' + uuid.uuid4().hex + '.tmp')
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding='utf-8')
     try:
-        for attempt in range(6):
+        # 2026-12-20: 6 tries (~1 s) was not enough — job 5001's worker died on WinError 5
+        # while job.json was briefly held by a reader. Retry for up to ~15 s.
+        for attempt in range(40):
             try:
                 os.replace(tmp, path)
                 break
             except PermissionError as error:
-                if getattr(error, 'winerror', None) not in (5, 32, 33) or attempt == 5:
+                if getattr(error, 'winerror', None) not in (5, 32, 33) or attempt == 39:
                     raise
-                time.sleep(.05 * (attempt + 1))
+                time.sleep(min(.05 * (attempt + 1), .5))
     finally:
         # Only this call's temporary file; keep the previous destination intact.
         try:
@@ -72,14 +75,14 @@ def status(job_id):
     The launch grace period covers the handoff from parent to child.
     """
     job = load(job_id)
-    if job['state'] not in ('queued', 'waiting_gpu', 'running'):
+    if job['state'] not in ACTIVE or job['state'] == 'paused':
         return job
     if time.time() - job.get('updated_at', job['created_at']) < 30:
         return job
     try:
         with idle_job(job_id):
             job = load(job_id)
-            if job['state'] in ('queued', 'waiting_gpu', 'running'):
+            if job['state'] in ACTIVE:
                 job.update(state='error', error='მუშა შეწყდა. შეამოწმეთ worker.log და ხელახლა გაუშვით ეტაპი; შენახული შედეგები დარჩენილია.')
     except OSError:
         pass  # A worker still owns the lock (including while waiting for the GPU).
@@ -121,8 +124,8 @@ def create(payload):
     if re.fullmatch(r'(?i)(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?', name):
         raise ValueError('ფილმის სახელი დაცულია Windows-ში')
     quality, seconds = int(payload['quality']), float(payload['seconds'])
-    if quality not in RESOLUTIONS or not math.isfinite(seconds) or not 5 <= seconds <= 10:
-        raise ValueError('აირჩიეთ 480/720/1080 და 5–10 წამი')
+    if quality not in RESOLUTIONS or not math.isfinite(seconds) or not 3 <= seconds <= 10:
+        raise ValueError('აირჩიეთ 480/720/1080 და 3–10 წამი')
     bases, dynamics = numbered(payload['base']), numbered(payload['dynamic'], True)
     if not bases:
         raise ValueError('Scene base video ცარიელია')
@@ -169,6 +172,245 @@ def idle_job(job_id):
     return locked(job_dir(job_id) / 'worker.lock')
 
 
+@contextlib.contextmanager
+def try_idle(job_id):
+    """Yields True with the job lock held, or False when a worker owns the job."""
+    lock = idle_job(job_id)
+    try:
+        lock.__enter__()
+    except OSError:
+        yield False
+        return
+    try:
+        yield True
+    finally:
+        lock.__exit__(None, None, None)
+
+
+# --- Generation queue control (Claude 2026-12-20, owner request) -------------------------
+# control.json is separate from job.json: the worker owns job.json while running, so the
+# queue, per-scene skip/hold/remove, global pause and deferred scene changes live here and
+# the worker re-reads it between scenes. Nothing here deletes media files.
+QUEUE_KEYS = ('queue', 'skip', 'hold', 'removed')
+
+
+def read_control(job):
+    numbers = [s['number'] for s in job['scenes']]
+    try:
+        c = json.loads((job_dir(job['id']) / 'control.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        c = {}
+    c['original'] = [n for n in c.get('original') or sorted(numbers) if n in numbers]
+    c['original'] += [n for n in sorted(numbers) if n not in c['original']]
+    queue = [n for n in c.get('queue') or c['original'] if n in numbers]
+    c['queue'] = list(dict.fromkeys(queue + [n for n in c['original'] if n not in queue]))
+    for key in ('skip', 'hold', 'removed'):
+        c[key] = sorted({n for n in c.get(key, []) if n in numbers})
+    c['paused'] = bool(c.get('paused'))
+    c.setdefault('history', [])
+    c.setdefault('overrides', {})
+    return c
+
+
+@contextlib.contextmanager
+def control_edit(job):
+    with locked(job_dir(job['id']) / 'control.lock', blocking=True):
+        c = read_control(job)
+        yield c
+        save(job_dir(job['id']) / 'control.json', c)
+
+
+def view(job):
+    c = read_control(job)
+    job['control'] = {k: c[k] for k in QUEUE_KEYS + ('original', 'paused')}
+    job['control'].update(undo=len(c['history']), pending=sorted(int(k) for k in c['overrides']))
+    job['summary'] = progress_summary(job, c)
+    return job
+
+
+def progress_summary(job, control=None):
+    c = control or read_control(job)
+    done = total = 0
+    times = []
+    action = job.get('action', 'pilot')
+    for s in job['scenes']:
+        if s['number'] in set(c['removed'] + c['skip'] + c['hold']):
+            continue
+        image = action == 'images' or job.get('start_mode') == 'generate'
+        base = action in ('bases', 'chain', 'pilot')
+        chain = action in ('chain', 'pilot')
+        total += int(image) + int(base) + (len(s['dynamic']) if chain else 0)
+        done += int(image and bool(s['image'])) + int(base and bool(s['base']))
+        done += (len(s['dynamic']) if s['final'] else len(s['steps'])) if chain else 0
+        times.extend(p['seconds'] for p in s['steps'] if p.get('seconds', 0) > 0)
+        times.extend(s[k]['seconds'] for k in ('image_result', 'base_result')
+                     if s.get(k, {}).get('seconds', 0) > 0)
+    average = sum(times) / len(times) if times else None
+    return dict(done=done, total=total, percent=round(100 * done / total, 1) if total else 0,
+                eta_seconds=(total - done) * average if average else None,
+                scene=job.get('current_scene'), step=job.get('current_step'))
+
+
+def gallery(job, scene=0, offset=0, limit=12):
+    """Bounded response; never create thousands of video elements in the panel."""
+    if offset < 0 or not 1 <= limit <= 48:
+        raise ValueError('Invalid gallery page')
+    entries = []
+    for s in job['scenes']:
+        if scene and s['number'] != scene:
+            continue
+        for kind, step, path, timestamp in (
+            [('image', 0, s['image'], s.get('image_result', {}).get('completed_at', 0)),
+             ('base', 0, s['base'], s.get('base_result', {}).get('completed_at', 0))] +
+            [('dynamic', i + 1, p['path'], p.get('completed_at', 0)) for i, p in enumerate(s['steps'])] +
+            [('final', 0, s['final'], 0)]):
+            if path:
+                try:
+                    file = artifact(job, path)
+                except ValueError:
+                    continue  # Legacy jobs may have cleaned intermediate files.
+                entries.append(dict(scene=s['number'], kind=kind, step=step, path=path,
+                                    completed_at=timestamp or file.stat().st_mtime))
+    entries.sort(key=lambda e: (e['completed_at'], e['scene'], e['step']), reverse=True)
+    return dict(total=len(entries), offset=offset, items=entries[offset:offset + limit])
+
+
+def queue_op(job, op, n=None):
+    with control_edit(job) as c:
+        q = c['queue']
+        if op in ('pause', 'resume'):
+            c['paused'] = op == 'pause'
+            return job
+        if op == 'undo':
+            if not c['history']:
+                raise ValueError('დასაბრუნებელი აღარაფერია')
+            c.update(c['history'].pop())
+            return job
+        before = {k: list(c[k]) for k in QUEUE_KEYS}
+        if op == 'reset_all':
+            c.update(queue=list(c['original']), skip=[], hold=[])
+        else:
+            n = int(n)
+            if n not in q:
+                raise ValueError(f'სცენა {n} ვერ მოიძებნა')
+            i = q.index(n)
+            if op == 'up' and i > 0:
+                q[i - 1], q[i] = q[i], q[i - 1]
+            elif op == 'down' and i < len(q) - 1:
+                q[i + 1], q[i] = q[i], q[i + 1]
+            elif op in ('top', 'bottom'):
+                q.remove(n)
+                q.insert(0, n) if op == 'top' else q.append(n)
+            elif op in ('skip', 'hold', 'remove'):
+                key = {'remove': 'removed'}.get(op, op)
+                c[key] = sorted(set(c[key]) | {n})
+            elif op in ('unskip', 'unhold', 'restore'):
+                key = {'restore': 'removed'}.get(op, op[2:])
+                c[key] = [m for m in c[key] if m != n]
+            elif op == 'reset':
+                pos = {m: k for k, m in enumerate(c['original'])}
+                q.remove(n)
+                q.insert(next((k for k, m in enumerate(q) if pos[m] > pos[n]), len(q)), n)
+                c['skip'] = [m for m in c['skip'] if m != n]
+                c['hold'] = [m for m in c['hold'] if m != n]
+            elif op not in ('up', 'down'):
+                raise ValueError('არასწორი რიგის მოქმედება')
+        if before != {k: list(c[k]) for k in QUEUE_KEYS}:
+            c['history'] = (c['history'] + [before])[-100:]
+    return job
+
+
+def reset_scene(job, scene, keep_base):
+    """Old receipts and finals are renamed (kept), never deleted."""
+    n, root = scene['number'], job_dir(job['id'])
+    receipts = root / 'receipts'
+    prefixes = (f'dynamic_{n}_',) if keep_base else (f'base_{n}_', f'dynamic_{n}_')
+    for p in receipts.glob('*') if receipts.exists() else []:
+        if p.name.startswith(prefixes):
+            p.rename(p.with_name('old_' + uuid.uuid4().hex[:8] + '_' + p.name))
+    scene.update(steps=[], final='')
+    if not keep_base:
+        scene['base'] = ''
+        scene.pop('base_origin', None)
+    old = root / 'final' / f'scene{n:03d}.mp4'
+    if old.exists():
+        old.rename(old.with_name(f'old_{uuid.uuid4().hex[:8]}_{old.name}'))
+
+
+def change_scene(job, scene, ov):
+    """Prompt edit / regenerate / replaced image, base or final video for one scene."""
+    prompt = str(ov['prompt']).strip() if 'prompt' in ov else scene['prompt']
+    if not prompt or len(prompt) > 10000:
+        raise ValueError('პრომპტი არასწორია')
+    dynamic = ov.get('dynamic', scene['dynamic'])
+    if not isinstance(dynamic, list) or not dynamic or any(not isinstance(p, str) or not p.strip() or len(p) > 10000 for p in dynamic):
+        raise ValueError('არასწორი დინამიკური პრომპტები')
+    regen = ov.get('regenerate_step')
+    if regen is not None:
+        if isinstance(regen, bool) or not isinstance(regen, int) or not 1 <= regen <= len(scene['steps']):
+            raise ValueError('აირჩიეთ უკვე გენერირებული ნაბიჯი')
+        for entry in scene['steps'][:regen - 1]:
+            artifact(job, entry['path'])
+    retained = regen - 1 if regen is not None else len(scene['steps'])
+    if dynamic[:retained] != scene['dynamic'][:retained] or len(dynamic) < retained:
+        raise ValueError('მზა ნაბიჯის შესაცვლელად ჯერ აირჩიეთ თავიდან გენერაცია')
+    for key in ('image', 'base', 'final'):
+        if ov.get(key):
+            artifact(job, ov[key])
+    changed = prompt != scene['prompt']
+    manual_base = scene.get('base_origin') in ('folder', 'manual')
+    if ov.get('base') or ov.get('regenerate'):
+        reset_scene(job, scene, keep_base=False)
+    elif ov.get('image') or changed:
+        reset_scene(job, scene, keep_base=manual_base)
+    if changed and job.get('start_mode') == 'generate' and scene['image'] and scene.get('image_origin') != 'manual' and not ov.get('image'):
+        receipt = job_dir(job['id']) / 'receipts' / f'image_{scene["number"]}_0.json'
+        if receipt.exists():
+            receipt.rename(receipt.with_name('old_' + uuid.uuid4().hex[:8] + '_' + receipt.name))
+        scene['image'] = ''
+    scene['prompt'] = prompt
+    if regen is not None:
+        root = job_dir(job['id'])
+        for index in range(regen - 1, len(scene['steps'])):
+            receipt = root / 'receipts' / f'dynamic_{scene["number"]}_{index}.json'
+            if receipt.exists():
+                receipt.rename(receipt.with_name('old_' + uuid.uuid4().hex[:8] + '_' + receipt.name))
+        scene['steps'] = scene['steps'][:regen - 1]
+        old = root / 'final' / f'scene{scene["number"]:03d}.mp4'
+        if old.exists():
+            old.rename(old.with_name('old_' + uuid.uuid4().hex[:8] + '_' + old.name))
+        scene['final'] = ''
+    scene['dynamic'] = [p.strip() for p in dynamic]
+    if ov.get('image'):
+        scene.update(image=ov['image'], image_origin='manual')
+    if ov.get('base'):
+        scene.update(base=ov['base'], base_origin='manual')
+    if ov.get('final'):
+        scene.update(final=ov['final'], final_origin='manual')
+    job.pop('merged', None)
+    job.pop('upscaled', None)
+    (job_dir(job['id']) / 'receipts' / 'upscale_0_0.json').unlink(missing_ok=True)
+
+
+def change(job_id, n, ov, top=True):
+    """Apply now when idle; while a worker runs, defer to control.json (applied between scenes)."""
+    with try_idle(job_id) as idle:
+        pending = job_dir(job_id) / 'pending.json'
+        if idle and pending.exists() and time.time() - pending.stat().st_mtime < 30:
+            idle = False
+        job = load(job_id)
+        scene = next(s for s in job['scenes'] if s['number'] == n)
+        if idle:
+            change_scene(job, scene, ov)
+            persist(job)
+        else:
+            with control_edit(job) as c:
+                c['overrides'][str(n)] = {**c['overrides'].get(str(n), {}), **ov}
+    if top:
+        queue_op(job, 'top', n)
+    return load(job_id)
+
+
 def media_info(path):
     raw = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
         '-show_entries', 'stream=width,height,r_frame_rate:format=duration', '-of', 'json', str(path)], creationflags=FLAGS)
@@ -197,6 +439,7 @@ class Runtime:
         # The marker opts into wan_cli's serialized launch, idle check and watcher.
         Path(str(queue) + '.engine.json').write_text('{"engine":"wan22"}', encoding='utf-8')
         while True:
+            clip_boundary(job)
             if (job_dir(job['id']) / 'STOP').exists():
                 raise RuntimeError('შეჩერებულია მომხმარებლის მიერ')
             job.update(state='waiting_gpu', waiting_since=job.get('waiting_since', time.time()))
@@ -210,8 +453,13 @@ class Runtime:
                 time.sleep(30)
         job.update(state='running', run_id=run['run_id'])
         persist(job)
+        last = time.time()
         while not run['done']:
             time.sleep(2)
+            if time.time() - last > 15:  # light progress for the page (job.json is large)
+                last = time.time()
+                job['progress'] = {'percent': run.get('percent'), 'note': str(run.get('note') or '')[:120]}
+                persist(job)
             if (job_dir(job['id']) / 'STOP').exists():
                 self.cli.cancel(run['run_id'])
             run = self.cli.snapshot(run['run_id'], log_lines=8)
@@ -326,12 +574,21 @@ def execute(job, runtime, kind, scene=None, step=None):
             clip.rename(clip.with_suffix(clip.suffix + '.src'))
     suffixes = {'.png', '.jpg', '.jpeg', '.webp'} if kind == 'image' else {'.mp4', '.mov', '.mkv'}
     files = [p for p in output.rglob('*') if p.suffix.lower() in suffixes and p.is_file()]
+    if kind != 'image' and len(files) > 1:
+        # 2026-12-20: with 2+ sliding windows Wan2GP saves one file per window; the longest
+        # (then newest) is the complete result. Others are renamed *.window, never deleted.
+        length = {p: media_info(p)['duration'] for p in files}
+        best = max(files, key=lambda p: (length[p], p.stat().st_mtime))
+        for p in files:
+            if p != best:
+                p.rename(p.with_name(p.name + '.window'))
+        files = [best]
     if len(files) != 1:
         raise RuntimeError(f'{key}: expected one final media output, found {len(files)}; retained for review')
     elapsed = time.monotonic() - start
     result = dict(path=files[0].relative_to(root).as_posix(),
                   seconds=render_seconds if render_seconds is not None else elapsed,
-                  elapsed_including_gpu_wait=elapsed)
+                  elapsed_including_gpu_wait=elapsed, completed_at=time.time())
     if kind != 'image':
         result.update(media_info(files[0]))
         if not math.isfinite(result['duration']) or result['duration'] <= 0:
@@ -369,15 +626,8 @@ def finalize_scene(job, scene):
         shutil.copy2(destination, export)
     scene['export'] = str(export)
     persist(job)  # recovery can now use final rather than removed intermediate paths
-    for entry in candidates:
-        src = (root / entry['path']).resolve()
-        if src.is_relative_to((root / 'work').resolve()) and src.is_file():
-            src.unlink()
-    for path in archive.iterdir():
-        if re.fullmatch(r'\d{3}\.mp4', path.name) and path.is_file():
-            path.unlink()
-    if not any(archive.iterdir()):
-        archive.rmdir()
+    # Keep exact predecessor paths and receipts for previews and partial regeneration.
+    # The work files remain authoritative; archived copies are retained as recovery media.
     for ownership in (root / 'work').glob('dynamic_*/owned_external.json'):
         for item in json.loads(ownership.read_text(encoding='utf-8')):
             path = Path(item).resolve()
@@ -394,27 +644,9 @@ def worker(job_id):
             runtime = Runtime()
             job['wan_outputs'] = str(runtime.app / 'outputs')
             action = job['action']
+            job.pop('queue_note', None)
             if action in ('images', 'bases', 'chain', 'pilot'):
-                for scene in job['scenes']:
-                    if (action == 'images' or (action == 'pilot' and job.get('start_mode', 'direct') == 'generate')) and not scene['image']:
-                        scene['image'] = execute(job, runtime, 'image', scene)['path']
-                        persist(job)
-                    if action in ('bases', 'pilot') and not scene['base']:
-                        # Claude 2026-12-19 (owner): main path = video straight from the portrait
-                        # reference; generated images are optional (prompt tests / first frame).
-                        if job.get('start_mode', 'direct') == 'generate' and not scene['image']:
-                            raise ValueError('ჯერ სცენის სურათები მოამზადეთ და გადახედეთ')
-                        if job.get('start_mode', 'direct') == 'direct' and not face_refs(job, scene):
-                            raise ValueError(f'სცენა {scene["number"]}: არც პირველი კადრი აქვს და არც პორტრეტის Reference — ატვირთეთ Reference')
-                        scene['base'] = execute(job, runtime, 'base', scene)['path']
-                        persist(job)
-                    if action in ('chain', 'pilot') and not scene['final']:
-                        if not scene['base']:
-                            raise ValueError('ჯერ საყრდენი ვიდეოები მოამზადეთ და გადახედეთ')
-                        for index in range(len(scene['steps']), len(scene['dynamic'])):
-                            scene['steps'].append(execute(job, runtime, 'dynamic', scene, index))
-                            persist(job)
-                        finalize_scene(job, scene)
+                run_queue(job, runtime, action)
                 job['state'] = {'images': 'review_images', 'bases': 'review_bases', 'chain': 'ready', 'pilot': 'ready'}[action]
             elif action == 'upscale':
                 job['upscaled'] = execute(job, runtime, 'upscale')['path']
@@ -425,9 +657,105 @@ def worker(job_id):
             else:
                 raise ValueError('Unknown action')
             job['error'] = ''
+        except PauseRequested:
+            job.update(state='paused', error='')
         except Exception as error:
             job.update(state='error', error=str(error))
+        job.pop('current_scene', None)
+        job.pop('progress', None)
+        job['stage'] = 'პაუზაზეა' if job['state'] == 'paused' else 'შეცდომა' if job['state'] == 'error' else 'დასრულდა'
         persist(job)
+
+
+def finished(scene, action):
+    return bool(scene['image'] if action == 'images' else scene['base'] if action == 'bases' else scene['final'])
+
+
+def process_scene(job, runtime, action, scene):
+    generate = job.get('start_mode', 'direct') == 'generate'
+    need_base = action in ('bases', 'chain', 'pilot')
+    n, total = scene['number'], len(scene['dynamic'])
+    if not scene['image'] and (action == 'images' or (need_base and generate and not scene['base'])):
+        clip_boundary(job)
+        job['current_step'] = f'{n}.სურათი'
+        stage(job, f'სცენა {n} · სურათი')
+        scene['image_result'] = execute(job, runtime, 'image', scene)
+        scene['image'] = scene['image_result']['path']
+        persist(job)
+    if need_base and not scene['base']:
+        clip_boundary(job)
+        job['current_step'] = f'{n}.0'
+        # Claude 2026-12-19 (owner): main path = video straight from the portrait
+        # reference; generated images are optional (prompt tests / first frame).
+        if not generate and not face_refs(job, scene):
+            raise ValueError(f'სცენა {scene["number"]}: არც პირველი კადრი აქვს და არც პორტრეტის Reference — ატვირთეთ Reference')
+        stage(job, f'სცენა {n} · საყრდენი ვიდეო')
+        scene['base_result'] = execute(job, runtime, 'base', scene)
+        scene['base'] = scene['base_result']['path']
+        persist(job)
+    if action in ('chain', 'pilot') and not scene['final']:
+        for index in range(len(scene['steps']), len(scene['dynamic'])):
+            clip_boundary(job)
+            job['current_step'] = f'{n}.{index + 1}'
+            stage(job, f'სცენა {n} · გაგრძელება {index + 1}/{total}')
+            scene['steps'].append(execute(job, runtime, 'dynamic', scene, index))
+            persist(job)
+        stage(job, f'სცენა {n} · დასრულება/შენახვა')
+        finalize_scene(job, scene)
+
+
+def stage(job, text):
+    job.update(stage=text, progress={})
+    persist(job)
+
+
+class PauseRequested(Exception):
+    pass
+
+
+def clip_boundary(job):
+    if (job_dir(job['id']) / 'STOP').exists():
+        raise RuntimeError('შეჩერებულია მომხმარებლის მიერ')
+    if read_control(job)['paused']:
+        raise PauseRequested()
+
+
+def run_queue(job, runtime, action):
+    """Pick the next scene from control.json each time, so queue edits apply between scenes."""
+    stop = job_dir(job['id']) / 'STOP'
+    while True:
+        if stop.exists():
+            raise RuntimeError('შეჩერებულია მომხმარებლის მიერ')
+        with control_edit(job) as c:
+            changed = False
+            for key in list(c['overrides']):
+                ov = c['overrides'].pop(key)
+                scene = next((s for s in job['scenes'] if s['number'] == int(key)), None)
+                try:
+                    if scene:
+                        change_scene(job, scene, ov)
+                        changed = True
+                except Exception as error:
+                    job['queue_note'] = f'სცენა {key}: ცვლილება ვერ შესრულდა — {error}'
+            paused = c['paused']
+            blocked = set(c['skip']) | set(c['hold']) | set(c['removed'])
+            queue = list(c['queue'])
+            held = [n for n in c['hold'] if n not in c['removed']]
+        if changed:
+            persist(job)
+        if paused:
+            raise PauseRequested()
+        scenes = {s['number']: s for s in job['scenes']}
+        todo = [n for n in queue if n not in blocked and not finished(scenes[n], action)]
+        if not todo:
+            left = [n for n in held if not finished(scenes[n], action)]
+            if left:
+                job['queue_note'] = 'შეჩერებული სცენები დარჩა: ' + ', '.join(map(str, left))
+            return
+        scene = scenes[todo[0]]
+        job.update(current_scene=scene['number'], state='running')
+        persist(job)
+        process_scene(job, runtime, action, scene)
 
 
 def launch(job, action):
@@ -443,6 +771,7 @@ def launch(job, action):
         (job_dir(job['id']) / 'STOP').unlink(missing_ok=True)
         job.update(action=action, state='queued', error='')
         persist(job)
+        queue_op(job, 'resume')  # pressing a start button also lifts a global pause
         with (job_dir(job['id']) / 'worker.log').open('ab') as log:
             subprocess.Popen([sys.executable, str(HERE / 'film_builder.py'), '--worker', job['id']],
                 cwd=HERE, stdout=log, stderr=log, creationflags=FLAGS)
@@ -452,10 +781,8 @@ def launch(job, action):
 def edit(job, payload):
     n = int(payload['scene'])
     scene = next(s for s in job['scenes'] if s['number'] == n)
-    if 'prompt' in payload:
-        if scene['base']:
-            raise ValueError('საყრდენი ვიდეოს შეცვლამდე გამოიყენეთ თავიდან გენერაცია')
-        scene['prompt'] = str(payload['prompt']).strip()
+    if 'prompt' in payload or payload.get('regenerate'):
+        change_scene(job, scene, {k: payload[k] for k in ('prompt', 'regenerate') if k in payload})
     if 'trim' in payload:
         start, end = map(float, payload['trim'])
         src = artifact(job, scene['final'])
@@ -465,17 +792,6 @@ def edit(job, payload):
         subprocess.run(['ffmpeg', '-v', 'error', '-nostdin', '-n', '-ss', str(start), '-i', str(src),
                         '-t', str(end-start), '-c:v', 'libx264', '-c:a', 'aac', str(dst)], check=True, creationflags=FLAGS)
         scene['final'] = dst.relative_to(job_dir(job['id'])).as_posix()
-    if payload.get('regenerate'):
-        # Revision receipts and finals retained; fresh namespace for new attempts.
-        receipts = job_dir(job['id']) / 'receipts'
-        for p in receipts.glob('*') if receipts.exists() else []:
-            if p.name.startswith((f'base_{n}_', f'dynamic_{n}_')):
-                p.rename(p.with_name('old_' + uuid.uuid4().hex[:8] + '_' + p.name))
-        scene.update(base='', steps=[], final='')
-        # finalize_scene uses a new numbered file for each revision.
-        old = job_dir(job['id']) / 'final' / f'scene{n:03d}.mp4'
-        if old.exists():
-            old.rename(old.with_name(f'old_{uuid.uuid4().hex[:8]}_{old.name}'))
     job.pop('merged', None)
     job.pop('upscaled', None)
     (job_dir(job['id']) / 'receipts' / 'upscale_0_0.json').unlink(missing_ok=True)
@@ -527,7 +843,7 @@ def import_folder(job, folder, kind='image'):
     if not used:
         raise ValueError('ვერცერთი ფაილი ვერ დაემთხვა სცენას. ' + '; '.join(skipped[:5]))
     missing = [n for n in scenes if not scenes[n][kind]]
-    if job['state'] not in ('queued', 'waiting_gpu', 'running'):
+    if job['state'] not in ACTIVE:
         job.update(state='review_images' if kind == 'image' else 'review_bases', error='')
     job.setdefault('folder_imports', {})[kind] = dict(folder=str(src), used=len(used), missing=len(missing), skipped=skipped[:50], at=time.time())
     job['folder_import'] = job['folder_imports'][kind]
@@ -544,8 +860,9 @@ def browse_folder(start=''):
 
 
 def merge(job, order):
-    if sorted(order) != sorted(s['number'] for s in job['scenes']):
-        raise ValueError('რიგი უნდა შეიცავდეს ყველა სცენას ერთხელ')
+    removed = set(read_control(job)['removed'])
+    if sorted(order) != sorted(s['number'] for s in job['scenes'] if s['number'] not in removed):
+        raise ValueError('რიგი უნდა შეიცავდეს ყველა (არაამოღებულ) სცენას ერთხელ')
     paths = [artifact(job, next(s for s in job['scenes'] if s['number'] == n)['final']) for n in order]
     sizes = [media_info(p) for p in paths]
     width, height = sizes[0]['width'], sizes[0]['height']
@@ -596,20 +913,72 @@ def router():
 
     @api.get('/jobs/{job_id}')
     def get(job_id: str):
-        return status(job_id)
+        return view(status(job_id))
 
     @api.get('/jobs/{job_id}/file')
     def file(job_id: str, path: str):
         return FileResponse(artifact(load(job_id), path))
 
+    @api.get('/jobs/{job_id}/gallery')
+    def previews(job_id: str, scene: int = 0, offset: int = 0, limit: int = 12):
+        try:
+            return gallery(load(job_id), scene, offset, limit)
+        except ValueError as error:
+            raise HTTPException(400, str(error))
+
     @api.post('/jobs/{job_id}/{action}')
     async def mutate(job_id: str, action: str, request: Request):
+        result = await do(job_id, action, request)
+        return view(result)
+
+    async def do(job_id, action, request):
         try:
             if action == 'stop':
                 (job_dir(job_id) / 'STOP').touch()
                 return load(job_id)
             if action in ('images', 'bases', 'chain', 'pilot', 'upscale'):
                 return launch(load(job_id), action)
+            if action == 'queue':
+                body = await request.json()
+                job = load(job_id)
+                queue_op(job, str(body['op']), body.get('scene'))
+                if body['op'] == 'resume' and job['state'] == 'paused':
+                    with try_idle(job_id) as idle:
+                        restart = idle
+                    if restart:
+                        return launch(job, job['action'])
+                return load(job_id)
+            if action == 'edit':
+                body = await request.json()
+                if 'trim' not in body:
+                    ov = {k: body[k] for k in ('prompt', 'regenerate', 'dynamic', 'regenerate_step') if k in body}
+                    return change(job_id, int(body['scene']), ov, bool(body.get('top', True)))
+            if action == 'upload':
+                form = await request.form()
+                kind, n = str(form['kind']), int(form['scene'])
+                if kind not in ('reference', 'image', 'base', 'final'):
+                    raise ValueError('არასწორი ფაილის ტიპი')
+                upload = form['file']
+                ext = Path(upload.filename).suffix.lower()
+                if ext not in ({'.png', '.jpg', '.jpeg', '.webp'} if kind in ('reference', 'image') else {'.mp4', '.mov', '.mkv'}):
+                    raise ValueError('ფაილის ტიპი არასწორია')
+                dst = job_dir(job_id) / 'uploads' / (uuid.uuid4().hex + ext)
+                dst.parent.mkdir(exist_ok=True)
+                with dst.open('xb') as out:
+                    shutil.copyfileobj(upload.file, out)
+                await upload.close()
+                if kind in ('base', 'final'):
+                    if media_info(dst)['duration'] <= 0:
+                        raise ValueError('ვიდეო დაზიანებულია')
+                else:
+                    from PIL import Image
+                    with Image.open(dst) as image:
+                        image.verify()
+                if kind != 'reference':
+                    if n == 0:
+                        raise ValueError('ფაილი ატვირთეთ ცალკეული სცენისთვის')
+                    rel = dst.relative_to(job_dir(job_id)).as_posix()
+                    return change(job_id, n, {kind: rel}, str(form.get('top', '1')) == '1')
             with idle_job(job_id):
                 pending = job_dir(job_id) / 'pending.json'
                 if pending.exists() and time.time() - pending.stat().st_mtime < 30:
@@ -624,28 +993,7 @@ def router():
                     return import_folder(job, body['folder'], body.get('kind', 'image'))
                 if action == 'merge':
                     return merge(job, [int(n) for n in (await request.json())['order']])
-                if action == 'upload':
-                    form = await request.form()
-                    kind, n = str(form['kind']), int(form['scene'])
-                    if kind not in ('reference', 'image', 'base'):
-                        raise ValueError('არასწორი ფაილის ტიპი')
-                    upload = form['file']
-                    ext = Path(upload.filename).suffix.lower()
-                    if ext not in ({'.png', '.jpg', '.jpeg', '.webp'} if kind in ('reference', 'image') else {'.mp4', '.mov', '.mkv'}):
-                        raise ValueError('ფაილის ტიპი არასწორია')
-                    dst = job_dir(job_id) / 'uploads' / (uuid.uuid4().hex + ext)
-                    dst.parent.mkdir(exist_ok=True)
-                    with dst.open('xb') as out:
-                        shutil.copyfileobj(upload.file, out)
-                    await upload.close()
-                    if kind == 'base':
-                        media_info(dst)
-                    else:
-                        from PIL import Image
-                        with Image.open(dst) as image:
-                            image.verify()
-                    if kind == 'image' and n == 0:
-                        raise ValueError('საწყისი სურათი ატვირთეთ ცალკეული სცენისთვის; საერთო სურათი Reference-ია')
+                if action == 'upload':  # reference only (image/base/final handled above)
                     targets = job['scenes'] if n == 0 else [next(s for s in job['scenes'] if s['number'] == n)]
                     if any(s['steps'] or s['final'] or (kind in ('reference', 'image') and s['base']) for s in targets):
                         raise ValueError('ჯერ თავიდან გენერაცია აირჩიეთ')

@@ -89,6 +89,80 @@ class FilmTests(unittest.TestCase):
                 fb.create(self.payload | change)
         self.assertEqual(fb.numbered('1. First line\nsecond line\n\n2. Next')[1], 'First line\nsecond line')
 
+    def test_pause_finishes_one_clip_releases_worker_and_resumes_exact_step(self):
+        job = self.run_worker(fb.create(self.payload), 'bases')
+        original = self.runtime.run
+        def pause_after_clip(*args):
+            result = original(*args)
+            fb.queue_op(job, 'pause')
+            return result
+        with patch.object(self.runtime, 'run', side_effect=pause_after_clip):
+            job = self.run_worker(job, 'chain')
+        self.assertEqual(job['state'], 'paused')
+        self.assertEqual(len(job['scenes'][0]['steps']), 1)
+        with fb.idle_job(job['id']):
+            pass  # Pause releases the OS lock instead of holding it forever.
+        job['updated_at'] = 1
+        fb.save(fb.job_dir(job['id']) / 'job.json', job)
+        self.assertEqual(fb.status(job['id'])['state'], 'paused')
+        scene = job['scenes'][0]
+        first = scene['steps'][0]['path']
+        fb.change(job['id'], 1, {'dynamic': [scene['dynamic'][0], 'Edited future prompt']}, False)
+        with patch.object(fb, 'launch', side_effect=lambda j, a: j) as launch:
+            app = FastAPI(); app.include_router(fb.router())
+            r = TestClient(app).post(f'/film-builder/jobs/{job["id"]}/queue', json={'op': 'resume'})
+            self.assertEqual(r.status_code, 200)
+            launch.assert_called_once()
+        before = len(self.runtime.calls)
+        job = self.run_worker(fb.load(job['id']), 'chain')
+        self.assertEqual(job['state'], 'ready')
+        self.assertEqual(len(self.runtime.calls) - before, 3)
+        self.assertEqual(job['scenes'][0]['steps'][0]['path'], first)
+        self.assertIn('Edited future prompt', self.runtime.calls[before]['prompt'])
+
+    def test_partial_regeneration_preserves_prefix_and_other_scene(self):
+        job = self.run_worker(fb.create(self.payload), 'pilot')
+        first = job['scenes'][0]['steps'][0]['path']
+        second = copy.deepcopy(job['scenes'][1])
+        old = job['scenes'][0]['steps'][1]['path']
+        job = fb.change(job['id'], 1, {'regenerate_step': 2}, False)
+        self.assertEqual(len(job['scenes'][0]['steps']), 1)
+        self.assertTrue(fb.artifact(job, old).is_file())
+        with self.assertRaises(ValueError):
+            fb.change(job['id'], 1, {'dynamic': ['Change a completed prompt', 'Next']}, False)
+        before = len(self.runtime.calls)
+        job = self.run_worker(fb.load(job['id']), 'chain')
+        self.assertEqual(len(self.runtime.calls) - before, 1)
+        self.assertEqual(job['scenes'][0]['steps'][0]['path'], first)
+        self.assertEqual(job['scenes'][1], second)
+        self.assertNotEqual(job['scenes'][0]['steps'][1]['path'], old)
+
+    def test_gallery_pagination_and_progress_500_scenes(self):
+        job = fb.create(self.payload)
+        root = fb.job_dir(job['id'])
+        (root / 'preview.mp4').write_text('5')
+        job['action'] = 'chain'
+        job['start_mode'] = 'direct'
+        job['scenes'] = [dict(number=n, prompt='Scene', dynamic=['Next'] * 10,
+                             image='', base='preview.mp4', final='',
+                             steps=[dict(path='preview.mp4', seconds=12, completed_at=i) for i in range(10)])
+                         for n in range(1, 501)]
+        fb.persist(job)
+        app = FastAPI(); app.include_router(fb.router()); client = TestClient(app)
+        page = client.get(f'/film-builder/jobs/{job["id"]}/gallery?offset=12').json()
+        self.assertEqual(page['total'], 5500)
+        self.assertEqual(len(page['items']), 12)
+        self.assertEqual([e['completed_at'] for e in page['items']],
+                         sorted((e['completed_at'] for e in page['items']), reverse=True))
+        filtered = fb.gallery(job, scene=7)
+        self.assertEqual(filtered['total'], 11)
+        self.assertTrue(all(e['scene'] == 7 for e in filtered['items']))
+        self.assertEqual(client.get(f'/film-builder/jobs/{job["id"]}/gallery?limit=5000').status_code, 400)
+        summary = fb.progress_summary(job)
+        self.assertEqual((summary['done'], summary['total'], summary['percent']), (5500, 5500, 100))
+        job['scenes'][0]['steps'].pop()
+        self.assertEqual(fb.progress_summary(job)['eta_seconds'], 12)
+
     def test_chain_recovery_uses_exact_predecessor_and_preserves_other_outputs(self):
         unrelated = self.runtime.app / 'outputs' / 'owner.mp4'
         unrelated.parent.mkdir(parents=True)
@@ -108,7 +182,7 @@ class FilmTests(unittest.TestCase):
         self.assertEqual(len(self.runtime.calls) - calls, 3)
         self.assertEqual([s['steps'][-1]['duration'] for s in job['scenes']], [15, 15])
         self.assertEqual(unrelated.read_text(), 'OWNER')
-        self.assertFalse(list(fb.job_dir(job['id']).glob('basevideo*')))
+        self.assertTrue(list(fb.job_dir(job['id']).glob('basevideo*')))
         self.assertEqual(len(list(fb.FILMS.rglob('*.mp4'))), 2)
         before = len(self.runtime.calls)
         self.run_worker(job, 'chain')
@@ -160,7 +234,10 @@ class FilmTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             fb.artifact(job, '../escape')
         with fb.idle_job(job['id']):
-            self.assertEqual(client.post(f'/film-builder/jobs/{job["id"]}/edit', json={'scene': 1, 'regenerate': True}).status_code, 409)
+            response = client.post(f'/film-builder/jobs/{job["id"]}/edit', json={'scene': 1, 'regenerate': True})
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.json()['control']['pending'], [1])
+            self.assertTrue(fb.read_control(job)['overrides']['1']['regenerate'])
 
     def test_direct_mode_uses_references_and_preserves_existing_image(self):
         runtime = fb.Runtime.__new__(fb.Runtime)
@@ -205,7 +282,7 @@ class FilmTests(unittest.TestCase):
         with patch.object(fb.os, 'replace', side_effect=denied) as replace, patch.object(fb.time, 'sleep'):
             with self.assertRaises(PermissionError):
                 fb.save(target, {'lost': True})
-            self.assertEqual(replace.call_count, 6)
+            self.assertEqual(replace.call_count, 40)
         self.assertEqual(target.read_bytes(), before)
         self.assertEqual(list(self.root.glob('atomic.json.*.tmp')), [])
         with patch.object(fb.os, 'replace', side_effect=PermissionError('non-Windows failure')) as replace:
