@@ -10,6 +10,8 @@ import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from 
 import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
 import { escapeHtml as e } from "../src/utils/escape-html";
 import type { Song } from "../src/types/song";
+import { collectKaraoke } from "../src/karaoke/catalog";
+import { renderKaraokeCatalog } from "../src/karaoke/catalog-page";
 
 async function loadSongs(): Promise<Song[]> {
   const url = process.env.VITE_SUPABASE_URL?.trim();
@@ -20,14 +22,14 @@ async function loadSongs(): Promise<Song[]> {
   }
   const rows: SongRow[] = [];
   for (let offset = 0; offset < 10_000; offset += 500) {
-    const query = new URLSearchParams({ select: songSelect, status: "eq.published", order: "published_at.desc.nullslast,id.asc", limit: "500", offset: String(offset) });
+    const query = new URLSearchParams({ select: `${songSelect},learning_mapping`, status: "eq.published", order: "published_at.desc.nullslast,id.asc", limit: "500", offset: String(offset) });
     const response = await fetch(`${url}/rest/v1/songs?${query}`, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
     if (!response.ok) throw new Error(`Songs: Supabase answered ${response.status} ${response.statusText}.`);
     const page = await response.json() as SongRow[];
     rows.push(...page);
     if (page.length < 500) break;
   }
-  return rows.map(songFromRow);
+  return rows.map(row => ({ ...songFromRow(row), learningMapping: row.learning_mapping as Record<string, unknown> }));
 }
 
 async function loadPoetry(): Promise<PoetryCatalog> {
@@ -49,6 +51,19 @@ const songs = allSongs.filter(song => {
   return true;
 }).map(song => song.youtubeVideoId ? song : { ...song, youtubeVideoId: clipFor(song.slug, song.title.ka)?.id ?? null });
 const template = await readFile("dist/index.html", "utf8");
+const karaokeCatalog = await collectKaraoke(songs, portfolio);
+const karaokeTitle = "კარაოკე | Zura Alexandria";
+const karaokeDescription = "ქართული სიმღერები ვოკალით და მინუსით — Zura Alexandria.";
+const karaokeCanonical = siteOrigin + "/karaoke/";
+const karaokeHtml = template
+  .replace(/<title>[\s\S]*?<\/title>/g, "")
+  .replace(/<meta\s+(?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[\s\S]*?>/g, "")
+  .replace(/<link rel="canonical"[^>]*>/g, "")
+  .replace("</head>", `<title>${karaokeTitle}</title><meta name="description" content="${karaokeDescription}"><link rel="canonical" href="${karaokeCanonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="Zura Alexandria"><meta property="og:title" content="${karaokeTitle}"><meta property="og:description" content="${karaokeDescription}"><meta property="og:url" content="${karaokeCanonical}"><meta property="og:image" content="${siteOrigin}/assets/zura-hero.jpg"><meta name="twitter:card" content="summary_large_image"></head>`)
+  .replace(/<div id="app">[\s\S]*?<\/div>/, () => `<div id="app">${renderHeader("ka").replaceAll('href="#', 'href="/#')}${renderKaraokeCatalog(karaokeCatalog.entries, "ka", "ready", karaokeCatalog.unavailable).replace('<main ', '<main data-karaoke-prerendered="true" ')}${renderFooter("ka").replaceAll('href="#', 'href="/#')}</div>`);
+await mkdir("dist/karaoke", { recursive: true });
+await writeFile("dist/karaoke/index.html", karaokeHtml);
+console.log(`Karaoke: ${karaokeCatalog.entries.length} listed songs; ${karaokeCatalog.unavailable} unavailable manifests.`);
 const toRootAnchors = (html: string): string => html.replaceAll('href="#', 'href="/#');
 const absolute = (value: string | null | undefined): string | null => value ? new URL(value, siteOrigin).href : null;
 const sitemap: string[] = [];

@@ -10,6 +10,7 @@ export function renderNavigation(language: Language): string {
       <a href="#videos">${labels.videos}</a>
       <a href="#music">${labels.music}</a>
       <a href="/poetry/">${language === "ka" ? "პოეზია" : "Poetry"}</a>
+      <a href="/karaoke/">${language === "ka" ? "კარაოკე" : "Karaoke"}</a>
       <a href="#services">${labels.services}</a>
       <a href="#story">${labels.story}</a>
       <a href="#contact">${labels.contact}</a>

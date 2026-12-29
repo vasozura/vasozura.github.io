@@ -21,6 +21,9 @@ import { loadOwnerDraftPreview, loadPublishedSongBySlug, loadPublishedSongPage, 
 import { playbackCoordinator } from "./audio/playback-coordinator";
 import { matchPoem, recordings, poetryUrl, type PoetryCatalog } from "./poetry/catalog";
 import { escapeHtml } from "./utils/escape-html";
+import { renderKaraokeCatalog } from "./karaoke/catalog-page";
+import type { KaraokeEntry } from "./karaoke/catalog";
+import { openLinkedKaraoke } from "./karaoke/deep-link";
 
 const appElement = document.querySelector<HTMLDivElement>("#app");
 if (!appElement) throw new Error("The application root was not found.");
@@ -64,6 +67,20 @@ let poetryViews: Awaited<typeof poetryViewsPromise>;
 let poetryUnavailable = false;
 const loadingSongSlugs = new Set<string>();
 const missingSongSlugs = new Set<string>();
+let karaokeEntries: KaraokeEntry[] = [];
+let karaokeListStatus: "ready" | "loading" | "error" | null = null;
+let karaokeUnavailable = 0;
+
+function refreshKaraokeCatalog(): void {
+  karaokeListStatus = "loading";
+  void import("./data/karaoke-catalog").then(module => module.loadKaraokeCatalog()).then(result => {
+    karaokeEntries = result.entries;
+    karaokeUnavailable = result.unavailable;
+    karaokeListStatus = "ready";
+  }).catch(() => { karaokeListStatus = "error"; }).finally(() => {
+    if (currentRoute().name === "karaoke") render();
+  });
+}
 
 const descriptions: Record<Language, string> = {
   ka: "ZURA-ს ოფიციალური მუსიკალური სივრცე — რჩეული ჩანაწერები და ორენოვანი კომპოზიტორის არქივის საფუძველი.",
@@ -282,6 +299,25 @@ function render(): void {
   if (route.name !== "home") { catalogRequest?.abort(); catalogRequest = null; window.clearTimeout(catalogTimer); }
   const routeChanged = lastRenderedHash !== currentAddress();
   if (route.name !== "admin-preview") draftPreview = null;
+  if (route.name === "karaoke") {
+    if (karaokeListStatus === null || (routeChanged && karaokeListStatus !== "loading")) refreshKaraokeCatalog();
+    document.documentElement.lang = language;
+    document.title = `${language === "ka" ? "კარაოკე" : "Karaoke"} | Zura Alexandria`;
+    setCanonical(siteOrigin + "/karaoke/");
+    document.querySelector('meta[name="description"]')?.setAttribute("content", language === "ka" ? "ქართული სიმღერები ვოკალით და მინუსით — Zura Alexandria." : "Georgian songs with vocals and instrumental backing — Zura Alexandria.");
+    updateRobots(true);
+    // Preserve the crawlable build while the first live refresh is pending or unavailable.
+    const prerendered = app.querySelector<HTMLElement>("[data-karaoke-prerendered]");
+    const preserve = prerendered && (karaokeListStatus === "loading" || karaokeListStatus === "error");
+    const content = preserve ? prerendered.outerHTML : renderKaraokeCatalog(karaokeEntries, language, karaokeListStatus ?? "loading", karaokeUnavailable);
+    app.innerHTML = `<a class="skip-link" href="#main-content">${language === "ka" ? "მთავარ შინაარსზე გადასვლა" : "Skip to main content"}</a>${rootAnchors(renderHeader(language))}${content}${rootAnchors(renderFooter(language))}`;
+    if (preserve && karaokeListStatus === "error") app.querySelector('[role="status"]')!.innerHTML = `${language === "ka" ? "განახლება ვერ მოხერხდა." : "Refresh unavailable; showing the saved list."} <button type="button" data-retry-karaoke>${language === "ka" ? "ხელახლა ცდა" : "Retry"}</button>`;
+    app.querySelector("[data-retry-karaoke]")?.addEventListener("click", () => { refreshKaraokeCatalog(); render(); });
+    bindInteractions([]);
+    if (routeChanged) scrollToRouteTop();
+    lastRenderedHash = currentAddress();
+    return;
+  }
   if (route.name === "admin") {
     updateRobots(false);
     updateDocumentMetadata();
@@ -376,6 +412,7 @@ function render(): void {
     scrollToRouteTop();
   }
   lastRenderedHash = currentAddress();
+  if (route.name === "song") openLinkedKaraoke(app, window.location.hash);
 }
 
 function renderLoadError(error: unknown): void {
@@ -407,7 +444,7 @@ document.addEventListener("click", (event) => {
   if (url.origin !== window.location.origin || window.location.pathname.startsWith("/poetry") || url.pathname.startsWith("/poetry")) return;
   const toSong = songSlugFromPath(url.pathname) !== null;
   const toHomeFromElsewhere = url.pathname === "/" && window.location.pathname !== "/";
-  if (!toSong && !toHomeFromElsewhere) return;
+  if (!toSong && !toHomeFromElsewhere && !/^\/karaoke\/?$/.test(url.pathname)) return;
   if (url.pathname === window.location.pathname && url.hash === window.location.hash) { event.preventDefault(); return; }
   event.preventDefault();
   window.history.pushState(null, "", url.pathname + url.search + url.hash);
@@ -420,7 +457,11 @@ getSupabase()?.auth.onAuthStateChange((event) => {
   if (currentRoute().name === "admin-preview") render();
 });
 
-Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs(), loadPortfolio(), import("./poetry/load").then(module => module.loadPoetry()).catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])
+Promise.all([location.pathname.startsWith("/poetry") ? poetryViewsPromise.then(views => views.loadPoetrySongs(loadPublishedSongPage, loadSongs)) : loadSongs().catch(error => {
+  // The karaoke list has its own loader and retry; a home-catalog outage must not erase its static fallback.
+  if (/^\/karaoke\/?$/.test(location.pathname)) return [] as Song[];
+  throw error;
+}), loadPortfolio(), import("./poetry/load").then(module => module.loadPoetry()).catch(() => { poetryUnavailable = true; return { poets: [], overrides: {} } as PoetryCatalog; }), poetryViewsPromise])
   .then(([loadedSongs, loadedPortfolio, loadedPoetry, loadedViews]) => {
     songs = loadedSongs;
     portfolio = loadedPortfolio;
