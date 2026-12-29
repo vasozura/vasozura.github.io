@@ -1,0 +1,1369 @@
+{
+  "catalog": "D:\\ComposerArchive\\06_CATALOG\\suno_catalog_2026-12-06.json",
+  "catalog_sha256": "e9dbe66c125919857ed06a44fb72f23a37d38c14891958d143ff5d776ffa39c9",
+  "counts": {
+    "selected": 113,
+    "archive_unrecorded": 25,
+    "archive_present": 85,
+    "with_audio_candidates": 80,
+    "with_ka_txt": 85,
+    "both_audio_and_ka_txt": 80,
+    "prepared_this_run": 0
+  },
+  "note": "Read-only path inventory; candidates are not proof of exact Published-version identity. No title/duration-only substitutions or inference performed.",
+  "songs": [
+    {
+      "id": "0a28dcad-13bd-434e-a3b9-a6b35ac4e075",
+      "title": "ზამთარი - გრიგოლ აბაშიძე",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "5eff3fc1-d30d-4a61-8f79-01040568de02",
+      "title": "ახალი წელი - შიო მღვიმელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f5cb0bfc-c42c-4446-83fa-2b9988259bc1",
+      "title": "ბაყაყი - დუტუ მეგრელი",
+      "archive": "236 - ბაყაყი - დუტუ მეგრელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\236 - ბაყაყი - დუტუ მეგრელი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\236 - ბაყაყი - დუტუ მეგრელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "4231dce3-9e03-4fb8-9749-3f4d53d0e1c5",
+      "title": "მუდო და ხვლიკი - დუტუ მეგრელი",
+      "archive": "293 - მუდო და ხვლიკი - დუტუ მეგრელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\293 - მუდო და ხვლიკი - დუტუ მეგრელი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\293 - მუდო და ხვლიკი - დუტუ მეგრელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "06d61d21-a054-4e04-babf-de46ac9683fc",
+      "title": "ზამთარი - შიო მღვიმელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "7a3ae1f4-967b-4c94-8473-8e747c3a7d47",
+      "title": "ია - შიო მღვიმელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "03eb2741-f6e0-463a-825b-f5b3a7fc909d",
+      "title": "ახალი წელი კახელებთან - ალექსანდრე საჯაია",
+      "archive": "327 - ახალი წელი კახელებთან - ალექსანდრე საჯაია",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\327 - ახალი წელი კახელებთან - ალექსანდრე საჯაია\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\327 - ახალი წელი კახელებთან - ალექსანდრე საჯაია\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\327 - ახალი წელი კახელებთან - ალექსანდრე საჯაია\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "5d77ce5e-fff2-4470-8714-c4f4bc1d72dd",
+      "title": "ხმით მშვენიერით",
+      "archive": "343 - ხმით მშვენიერით",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\343 - ხმით მშვენიერით\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\343 - ხმით მშვენიერით\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\343 - ხმით მშვენიერით\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "d41192e1-37bf-4512-9e38-32c32468f61e",
+      "title": "ფორტეპიანო - ნიკოლოზ ბარათაშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "98d7d764-bf5d-4b1a-b240-812b4cd19433",
+      "title": "ალერსი - დავით მაჩაბელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "25ddef3d-43f3-4227-89b1-7cc4e16743de",
+      "title": "თვალები - რაფიელ ერისთავი",
+      "archive": "258 - თვალები - რაფიელ ერისთავი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\258 - თვალები - რაფიელ ერისთავი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\258 - თვალები - რაფიელ ერისთავი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\258 - თვალები - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "02fe60b7-597a-4ed2-9b88-4570dc4f0708",
+      "title": "შეხერეზადეს ზღაპარი - შალვა კარმელი",
+      "archive": "309 - შეხერეზადეს ზღაპარი - შალვა კარმელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\309 - შეხერეზადეს ზღაპარი - შალვა კარმელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\309 - შეხერეზადეს ზღაპარი - შალვა კარმელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\309 - შეხერეზადეს ზღაპარი - შალვა კარმელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "754c2ae4-8d6f-43e5-baab-d3aa506ffcd0",
+      "title": "ისე უბრალოდ - ტიციან ტაბიძე",
+      "archive": "259 - ისე უბრალოდ - ტიციან ტაბიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\259 - ისე უბრალოდ - ტიციან ტაბიძე\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\259 - ისე უბრალოდ - ტიციან ტაბიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "9a7591fa-697a-4c11-8b41-320a41f8b496",
+      "title": "კარმენსიტა - ტიციან ტაბიძე",
+      "archive": "263 - კარმენსიტა - ტიციან ტაბიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\263 - კარმენსიტა - ტიციან ტაბიძე\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\263 - კარმენსიტა - ტიციან ტაბიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "096a52e6-f5f2-4653-9396-fea0650e36c4",
+      "title": "შორეული - ტიციან ტაბიძე",
+      "archive": "310 - შორეული - ტიციან ტაბიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\310 - შორეული - ტიციან ტაბიძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\310 - შორეული - ტიციან ტაბიძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\310 - შორეული - ტიციან ტაბიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "aa8bb35a-c076-4a4b-84fd-839ef9485479",
+      "title": "პირველი თოვლი - ვალერიან გაფრინდაშვილი",
+      "archive": "298 - პირველი თოვლი - ვალერიან გაფრინდაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\298 - პირველი თოვლი - ვალერიან გაფრინდაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\298 - პირველი თოვლი - ვალერიან გაფრინდაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\298 - პირველი თოვლი - ვალერიან გაფრინდაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f40c863f-9763-4671-b843-fff04aa86bf9",
+      "title": "საყურე  - ნიკოლოზ ბარათაშვილი",
+      "archive": "304 - საყურე  - ნიკოლოზ ბარათაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\304 - საყურე  - ნიკოლოზ ბარათაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\304 - საყურე  - ნიკოლოზ ბარათაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\304 - საყურე  - ნიკოლოზ ბარათაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "64c87d4c-47cc-44d7-8d26-de09cd4f58e7",
+      "title": "ჰაზალი -  შალვა ამირეჯიბი",
+      "archive": "322 - ჰაზალი -  შალვა ამირეჯიბი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "997aafca-8d61-470d-91f6-0c7c2fc91daa",
+      "title": "ზღვა - ვალერიან გაფრინდაშვილი",
+      "archive": "255 - ზღვა - ვალერიან გაფრინდაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\255 - ზღვა - ვალერიან გაფრინდაშვილი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\255 - ზღვა - ვალერიან გაფრინდაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "46e6a9d7-940f-4075-bbf7-5d561f70f9c3",
+      "title": "თბილისი - პაოლო იაშვილი",
+      "archive": "257 - თბილისი - პაოლო იაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\257 - თბილისი - პაოლო იაშვილი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\257 - თბილისი - პაოლო იაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "fdfec010-e4b7-4c5b-803a-8ba59e7f8d6c",
+      "title": "იცი, რა? - კოტე მაყაშვილი",
+      "archive": "261 - იცი, რა_ - კოტე მაყაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\261 - იცი, რა_ - კოტე მაყაშვილი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\261 - იცი, რა_ - კოტე მაყაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "7524375d-8e81-4d2d-961f-17f993d7f627",
+      "title": "ვენახი ღვთისაო",
+      "archive": "253 - ვენახი ღვთისაო",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\253 - ვენახი ღვთისაო\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\253 - ვენახი ღვთისაო\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "17d31706-ec9f-4337-886e-a1487a035fec",
+      "title": "საქართველოა ლამაზი - შიო მღვიმელი",
+      "archive": "302 - საქართველოა ლამაზი - შიო მღვიმელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\302 - საქართველოა ლამაზი - შიო მღვიმელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\302 - საქართველოა ლამაზი - შიო მღვიმელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\302 - საქართველოა ლამაზი - შიო მღვიმელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "cfffaee4-8b3f-4d63-b112-e27bd7afb599",
+      "title": "გული გავგზავნე ქვეყნადა - ვაჟა-ფშაველა",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "1ace504d-69b2-4370-a481-56ed9e28e297",
+      "title": "გასათხოვარს - გიორგი შარვაშიძე",
+      "archive": "331 - გასათხოვარს - გიორგი შარვაშიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\331 - გასათხოვარს - გიორგი შარვაშიძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\331 - გასათხოვარს - გიორგი შარვაშიძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\331 - გასათხოვარს - გიორგი შარვაშიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "cb332cca-5714-4d51-8617-219177d4f077",
+      "title": "ნეტა რას ტირი, დედილო - რაფიელ ერისთავი",
+      "archive": "296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "7517bd1b-8fa0-44f8-89e3-dfb8f26ed135",
+      "title": "ლაშარის ჯვარი - მიხა ხელაშვილი",
+      "archive": "266 - ლაშარის ჯვარი - მიხა ხელაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\266 - ლაშარის ჯვარი - მიხა ხელაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\266 - ლაშარის ჯვარი - მიხა ხელაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\266 - ლაშარის ჯვარი - მიხა ხელაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "22b0c780-825d-449b-8e8c-736432a28b66",
+      "title": "ტყეს - ვალერიან გაფრინდაშვილი",
+      "archive": "307 - ტყეს - ვალერიან გაფრინდაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\307 - ტყეს - ვალერიან გაფრინდაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\307 - ტყეს - ვალერიან გაფრინდაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\307 - ტყეს - ვალერიან გაფრინდაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "0f329251-f7a0-4aa0-b7ed-5445abb21ef6",
+      "title": "მე შენის ტრფობით ვერ გავძეხ - ვაჟა-ფშაველა",
+      "archive": "269 - მე შენის ტრფობით ვერ გავძეხ - ვაჟა-ფშაველა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\269 - მე შენის ტრფობით ვერ გავძეხ - ვაჟა-ფშაველა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\269 - მე შენის ტრფობით ვერ გავძეხ - ვაჟა-ფშაველა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\269 - მე შენის ტრფობით ვერ გავძეხ - ვაჟა-ფშაველა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "ff969f5b-a849-4437-b1a6-6f063d5fee50",
+      "title": "გაზაფხულს ია ამოდის - ვაჟა-ფშაველა",
+      "archive": "242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "1e408728-d1ba-47d6-b945-32979a0016ab",
+      "title": "აღარ მოხვიდე",
+      "archive": "30 - აღარ მოხვიდე",
+      "archive_exists": true,
+      "audio_candidates": [],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\30 - აღარ მოხვიდე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "a407aee5-db97-4e65-b47b-6ad8c8f5e044",
+      "title": "როცა ასეთი მშვიდია ღამე -  ბერდია ბერიაშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "8aeefba2-bdfe-4fb4-90f6-4bd79778877d",
+      "title": "ვარდი ატირდა - გრიგოლ აბაშიძე",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "21cc8902-7699-41af-9f77-431fe23a4082",
+      "title": "ზამთარი - ივანე ყიფიანი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": true
+    },
+    {
+      "id": "d5a565d0-ef3c-46b1-a941-280b90efb465",
+      "title": "ცისარტყელა - ალექსანდრე საჯაია",
+      "archive": "325 - ცისარტყელა - ალექსანდრე საჯაია",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\325 - ცისარტყელა - ალექსანდრე საჯაია\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\325 - ცისარტყელა - ალექსანდრე საჯაია\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\325 - ცისარტყელა - ალექსანდრე საჯაია\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "42b3b724-5c2c-4293-a4d5-1dd37585643f",
+      "title": "არაფერია - ალექსანდრე  საჯაია",
+      "archive": "328 - არაფერია - ალექსანდრე საჯაია",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\328 - არაფერია - ალექსანდრე საჯაია\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\328 - არაფერია - ალექსანდრე საჯაია\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\328 - არაფერია - ალექსანდრე საჯაია\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "c0b8303b-3ffb-4cb5-85d4-963bb08aabe9",
+      "title": "ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე",
+      "archive": "332 - ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\332 - ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\332 - ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\332 - ოხ, რომ მცოდნოდა - გიორგი შარვაშიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "c50cc454-deae-488a-a18d-94d2a2c1cb6e",
+      "title": "სიმღერა - გიორგი შარვაშიძე",
+      "archive": "333 - სიმღერა - გიორგი შარვაშიძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\333 - სიმღერა - გიორგი შარვაშიძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\333 - სიმღერა - გიორგი შარვაშიძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\333 - სიმღერა - გიორგი შარვაშიძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "5ba15ddd-d1b1-4b08-999f-26a12ac3fa95",
+      "title": "სიმღერა - რაფიელ ერისთავი",
+      "archive": "334 - სიმღერა - რაფიელ ერისთავი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "96adcb66-f214-4e9f-8eef-1567dbb31241",
+      "title": "მთვრალი თვალები - შალვა კარმელი",
+      "archive": "336 - მთვრალი თვალები - შალვა კარმელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "8deb5c70-8063-47d8-a982-0665d7929807",
+      "title": "სიყვარული ჩრდილოეთში  -  სიმონ ბერეჟიანი",
+      "archive": "339 - სიყვარული ჩრდილოეთში - სიმონ ბერეჟიანი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\339 - სიყვარული ჩრდილოეთში - სიმონ ბერეჟიანი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\339 - სიყვარული ჩრდილოეთში - სიმონ ბერეჟიანი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\339 - სიყვარული ჩრდილოეთში - სიმონ ბერეჟიანი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "571bf076-0838-40c1-8709-62b45ee06e97",
+      "title": "ახლა საღამო ხომ ცისფერია — ტერენტი გრანელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "22bfb6b6-9fc6-45d9-96ec-26622c61d427",
+      "title": "ან კი რად მოვიწყინო? - ვარლამ რუხაძე",
+      "archive": "235 - ან კი რად მოვიწყინო_ - ვარლამ რუხაძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\235 - ან კი რად მოვიწყინო_ - ვარლამ რუხაძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\235 - ან კი რად მოვიწყინო_ - ვარლამ რუხაძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\235 - ან კი რად მოვიწყინო_ - ვარლამ რუხაძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "363e0021-799b-4f81-b0f4-af7f7da6d196",
+      "title": "ვაჟა-ფშაველა  - ადგილო კურუმ-კურუმო",
+      "archive": "250 - ვაჟა-ფშაველა  - ადგილო კურუმ-კურუმო",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\250 - ვაჟა-ფშაველა  - ადგილო კურუმ-კურუმო\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\250 - ვაჟა-ფშაველა  - ადგილო კურუმ-კურუმო\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\250 - ვაჟა-ფშაველა  - ადგილო კურუმ-კურუმო\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "3678ece3-64b9-4437-b3a9-8569da23fcde",
+      "title": "გიტარა - ტერენტი გრანელი",
+      "archive": "249 - გიტარა - ტერენტი გრანელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\249 - გიტარა - ტერენტი გრანელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\249 - გიტარა - ტერენტი გრანელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\249 - გიტარა - ტერენტი გრანელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "2fcf21b2-2e71-4b88-996c-0a5e602aa379",
+      "title": "მირზა გელოვანი — ჩვენ განვშორდებით",
+      "archive": "289 - მირზა გელოვანი — ჩვენ განვშორდებით",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\289 - მირზა გელოვანი — ჩვენ განვშორდებით\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\289 - მირზა გელოვანი — ჩვენ განვშორდებით\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\289 - მირზა გელოვანი — ჩვენ განვშორდებით\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "8410d794-7a92-4ed6-95ae-57bf939efb9f",
+      "title": "ვალერიან გაფრინდაშვილი — მიზეზიანი ტრფობა",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "cf403e2e-055f-4d3a-b1a3-b1f1eb5b658d",
+      "title": "მეზვრის ღიღინი - იროდიონ ევდოშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "a9e005ea-3f95-4319-a4c8-1402d49602ae",
+      "title": "მალე, მალე - გიორგი ქუჩიშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "08d13e84-9083-448b-881f-18153bfa4420",
+      "title": "ნანინა და ოროველა-პაოლო იაშვილი",
+      "archive": "294 - ნანინა და ოროველა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\294 - ნანინა და ოროველა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\294 - ნანინა და ოროველა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\294 - ნანინა და ოროველა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f682a50c-d4ab-4ede-87e9-ccbe02e7257c",
+      "title": "ქარი ბორჯომში -  ბერდია ბერიაშვილი -რემიქსი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "ca0cdf91-9090-4567-88ec-209f7ca684ad",
+      "title": "სპარსელ ასულს  ლადო ასათიანი",
+      "archive": "306 - სპარსელ ასულს  ლადო ასათიანი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\306 - სპარსელ ასულს  ლადო ასათიანი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\306 - სპარსელ ასულს  ლადო ასათიანი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "48fbe09a-6318-4bfc-92aa-47aadb785f5e",
+      "title": "ბერდია ბერიაშვილი - რა მოგდის ქალავ?!",
+      "archive": "299 - რა მოგდის, ქალავ_",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\299 - რა მოგდის, ქალავ_\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\299 - რა მოგდის, ქალავ_\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "6c6f0751-9bac-4ea3-82c6-17a3ac534702",
+      "title": "ტიციან ტაბიძე — „სენტიმენტალური მოგზაურობა“",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "957efb7b-cc11-4793-8cbd-e19fd4a6f6f9",
+      "title": "ალექსანდრე საჯაია - სვანური მოტივებიდან",
+      "archive": "4 - ალექსანდრე საჯაია - სვანური მოტივებიდან",
+      "archive_exists": true,
+      "audio_candidates": [],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\4 - ალექსანდრე საჯაია - სვანური მოტივებიდან\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "b9c599a9-63b2-4072-9a82-522161d07a10",
+      "title": "ადამ ბობღიაშვილი-ალვანელი- („ეგ ყორნისფერი...“)",
+      "archive": "5 - ადამ ბობღიაშვილი-ალვანელი- („ეგ ყორნისფერი...“)",
+      "archive_exists": true,
+      "audio_candidates": [],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\5 - ადამ ბობღიაშვილი-ალვანელი- („ეგ ყორნისფერი...“)\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "3b18aef4-c9b9-497e-a81f-ca4338a0b4df",
+      "title": "ბერდია ბერიაშვილი - ვით დავატყვევო ლაღი ნიავი",
+      "archive": "7 - ბერდია ბერიაშვილი - ვით დავატყვევო ლაღი ნიავი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\7 - ბერდია ბერიაშვილი - ვით დავატყვევო ლაღი ნიავი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\7 - ბერდია ბერიაშვილი - ვით დავატყვევო ლაღი ნიავი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\7 - ბერდია ბერიაშვილი - ვით დავატყვევო ლაღი ნიავი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "79a18890-9360-49f1-9b04-b6e92900e34f",
+      "title": "ორი ტყვია",
+      "archive": "13 - ორი ტყვია",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\13 - ორი ტყვია\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\13 - ორი ტყვია\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "737d6018-31a5-4f88-859d-9f1fcafbe81a",
+      "title": "ბესარიონ გაბაშვილი (ბესიკი) - რა გული დავაგე შენად სარებლად",
+      "archive": "15 - ბესარიონ გაბაშვილი (ბესიკი) - რა გული დავაგე შენად სარებლად",
+      "archive_exists": true,
+      "audio_candidates": [],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\15 - ბესარიონ გაბაშვილი (ბესიკი) - რა გული დავაგე შენად სარებლად\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "121b5dca-e3a5-4410-a537-4a86d0b53b9c",
+      "title": "ბერდია ბერიაშვილი - ღია ფანჯრიდან ანუ ჩემი ნათელხილვები",
+      "archive": "17 - ბერდია ბერიაშვილი - ღია ფანჯრიდან ანუ ჩემი ნათელხილვები",
+      "archive_exists": true,
+      "audio_candidates": [],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\17 - ბერდია ბერიაშვილი - ღია ფანჯრიდან ანუ ჩემი ნათელხილვები\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "2017ae41-bc61-481b-b471-f596623fb3e0",
+      "title": "ბერდია ბერიაშვილი - ჩემგან შორს არი",
+      "archive": "33 - ბერდია ბერიაშვილი - ჩემგან შორს არი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "d734d07e-9e42-4570-82c6-2ba8a182901e",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ",
+      "archive": "35 - სიგიჟემდის მიყვარდი, მაშინ",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\35 - სიგიჟემდის მიყვარდი, მაშინ\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\35 - სიგიჟემდის მიყვარდი, მაშინ\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\35 - სიგიჟემდის მიყვარდი, მაშინ\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "af9a4bab-9b42-4b12-bac0-30623387eae0",
+      "title": "ბერდია ბერიაშვილი - აქსიომა",
+      "archive": "37 - ბერდია ბერიაშვილი - აქსიომა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "304f1b29-075b-40d1-99a9-daf73aa33cbd",
+      "title": "ბერდია ბერიაშვილი - საფიცარი",
+      "archive": "38 - ბერდია ბერიაშვილი - საფიცარი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "72614a3e-0ede-4af8-bdb3-3ade21a9a1fa",
+      "title": "გხვდები",
+      "archive": "46 - გხვდები",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\46 - გხვდები\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\46 - გხვდები\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\46 - გხვდები\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "4848401c-51fb-4680-acea-1c2e4b566b45",
+      "title": "სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი",
+      "archive": "48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f59d2437-d9cf-40ce-9d51-80de18a46d71",
+      "title": "სხვისი გული -ბერდია ბერიაშვილი - გული",
+      "archive": "49 - სხვისი გული - ბერდია ბერიაშვილი - გული | 49 - სხვისი გული -ბერდია ბერიაშვილი - გული",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "0d116a84-60f9-40a8-9e92-3fb7ec695076",
+      "title": "მეხი დიდ ხეებს ეძებს- ბერდია ბერიაშვილი",
+      "archive": "57 - მეხი დიდ ხეებს ეძებს - ბერდია ბერიაშვილი | 57 - მეხი დიდ ხეებს ეძებს- ბერდია ბერიაშვილი",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "77e62e25-d1aa-4b31-9557-ecc7bc5d8625",
+      "title": "ხეივანთან ჩავიარე -- ბერდია ბერიაშვილი",
+      "archive": "59 - ხეივანთან ჩავიარე - ბერდია ბერიაშვილი | 59 - ხეივანთან ჩავიარე -- ბერდია ბერიაშვილი",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "1829ca46-999c-4702-ba35-6a8b26567886",
+      "title": "როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი",
+      "archive": "61 - როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\61 - როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\61 - როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\61 - როცა ძალიან მოგენატრები - ბერდია ბერიაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "e6d26ce4-98b6-4703-bc28-e2eb9db4b03f",
+      "title": "ჰეი...",
+      "archive": "65 - ჰეი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\65 - ჰეი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\65 - ჰეი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\65 - ჰეი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "7ed0ff36-085e-4ace-8866-48461085394a",
+      "title": "მიხაკის ხუნდები (Remastered)",
+      "archive": "66 - მიხაკის ხუნდები (Remastered)",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\66 - მიხაკის ხუნდები (Remastered)\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\66 - მიხაკის ხუნდები (Remastered)\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\66 - მიხაკის ხუნდები (Remastered)\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "8d0a27db-6770-4797-8459-85c64f124f52",
+      "title": "გამოიგონე",
+      "archive": "70 - გამოიგონე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\70 - გამოიგონე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\70 - გამოიგონე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\70 - გამოიგონე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f1d5af21-cb79-4a8d-9e56-4506bdaa025f",
+      "title": "ლურჯი ქოლგა",
+      "archive": "76 - ლურჯი ქოლგა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\76 - ლურჯი ქოლგა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\76 - ლურჯი ქოლგა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\76 - ლურჯი ქოლგა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "af5b6af8-24d2-429e-a9b8-f8cd24645791",
+      "title": "მაისი-თვრამეტი",
+      "archive": "79 - მაისი-თვრამეტი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\79 - მაისი-თვრამეტი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\79 - მაისი-თვრამეტი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "497e2af5-d753-40fc-af74-34d804d597ec",
+      "title": "წითელი ვარდები",
+      "archive": "78 - წითელი ვარდები",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\78 - წითელი ვარდები\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\78 - წითელი ვარდები\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\78 - წითელი ვარდები\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "03be0987-d3e8-46f0-a84b-b45422d99238",
+      "title": "თეთრი ქვები",
+      "archive": "77 - თეთრი ქვები",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\77 - თეთრი ქვები\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\77 - თეთრი ქვები\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\77 - თეთრი ქვები\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "6d1c9abb-14c7-4b7c-b8f3-68828dcbc231",
+      "title": "რხევით ნაზო",
+      "archive": "81 - რხევით ნაზო",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\81 - რხევით ნაზო\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\81 - რხევით ნაზო\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\81 - რხევით ნაზო\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "cff0def8-3981-4076-910b-e92ec12dca9e",
+      "title": "ჟღალი მიმინო",
+      "archive": "197 - ჟღალი მიმინო",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\197 - ჟღალი მიმინო\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\197 - ჟღალი მიმინო\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\197 - ჟღალი მიმინო\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "76045bfb-e742-499f-9761-d6727e8ae1f0",
+      "title": "Nescimus Tempus",
+      "archive": "193 - Nescimus Tempus",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\193 - Nescimus Tempus\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\193 - Nescimus Tempus\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "720c6033-4ca6-44bc-92ae-be39ba810460",
+      "title": "თოვლი თოვს - ალექსანდრე საჯაია",
+      "archive": "326 - თოვლი თოვს - ალექსანდრე საჯაია",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\326 - თოვლი თოვს - ალექსანდრე საჯაია\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\326 - თოვლი თოვს - ალექსანდრე საჯაია\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\326 - თოვლი თოვს - ალექსანდრე საჯაია\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "d09ba33b-49bb-421d-b1d0-7d73bc6dcdcf",
+      "title": "თეთრი გედი - სოფო მგელაძე",
+      "archive": "329 - თეთრი გედი - სოფო მგელაძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\329 - თეთრი გედი - სოფო მგელაძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\329 - თეთრი გედი - სოფო მგელაძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\329 - თეთრი გედი - სოფო მგელაძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "3f2a4f58-2dda-4a8b-82cf-efa2564b376d",
+      "title": "ლერწამი - სოფო მგელაძე",
+      "archive": "330 - ლერწამი - სოფო მგელაძე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\330 - ლერწამი - სოფო მგელაძე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\330 - ლერწამი - სოფო მგელაძე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\330 - ლერწამი - სოფო მგელაძე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "b9780895-0ef7-4975-ac75-379ef0899b03",
+      "title": "სამშობლო უცხოეთში - სიმონ ბერეჟიანი",
+      "archive": "340 - სამშობლო უცხოეთში - სიმონ ბერეჟიანი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\340 - სამშობლო უცხოეთში - სიმონ ბერეჟიანი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\340 - სამშობლო უცხოეთში - სიმონ ბერეჟიანი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\340 - სამშობლო უცხოეთში - სიმონ ბერეჟიანი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "e42a164b-c37b-432c-966e-ccd08b387943",
+      "title": "თოვლი - ტერენტი გრანელი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "62c092d7-24eb-4e1d-967d-d3eed99ac548",
+      "title": "სარკეში - ვალერიან გაფრინდაშვილი",
+      "archive": "301 - სარკეში - ვალერიან გაფრინდაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\301 - სარკეში - ვალერიან გაფრინდაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\301 - სარკეში - ვალერიან გაფრინდაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\301 - სარკეში - ვალერიან გაფრინდაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "34c3c57d-6581-40fe-9608-3d65fb72a2d1",
+      "title": "შევიშრობ ცრემლსა - ნიკოლოზ ბარათაშვილი",
+      "archive": "308 - შევიშრობ ცრემლსა - ნიკოლოზ ბარათაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\308 - შევიშრობ ცრემლსა - ნიკოლოზ ბარათაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\308 - შევიშრობ ცრემლსა - ნიკოლოზ ბარათაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\308 - შევიშრობ ცრემლსა - ნიკოლოზ ბარათაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "a574c0ec-dd53-4e90-9f80-972d1af3ea2a",
+      "title": "ვალერიან გაფრინდაშვილი - მარტოობის დედოფალი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "eacd09d6-73ac-4c06-a120-a034f533e17c",
+      "title": "მიყვარდი",
+      "archive": "129 - მიყვარდი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\129 - მიყვარდი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\129 - მიყვარდი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f4a725aa-5041-42f4-8472-d87e16569caf",
+      "title": "ახალ წლის მილოცვა - იოსებ დავითაშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "a91795db-5320-4620-a1cc-6b64eb13bb71",
+      "title": "ღმერთო - პაოლო იაშვილი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "1e6463d2-39e5-446d-951a-89ce5884b2de",
+      "title": "გოგოს ჭირიმე - რაფიელ ერისთავი",
+      "archive": "337 - გოგოს ჭირიმე - რაფიელ ერისთავი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\337 - გოგოს ჭირიმე - რაფიელ ერისთავი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\337 - გოგოს ჭირიმე - რაფიელ ერისთავი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\337 - გოგოს ჭირიმე - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "6aabf9ef-c9d2-49bc-8e1d-5368acf7b769",
+      "title": "შენი თვალები - შალვა კარმელი",
+      "archive": "338 - შენი თვალები - შალვა კარმელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\338 - შენი თვალები - შალვა კარმელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\338 - შენი თვალები - შალვა კარმელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\338 - შენი თვალები - შალვა კარმელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "b753bed4-fbbc-45f5-9087-7fcfa1a3a1a4",
+      "title": "შენი სიყვარული მშივა — იეთიმ გურჯი",
+      "archive": "344 - შენი სიყვარული მშივა — იეთიმ გურჯი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\344 - შენი სიყვარული მშივა — იეთიმ გურჯი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\344 - შენი სიყვარული მშივა — იეთიმ გურჯი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\344 - შენი სიყვარული მშივა — იეთიმ გურჯი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "9a418443-6082-430a-baed-b82f7624f687",
+      "title": "ვედრება - მიხა ხელაშვილი",
+      "archive": "251 - ვედრება - მიხა ხელაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\251 - ვედრება - მიხა ხელაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\251 - ვედრება - მიხა ხელაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\251 - ვედრება - მიხა ხელაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "d9f7a002-b4a5-401b-8f84-190b824c75e3",
+      "title": "გაჰქრა კვალი - კოტე მაყაშვილი",
+      "archive": "245 - გაჰქრა კვალი - კოტე მაყაშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\245 - გაჰქრა კვალი - კოტე მაყაშვილი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\245 - გაჰქრა კვალი - კოტე მაყაშვილი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\245 - გაჰქრა კვალი - კოტე მაყაშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "ddf5fb27-8170-4168-8f8e-53113b889413",
+      "title": "კოხტა გოგო წყალზე მიდის - გიორგი ქუჩიშვილი",
+      "archive": "265 - კოხტა გოგო წყალზე მიდის - გიორგი ქუჩიშვილი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\265 - კოხტა გოგო წყალზე მიდის - გიორგი ქუჩიშვილი\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\265 - კოხტა გოგო წყალზე მიდის - გიორგი ქუჩიშვილი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "185fd67c-ea14-48cd-a06c-b7626c700705",
+      "title": "ლეკის ქალი  - რაფიელ ერისთავი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "730443da-5e1f-47b2-95f5-42c1743510a5",
+      "title": "ნუღარ აკვნესებ მაგ ფანდურს - რაფიელ ერისთავი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "4a2aece9-f2ef-41c1-89ee-353918c99837",
+      "title": "ამოდის მთვარე, პირ-მომცინარე",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "b81e1f35-b853-4b35-9e13-3620d8482482",
+      "title": "ნიღაბიანებო! (clip)",
+      "archive": "34 - ნიღაბიანებო! (clip)",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\34 - ნიღაბიანებო! (clip)\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\34 - ნიღაბიანებო! (clip)\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\34 - ნიღაბიანებო! (clip)\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "5bb31f2e-c7be-40bb-b101-743c1c65d7fd",
+      "title": "ჩიტთა გუნდებით",
+      "archive": "312 - ჩიტთა გუნდებით",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\312 - ჩიტთა გუნდებით\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\312 - ჩიტთა გუნდებით\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\312 - ჩიტთა გუნდებით\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "00ac369b-0d77-42b6-951d-628b908699e3",
+      "title": "სასაფლაო - ლადო ასათიანი",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "c1234400-eb30-4452-ba2c-3b1bf1b34e36",
+      "title": "მინდა იცოდე — რომ აღარა ვარ,",
+      "archive": "",
+      "archive_exists": false,
+      "audio_candidates": [],
+      "lyrics_path": null,
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "fdf581a0-889c-4d1e-a39d-936ac1e22b97",
+      "title": "ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე",
+      "archive": "44 - ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\44 - ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\44 - ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\44 - ნუ დააბრალებ სხვას - ბერდია ბერიაშვილი - თავს დააბრალე\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "55e7111f-359d-4d55-bc81-52a4c00402e1",
+      "title": "ყვავილს შევჩივლებ",
+      "archive": "63 - ყვავილს შევჩივლებ",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\63 - ყვავილს შევჩივლებ\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\63 - ყვავილს შევჩივლებ\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\63 - ყვავილს შევჩივლებ\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "b5ec3faa-cdfc-4c51-81c7-21122c1b2b94",
+      "title": "მოლიცლიცე სანთელი",
+      "archive": "64 - მოლიცლიცე სანთელი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\64 - მოლიცლიცე სანთელი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\64 - მოლიცლიცე სანთელი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\64 - მოლიცლიცე სანთელი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "565a8ce0-8814-42a4-8321-550de3669568",
+      "title": "ლერწამო ვეღარ",
+      "archive": "32 - ლერწამო ვეღარ",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\32 - ლერწამო ვეღარ\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\32 - ლერწამო ვეღარ\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "07daba00-66c2-4ee4-b4af-80018b795b66",
+      "title": "უხერხულია - შენ გერქვას ცოლი",
+      "archive": "82 - უხერხულია - შენ გერქვას ცოლი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\82 - უხერხულია - შენ გერქვას ცოლი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\82 - უხერხულია - შენ გერქვას ცოლი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\82 - უხერხულია - შენ გერქვას ცოლი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "3ec92543-f3b8-4e1e-a5ab-8d4cf5a7a364",
+      "title": "ცისფერი თვალები -ტერნეტი გრანელი",
+      "archive": "83 - ცისფერი თვალები",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\83 - ცისფერი თვალები\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\83 - ცისფერი თვალები\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\83 - ცისფერი თვალები\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "1f0dee8e-8343-444f-beba-f4c91ec4ee2a",
+      "title": "გაწყვეტილი ლარი",
+      "archive": "85 - გაწყვეტილი ლარი",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\85 - გაწყვეტილი ლარი\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\85 - გაწყვეტილი ლარი\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\85 - გაწყვეტილი ლარი\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "f475e2e2-4025-41a7-8064-bf836bc22793",
+      "title": "გული დაიქანცა",
+      "archive": "108 - გული დაიქანცა",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\108 - გული დაიქანცა\\audio\\original.mp3",
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\108 - გული დაიქანცა\\audio\\original.wav"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\108 - გული დაიქანცა\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    },
+    {
+      "id": "d39ac3c8-03e9-4a95-b274-81c8ed4ebb08",
+      "title": "მინდა იცოდე — რომ აღარა ვარ,",
+      "archive": "110 - მინდა იცოდე — რომ აღარა ვარ,",
+      "archive_exists": true,
+      "audio_candidates": [
+        "D:\\ComposerArchive\\01_LIBRARY\\songs\\110 - მინდა იცოდე — რომ აღარა ვარ,\\audio\\original.mp3"
+      ],
+      "lyrics_path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\110 - მინდა იცოდე — რომ აღარა ვარ,\\lyrics\\ka.txt",
+      "identity_verified": false,
+      "hold": false
+    }
+  ]
+}
