@@ -895,3 +895,9 @@ Synced the clean D:/Prog/_codex/site clone with --ff-only and pre-edit --rebase.
 Next for Claude/owner: restore PC3 share connectivity, then retry the assigned fetch. No retry scheduler was installed by this blocked run. No code changes, so pnpm typecheck/test/build were not run. Documentation only with [skip ci]; no production, portfolio/covers, OneDrive, media, upload or publication changes. No second task started.
 
 Blocker evidence commit: `cb42b99` pushed successfully. Final task-board commit reference follows; no code changes.
+
+## Codex Adobe Stock technical prep blocked (2026-12-29)
+
+Synced the clean clone with --ff-only and pre-edit --rebase; skipped already blocked/completed tasks under the board order. Worked only on Adobe Stock 50 technical prep. Evidence commit `fb3f374` [skip ci] inventories all 50 selections: 44 present at listed paths, five exact-filename relocation candidates under clips/groups (identity not independently verified), one missing local filename lib_custom_clips_calm_31292.mp4. SHA-256 and ffprobe data for the 49 readable candidates are in docs/adobe-stock-2026-12-29-inventory.json; report: docs/ADOBE_STOCK_PREP_2026-12-29.md. All 49 are 624x360/16 fps, ~5.062 seconds, contrary to the expected 832x480. Preserve their existing 16:9 ratio when processing.
+
+Task remains [~], blocked: pterm discovery failed with `AxiosError: connect ETIMEDOUT 192.168.1.19:42000`, both sandboxed and unsandboxed. Loopback control plane also refused connection. No app launched or stopped, no inference or two-clip trial, 0 processed. Single GPU sample was idle; full idle gate/owner queue not verified. Next for Claude/owner: restore Pinokio connectivity and resolve the missing source before resuming. No source/CSV/archive changes, no production/portfolio/covers/OneDrive access or publication. Documentation/evidence only; pnpm typecheck/test/build not rerun because no code changed. No second task started.
