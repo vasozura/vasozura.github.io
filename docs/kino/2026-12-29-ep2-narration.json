@@ -1,0 +1,213 @@
+{
+  "source_srt": "D:\\Prog\\MusicToVideo\\Library\\_agent\\kino\\episode2_narration.srt",
+  "source_sha256": "88006c5c32ad0d79570e51bb697be5e30647ea9e793130fba92a1c64d0297e52",
+  "model_sha256": "2bedd3b2218b304cc35aabecfe32cdbe891b3fa434f10e22d01d5abc9c628243",
+  "config_sha256": "1971e91a704c2ff382ab0fb09076a7d8a0f5094aecfa25f827428155752e0bbd",
+  "length_scale": 1.1,
+  "sentence_silence": 0.4,
+  "device": "CPU",
+  "text_changes": [],
+  "original_start_mix": {
+    "file": "narration_full.wav",
+    "duration": 83.8344375,
+    "gain": 0.6937420610289516,
+    "sha256": "d0f78b3ac365beba6d98103368be2bab75148868dd8a7958f49bba3e8c6af82c"
+  },
+  "fitted_mix": {
+    "file": "narration_full_fitted.wav",
+    "duration": 98.569125,
+    "gain": 0.9289540815231628,
+    "sha256": "b2e100111ec365a3b9b9fd55a4a1499f278694514ca07c072942af6ae074c1fe"
+  },
+  "original_start_overlap_cues": [
+    1,
+    5,
+    6,
+    8,
+    9,
+    10,
+    13
+  ],
+  "cues": [
+    {
+      "cue": 1,
+      "original_start": 0.3,
+      "original_end": 4.2,
+      "duration": 6.860408163265306,
+      "overflow_seconds": 2.9604081632653054,
+      "fitted_start": 0.3,
+      "fitted_end": 7.160408163265306,
+      "audio_end_at_original_start": 7.160408163265306,
+      "file": "cue_01.wav",
+      "sha256": "4f06b5147637597be248fc6a56d38a9739623eb6f039c287145c3ecd0398b69c"
+    },
+    {
+      "cue": 2,
+      "original_start": 4.7,
+      "original_end": 9.1,
+      "duration": 4.73687074829932,
+      "overflow_seconds": 0.3368707482993205,
+      "fitted_start": 7.660408163265306,
+      "fitted_end": 12.397278911564626,
+      "audio_end_at_original_start": 9.43687074829932,
+      "file": "cue_02.wav",
+      "sha256": "de6cda02e37964713de52f0ca5fde8598b00aa4e6ec565f9141d8e3d7df2cf7f"
+    },
+    {
+      "cue": 3,
+      "original_start": 9.6,
+      "original_end": 13.5,
+      "duration": 3.436553287981859,
+      "overflow_seconds": 0,
+      "fitted_start": 12.897278911564626,
+      "fitted_end": 16.797278911564625,
+      "audio_end_at_original_start": 13.036553287981858,
+      "file": "cue_03.wav",
+      "sha256": "946110c49b852f48c0d395354cc3e8eee892c58df7208b1d764475476652d79e"
+    },
+    {
+      "cue": 4,
+      "original_start": 14.0,
+      "original_end": 17.5,
+      "duration": 2.9257142857142857,
+      "overflow_seconds": 0,
+      "fitted_start": 17.297278911564625,
+      "fitted_end": 20.797278911564625,
+      "audio_end_at_original_start": 16.925714285714285,
+      "file": "cue_04.wav",
+      "sha256": "14de60adc3ca3afa25d8192fcfa415e84cda5da2ef3c638b5cf86f98d02ef8b9"
+    },
+    {
+      "cue": 5,
+      "original_start": 18.0,
+      "original_end": 24.5,
+      "duration": 8.27156462585034,
+      "overflow_seconds": 1.7715646258503401,
+      "fitted_start": 21.297278911564625,
+      "fitted_end": 29.568843537414963,
+      "audio_end_at_original_start": 26.27156462585034,
+      "file": "cue_05.wav",
+      "sha256": "d30d2e385107214074fb8fbc4c6944bf5d24d0bd8f9c8f0d428dc42062aac6f5"
+    },
+    {
+      "cue": 6,
+      "original_start": 25.0,
+      "original_end": 29.9,
+      "duration": 5.438730158730158,
+      "overflow_seconds": 0.5387301587301598,
+      "fitted_start": 30.068843537414963,
+      "fitted_end": 35.50757369614512,
+      "audio_end_at_original_start": 30.43873015873016,
+      "file": "cue_06.wav",
+      "sha256": "d34e74b662f874284c740c325df5850b87d5daed1934081d50c6c9e0555c1aad"
+    },
+    {
+      "cue": 7,
+      "original_start": 30.4,
+      "original_end": 36.4,
+      "duration": 5.572789115646258,
+      "overflow_seconds": 0,
+      "fitted_start": 36.00757369614512,
+      "fitted_end": 42.00757369614512,
+      "audio_end_at_original_start": 35.97278911564626,
+      "file": "cue_07.wav",
+      "sha256": "21f2565b9a63e6129ddaa6da20196be464a734092285ba43eb94b34c0c98a8f5"
+    },
+    {
+      "cue": 8,
+      "original_start": 36.9,
+      "original_end": 43.4,
+      "duration": 8.009795918367347,
+      "overflow_seconds": 1.509795918367347,
+      "fitted_start": 42.50757369614512,
+      "fitted_end": 50.51736961451247,
+      "audio_end_at_original_start": 44.909795918367344,
+      "file": "cue_08.wav",
+      "sha256": "4b99a1e51bbd73778cf6eba8ebccadf4d587d98c203dc9f3f51cbd0d2fa778ff"
+    },
+    {
+      "cue": 9,
+      "original_start": 43.9,
+      "original_end": 51.4,
+      "duration": 9.930702947845806,
+      "overflow_seconds": 2.4307029478458055,
+      "fitted_start": 51.01736961451247,
+      "fitted_end": 60.94807256235828,
+      "audio_end_at_original_start": 53.83070294784581,
+      "file": "cue_09.wav",
+      "sha256": "20c7702b7511cfca5a32c254a1883499ac6c6990b7db442531926064aebfa6cc"
+    },
+    {
+      "cue": 10,
+      "original_start": 51.9,
+      "original_end": 56.8,
+      "duration": 5.780680272108843,
+      "overflow_seconds": 0.8806802721088447,
+      "fitted_start": 61.44807256235828,
+      "fitted_end": 67.22875283446712,
+      "audio_end_at_original_start": 57.680680272108845,
+      "file": "cue_10.wav",
+      "sha256": "36e88de96e4269aab5d2c7cae268eebc7e077727348d9db9c440be2a2615b9ad"
+    },
+    {
+      "cue": 11,
+      "original_start": 57.3,
+      "original_end": 60.8,
+      "duration": 2.426485260770975,
+      "overflow_seconds": 0,
+      "fitted_start": 67.72875283446712,
+      "fitted_end": 71.22875283446712,
+      "audio_end_at_original_start": 59.72648526077097,
+      "file": "cue_11.wav",
+      "sha256": "f6e53a4a3c2fadf714078489e74446e384d2ddf830591985aaea33253971150e"
+    },
+    {
+      "cue": 12,
+      "original_start": 61.3,
+      "original_end": 65.7,
+      "duration": 4.010702947845805,
+      "overflow_seconds": 0,
+      "fitted_start": 71.72875283446712,
+      "fitted_end": 76.12875283446712,
+      "audio_end_at_original_start": 65.3107029478458,
+      "file": "cue_12.wav",
+      "sha256": "c8ca9d4b469810414f63983635f3534189af6a8846aec4295809d4ffb7e4f46e"
+    },
+    {
+      "cue": 13,
+      "original_start": 66.2,
+      "original_end": 73.2,
+      "duration": 11.3059410430839,
+      "overflow_seconds": 4.3059410430839,
+      "fitted_start": 76.62875283446712,
+      "fitted_end": 87.93469387755103,
+      "audio_end_at_original_start": 77.50594104308391,
+      "file": "cue_13.wav",
+      "sha256": "cf5db7ce4810104f74d175f3f93a4c010fcc10787d75169ed77488b0fa29535f"
+    },
+    {
+      "cue": 14,
+      "original_start": 73.7,
+      "original_end": 81.8,
+      "duration": 10.134421768707483,
+      "overflow_seconds": 2.034421768707489,
+      "fitted_start": 88.43469387755103,
+      "fitted_end": 98.56911564625851,
+      "audio_end_at_original_start": 83.83442176870749,
+      "file": "cue_14.wav",
+      "sha256": "588134d54552d99a5241e7652b398f2030a6431561a5d1790ed70d87e8b1e59b"
+    }
+  ],
+  "verification": "14 verbatim cues; exact hashes; PCM formats/durations; sample-exact mix placement; no clipping; fitted SRT covers speech",
+  "output_directory": "D:\\Prog\\MusicToVideo\\Library\\_agent\\kino\\ep2\\narration",
+  "versions": [
+    "flatbuffers==26.12.11",
+    "numpy==2.4.6",
+    "onnxruntime==1.32.0",
+    "packaging==26.4",
+    "pathvalidate==3.3.1",
+    "piper-tts==1.9.3",
+    "protobuf==7.37.1",
+    "scipy==1.17.1"
+  ]
+}
