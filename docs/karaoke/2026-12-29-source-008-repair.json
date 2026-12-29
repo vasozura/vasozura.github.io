@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-29T02:01:29.117043+00:00",
+  "slug": "source-008-ad1b2509",
+  "songId": "6caa110c-d174-452b-a80f-48cd0f290294",
+  "publicSnapshotSha256": "9a28d0b9efe4ec7280c55dc681b5e04533c9abb17ad75955beb1330549db195d",
+  "authoritativeLyricsSha256": "f4d2e7b8bdb9ae7926357b6d43162e87895e0af64aa15f4eb913c4173e553f06",
+  "editorTimingSha256": "f1b709fe4f78948fd25bf81061f4f67c27cb77c6a98f4d5c4ad52c394cecd921",
+  "editorLines": 60,
+  "warnings": [],
+  "package": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-f1b709fe4f78-v2-editor-f4d2e7b8bdb9",
+  "indexBackup": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\index.before-source-008-20261229.json",
+  "indexBeforeSha256": "47d6aa6bb07c5c800ae61ca34ff0b6f944977a23853e30389947f12924a9bd57",
+  "indexAfterSha256": "33bb268d0d927b0c3fcd28294be1532d7f81a55c5946aadecba82ff5fa2bb59b",
+  "preservedInputs": {
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\instrumental.mp3": "e8a95997f03e66d356ca25d42d9b020fbe9d8e4051827cfb801449c49e608871",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\manifest.json": "61bc613133fdb631008c1da91b7ba5055fda44451fd419040a027da42b7993f5",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\original.mp3": "60a1965a0b3574d94032223a24e8d2cd23f60027360d8e495104a38b8ff92741",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\rendered-minus.timing.json": "eed47af5f9ee9b4f6ecaaa28f3fe6ccca951e0738f057baedf92e0ab6a5c89b3",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\rendered-vocal.timing.json": "eed47af5f9ee9b4f6ecaaa28f3fe6ccca951e0738f057baedf92e0ab6a5c89b3",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\sources.json": "44eeeb143de92400cf7f84be56c9a84e37a94c2890da8a7da76aebd0c6055221",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\upload-plan.json": "f98a6f6020c3bf96f6261650847f7bb565f6e253b83cd28fb0c879351f1ee4c4",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\site_packages\\source-008-ad1b2509\\d91fe9d18e69-eed47af5f9ee-v2-f9d3af196c08-review\\UPLOAD_AFTER_REVIEW.bat": "c6dd61a14230caff21cee4f84a6abe670eda74e2df76b7a8a580501a1c1609af",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\edits\\ეგ_ყორნისფერი.json": "f1b709fe4f78948fd25bf81061f4f67c27cb77c6a98f4d5c4ad52c394cecd921",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ეგ_ყორნისფერი\\karaoke_minus.timing.json": "eed47af5f9ee9b4f6ecaaa28f3fe6ccca951e0738f057baedf92e0ab6a5c89b3",
+    "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out_v2\\ეგ_ყორნისფერი\\karaoke_vocal.timing.json": "eed47af5f9ee9b4f6ecaaa28f3fe6ccca951e0738f057baedf92e0ab6a5c89b3"
+  },
+  "packageFiles": {
+    "instrumental.mp3": "e8a95997f03e66d356ca25d42d9b020fbe9d8e4051827cfb801449c49e608871",
+    "lyric-line-map.json": "dda45ac2f90713782836e720612b9dc20d8b41b2d52f008e2306d4f190244943",
+    "manifest.json": "d708e6954ad88b7144a8672ea14cac11178d9cf71f42dc9def8ed85b165ec47f",
+    "original.mp3": "60a1965a0b3574d94032223a24e8d2cd23f60027360d8e495104a38b8ff92741",
+    "rendered-minus.timing.json": "f1b709fe4f78948fd25bf81061f4f67c27cb77c6a98f4d5c4ad52c394cecd921",
+    "rendered-vocal.timing.json": "f1b709fe4f78948fd25bf81061f4f67c27cb77c6a98f4d5c4ad52c394cecd921",
+    "sources.json": "e92c9e036e190f6a21298e245691ee4a62274e7ce57e2d4ddb6c9404ae37afa8",
+    "upload-plan.json": "f98a6f6020c3bf96f6261650847f7bb565f6e253b83cd28fb0c879351f1ee4c4"
+  },
+  "otherIndexRowsUnchanged": true,
+  "winterStillHeld": true,
+  "uploaded": false
+}
