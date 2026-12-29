@@ -1,0 +1,1486 @@
+{
+    "date":  "2026-12-29",
+    "task":  "Adobe Stock 50 technical prep",
+    "rendered":  0,
+    "blocker":  "Pinokio control plane unreachable: ETIMEDOUT 192.168.1.19:42000; loopback connection refused. No processing submitted.",
+    "items":  [
+                  {
+                      "number":  1,
+                      "listed":  "clips/transforms/24_muddy-bubbling/lib_transforms_p24pos_reflective_00069_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\24_muddy-bubbling\\lib_transforms_p24pos_reflective_00069_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "e3aea72460c9f95c6f0202f5d9be2daf58d284fe9bea2d5c417458df91448959",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  2,
+                      "listed":  "clips/autumn/05_streaking_window/lib_autumn_s05_reflective_01687_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\autumn\\05_streaking_window\\lib_autumn_s05_reflective_01687_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "8fc03e22ad97113e644115ac8018869bec2c1b9bbd53c95ca276c26e6f616b74",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  3,
+                      "listed":  "clips/transforms/10_raven-dove/lib_transforms_p10neg_intense_01319_c2_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\10_raven-dove\\lib_transforms_p10neg_intense_01319_c2_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "0be85b7b70ad29473735e04385dba7e86489319eabcbc709cbc6e04de2414d36",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  4,
+                      "listed":  "clips/transforms/24_muddy-bubbling/lib_transforms_p24neg_intense_01535_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\24_muddy-bubbling\\lib_transforms_p24neg_intense_01535_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "87d5541a303e7d0aff5342e737ed78e43c7b573fcb884acd0829f5382cbb3f6d",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  5,
+                      "listed":  "clips/transforms/27_frozen-thundering/lib_transforms_p27neg_intense_00079_c2_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\27_frozen-thundering\\lib_transforms_p27neg_intense_00079_c2_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "8f200933eaace6412b390040fd16344c4762e80e0606fc0eb9cf2be880f62f27",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  6,
+                      "listed":  "clips/transforms/50_volcanic-beach/lib_transforms_p50pos_calm_01572_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\50_volcanic-beach\\lib_transforms_p50pos_calm_01572_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "40d12ed0bea94d7b094447802b4f749d173c9910764a05a7d44134aa63a1b444",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  7,
+                      "listed":  "clips/transforms/65_sunken-boat/lib_transforms_p65pos_calm_00440_c2_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\65_sunken-boat\\lib_transforms_p65pos_calm_00440_c2_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "a4439b5a3bf874c1175de37cd325e307b999fd94fe346ad163f71fb93015847a",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  8,
+                      "listed":  "clips/georgia_nature/lib_custom_georgia_nature_calm_04281.mp4",
+                      "matches":  [
+                                      "D:/Prog/MusicToVideo/Library/clips\\groups\\groups\\lib_custom_georgia_nature_calm_04281.mp4"
+                                  ],
+                      "status":  "relocated-candidate",
+                      "sha256":  "205293e09597e17a69f0dfe5c231554b4d23cc300cc9709b184f75a824f3d514",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  9,
+                      "listed":  "clips/transforms/02_colorless-wildflowers/lib_transforms_p02pos_building_00922_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\02_colorless-wildflowers\\lib_transforms_p02pos_building_00922_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "3c41b8f35286044fdd3a7a3a61357db77979fcd12bf1a3eefea2af3396f17df3",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  10,
+                      "listed":  "clips/transforms/57_shattered-holding/lib_transforms_p57pos_intense_00163.mp4",
+                      "matches":  [
+                                      "D:/Prog/MusicToVideo/Library/clips\\groups\\transforms\\lib_transforms_p57pos_intense_00163.mp4"
+                                  ],
+                      "status":  "relocated-candidate",
+                      "sha256":  "fe0d022db18dd0197cde81d03c8244b483000474d3d7c5ba20c484d7c79f157d",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  11,
+                      "listed":  "clips/poetry/love/lib_poetry_love_reflective_01213.mp4",
+                      "matches":  [
+                                      "D:/Prog/MusicToVideo/Library/clips\\groups\\groups\\lib_poetry_love_reflective_01213.mp4"
+                                  ],
+                      "status":  "relocated-candidate",
+                      "sha256":  "ba71fcedbfd4011ac3db5e250926950efb4fcc52ed776e4013ebf56d87928695",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  12,
+                      "listed":  "clips/transforms/03_withered-grapes/lib_transforms_p03neg_intense_00011_c1_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\03_withered-grapes\\lib_transforms_p03neg_intense_00011_c1_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "c1c6359a4960717fd1dd21c7f4830e3c24c20e7e495db85f552e1548d85e08a2",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  13,
+                      "listed":  "clips/transforms/33_lantern-hook/lib_transforms_p33pos_building_00870_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\33_lantern-hook\\lib_transforms_p33pos_building_00870_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "55753c770e67e0ed6c3be90a294c3dade7340367454cd4414998cacb72b1a58b",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  14,
+                      "listed":  "clips/transforms/07_rolling-bush/lib_transforms_p07pos_building_01418_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\07_rolling-bush\\lib_transforms_p07pos_building_01418_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "a37a807911aa71d386871d807cb16bf9fb6c5d559a7a2ddf26954049b87c8ef9",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  15,
+                      "listed":  "clips/poetry/memory/lib_poetry_memory_intense_00109_alt1.mp4",
+                      "matches":  [
+                                      "D:/Prog/MusicToVideo/Library/clips\\groups\\groups\\lib_poetry_memory_intense_00109_alt1.mp4"
+                                  ],
+                      "status":  "relocated-candidate",
+                      "sha256":  "99accd5a86d28cbe32493702e5950d14c14d51f95aeb3ee477c12abfe0e9602d",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  16,
+                      "listed":  "clips/transforms/09_closed-cone/lib_transforms_p09pos_building_01438_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\09_closed-cone\\lib_transforms_p09pos_building_01438_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "73ec5288544e05b0f538514e3dc9a3a672ce090a340e120e158a6cb60a8046a0",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  17,
+                      "listed":  "clips/poetry/memory/lib_poetry_memory_calm_00275.mp4",
+                      "matches":  [
+                                      "D:/Prog/MusicToVideo/Library/clips\\groups\\groups\\lib_poetry_memory_calm_00275.mp4"
+                                  ],
+                      "status":  "relocated-candidate",
+                      "sha256":  "bef2834710eab669af8dbfa741e1a707f2ef699f8d07de1915c11e623f1215f9",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  18,
+                      "listed":  "clips/transforms/64_crumbling-shaking/lib_transforms_p64pos_calm_00184.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\64_crumbling-shaking\\lib_transforms_p64pos_calm_00184.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "08f49fa4367dad5bddf334985a0f0264ea8a9006873aa4f87f92a655b4eaaa68",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  19,
+                      "listed":  "clips/transforms/64_crumbling-shaking/lib_transforms_p64pos_building_01318_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\64_crumbling-shaking\\lib_transforms_p64pos_building_01318_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "0634dfa6e0ab4395fc5888aaebb92d2c3bf48ca7e90d22e60c2fc13c24f358ed",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  20,
+                      "listed":  "clips/poetry/loss/lib_poetry_loss_reflective_01507_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\poetry\\loss\\lib_poetry_loss_reflective_01507_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "3acf3e9a6e24b23d5c683f9dbd3bfe9f148048739b33bc57af6fffa1cdbb3b97",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  21,
+                      "listed":  "clips/transforms/00_tangle-radiant/lib_transforms_p00pos_calm_00000_c2_alt3.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\00_tangle-radiant\\lib_transforms_p00pos_calm_00000_c2_alt3.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "73d7c27f8fe588cc6690ef7f85503b3eefd8a53efb75591f43e735268b90b9d8",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  22,
+                      "listed":  "clips/transforms/57_shattered-holding/lib_transforms_p57pos_calm_00164_c2_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\57_shattered-holding\\lib_transforms_p57pos_calm_00164_c2_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "6f8af3284d2534928c2c869e4e4793f16ecca9bc276a2ade7f7e624a21866805",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  23,
+                      "listed":  "clips/transforms/51_leafless-fruit/lib_transforms_p51pos_building_00146.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\51_leafless-fruit\\lib_transforms_p51pos_building_00146.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "b16201c635ed6e8663ad3c540588f3ec7c5b26fb4cd1d5e7ff7b1708f8e8dd52",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  24,
+                      "listed":  "clips/transforms/27_frozen-thundering/lib_transforms_p27neg_reflective_01593_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\27_frozen-thundering\\lib_transforms_p27neg_reflective_01593_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "b77516d65f3dbf9ae7e5c169affbc7f14c7b91dc8ee56fe337b8b4d0af934a43",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  25,
+                      "listed":  "clips/transforms/39_smoking-circle/lib_transforms_p39neg_intense_00539_c2_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\39_smoking-circle\\lib_transforms_p39neg_intense_00539_c2_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "3842c86337f263938da9fdb6e0b370b7a7abb2d389c53c81c5a4c00b51c14f94",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  26,
+                      "listed":  "clips/transforms/51_leafless-fruit/lib_transforms_p51neg_building_00830_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\51_leafless-fruit\\lib_transforms_p51neg_building_00830_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "dbfaf450b9d1bc62960b22076023ea35c46c5566c3caededa3cd36009320ee4a",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  27,
+                      "listed":  "clips/transforms/43_hourglass-upward/lib_transforms_p43pos_intense_01235_c1_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\43_hourglass-upward\\lib_transforms_p43pos_intense_01235_c1_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "d25295037e42d4f892b93b250d2e765a82dcdd56426f01fe8bc14e07aafd8a93",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  28,
+                      "listed":  "clips/transforms/05_scatter-blossom/lib_transforms_p05pos_intense_00015.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\05_scatter-blossom\\lib_transforms_p05pos_intense_00015.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "909960a0a04d9fcf3e3c711e3a68ee1438740a4c7c73254b7e1b9fc5eaf6d7d5",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  29,
+                      "listed":  "clips/transforms/10_raven-dove/lib_transforms_p10pos_calm_01212_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\10_raven-dove\\lib_transforms_p10pos_calm_01212_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "5459ac22bfac51be93258671f9e8f21a1ef1cc3819d693f86e2357c16a6a4044",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  30,
+                      "listed":  "clips/transforms/37_pool-candle/lib_transforms_p37pos_building_01406_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\37_pool-candle\\lib_transforms_p37pos_building_01406_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "b9efc678caaf52cfc843dade9536c6aae6de7cceead518143ba8105fea7a1c6b",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  31,
+                      "listed":  "clips/transforms/73_spilled-watercolor/lib_transforms_p73pos_reflective_01345_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\73_spilled-watercolor\\lib_transforms_p73pos_reflective_01345_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "c1141f1d4c110a10fca439808d888fcd2e4348ff70864358bd8320b1d62a03cc",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  32,
+                      "listed":  "clips/transforms/55_felled-cathedral/lib_transforms_p55neg_intense_00159_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\55_felled-cathedral\\lib_transforms_p55neg_intense_00159_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "3f8acf4f53a93a8775d590f89ce0e64cb2077860c4476b2de5dc36d7e3b6f144",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  33,
+                      "listed":  "clips/transforms/02_colorless-wildflowers/lib_transforms_p02neg_intense_01459_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\02_colorless-wildflowers\\lib_transforms_p02neg_intense_01459_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "28bde884f888a6663ade3b12d1eaf78f40b1307af3d1bc644f4b0e5d334ac97e",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  34,
+                      "listed":  "clips/transforms/09_closed-cone/lib_transforms_p09neg_calm_01436_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\09_closed-cone\\lib_transforms_p09neg_calm_01436_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "dc6905975625b6c817dfbc6128372d6e40614195631f8b97efa6097571a35085",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  35,
+                      "listed":  "clips/transforms/p24neg/lib_transforms_p24neg_calm_00572_c2_alt3.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\p24neg\\lib_transforms_p24neg_calm_00572_c2_alt3.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "b02fc56e2e7d8f677f39c87528c1ce42b4d62e2a3a44af94481c97cf3aa6efd6",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  36,
+                      "listed":  "clips/transforms/54_bare-terraced/lib_transforms_p54neg_intense_01291_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\54_bare-terraced\\lib_transforms_p54neg_intense_01291_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "d101831d27acfb8b35a321b468e8995126d213f77a57dc40fd2ccbcc88cc05a0",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  37,
+                      "listed":  "clips/transforms/01_dead-leaf/lib_transforms_p01neg_intense_01303_c1_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\01_dead-leaf\\lib_transforms_p01neg_intense_01303_c1_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "1604dadd3f67dfe0e20138b31af7840e83665474ad095b646a9edba740b92df7",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  38,
+                      "listed":  "clips/transforms/31_heap-breathing/lib_transforms_p31neg_building_00090_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\31_heap-breathing\\lib_transforms_p31neg_building_00090_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "73f18e6e891ff0d7b0a134840b25e3865f94629a985cc2287b59d1dfaaf1d1d6",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  39,
+                      "listed":  "clips/transforms/07_rolling-bush/lib_transforms_p07neg_intense_01215_c1_alt2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\07_rolling-bush\\lib_transforms_p07neg_intense_01215_c1_alt2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "4f46c01dfefa8920d321753d0ab23adc5e748ee6ff7787f5aeba59dc6053b6a0",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  40,
+                      "listed":  "clips/transforms/39_smoking-circle/lib_transforms_p39pos_building_01342_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\39_smoking-circle\\lib_transforms_p39pos_building_01342_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "02ddb4defe80a1ed15cee90918ce3761ebfbab40810c271c58f44da8e86dcd57",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  41,
+                      "listed":  "clips/transforms/63_inkwell-blooming/lib_transforms_p63pos_calm_01480_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\63_inkwell-blooming\\lib_transforms_p63pos_calm_01480_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "defe9fbac7f5d2a1702d6d4f1db3cbfa514216bdddf2fb0238a446d42cc73af9",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  42,
+                      "listed":  "clips/transforms/52_sealed-garden/lib_transforms_p52pos_calm_01000_c1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\52_sealed-garden\\lib_transforms_p52pos_calm_01000_c1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "02784eba3d12ccc150410d4844b8f0558169d1746dde95fac68737b40b51c769",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  43,
+                      "listed":  "clips/clips/lib_custom_clips_calm_31292.mp4",
+                      "matches":  [
+
+                                  ],
+                      "status":  "missing"
+                  },
+                  {
+                      "number":  44,
+                      "listed":  "clips/poetry/time/lib_poetry_time_calm_01586_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\poetry\\time\\lib_poetry_time_calm_01586_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "8d99a511c5cdb1543272855479a58714a0f83e9614f6ea3bf45e041e78c6368d",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  45,
+                      "listed":  "clips/transforms/55_felled-cathedral/lib_transforms_p55pos_building_00534_c2_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\55_felled-cathedral\\lib_transforms_p55pos_building_00534_c2_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "7bb3bdbdca2a0d838bf8c9ddbf329185a5e1153233b07f9f94f117a6fb22c8dc",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  46,
+                      "listed":  "clips/transforms/52_sealed-garden/lib_transforms_p52pos_building_00954_c2.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\52_sealed-garden\\lib_transforms_p52pos_building_00954_c2.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "d1324b2b04300526ec8641d75f8f2acefd0b06882f61c79d4e57019201299eb2",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  47,
+                      "listed":  "clips/poetry/journey/lib_poetry_journey_building_00775_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\poetry\\journey\\lib_poetry_journey_building_00775_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "e947b055bf98dd189861dd9f9626abc33dbf729b6cf2ddcba2d6d48168ffec7f",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  48,
+                      "listed":  "clips/transforms/03_withered-grapes/lib_transforms_p03neg_building_00010_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\03_withered-grapes\\lib_transforms_p03neg_building_00010_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "26e05731cc337a198feb05fd881cb559888c2395a12a67eca10b3e07841f9a6d",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  49,
+                      "listed":  "clips/transforms/42_star-settling/lib_transforms_p42neg_calm_00404_c2_alt1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\42_star-settling\\lib_transforms_p42neg_calm_00404_c2_alt1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "91eafc411eba2ff6ea9e527b950eabfb5a598c029792ecf45dd1ee2c5f54f8d1",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062012"
+                                               }
+                                }
+                  },
+                  {
+                      "number":  50,
+                      "listed":  "clips/transforms/p20pos/lib_transforms_p20pos_calm_00580_c1_alt1.mp4",
+                      "matches":  [
+                                      "D:\\Prog\\MusicToVideo\\Library\\clips\\transforms\\p20pos\\lib_transforms_p20pos_calm_00580_c1_alt1.mp4"
+                                  ],
+                      "status":  "listed-path",
+                      "sha256":  "2d5cd314267eb8aaea1f327c6ce42f6f0d18ff1ac678eadbc7b0f68aa9f45420",
+                      "probe":  {
+                                    "programs":  [
+
+                                                 ],
+                                    "stream_groups":  [
+
+                                                      ],
+                                    "streams":  [
+                                                    {
+                                                        "codec_name":  "h264",
+                                                        "codec_type":  "video",
+                                                        "width":  624,
+                                                        "height":  360,
+                                                        "r_frame_rate":  "16/1",
+                                                        "nb_frames":  "81"
+                                                    }
+                                                ],
+                                    "format":  {
+                                                   "duration":  "5.062500"
+                                               }
+                                }
+                  }
+              ]
+}
