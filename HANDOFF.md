@@ -893,3 +893,5 @@ Typecheck, all 506 tests, build/performance budgets and staged-file secret scan 
 Synced the clean D:/Prog/_codex/site clone with --ff-only and pre-edit --rebase. Skipped tasks already completed or explicitly blocked per Claude's board order and took only the Adobe Stock PC3 fetch. Marked it in progress before attempting unsandboxed share access under the owner's Windows session. The DONE.json read did not return and was cancelled; a separate bounded TCP check failed with: `TCP 172.16.0.162:445 timed out after 5000 ms`. Task remains [~], blocked on PC3/VPN/SMB connectivity. Fetched 0 files; could not inspect the manifest or verify hashes; no remote FETCHED marker written.
 
 Next for Claude/owner: restore PC3 share connectivity, then retry the assigned fetch. No retry scheduler was installed by this blocked run. No code changes, so pnpm typecheck/test/build were not run. Documentation only with [skip ci]; no production, portfolio/covers, OneDrive, media, upload or publication changes. No second task started.
+
+Blocker evidence commit: `cb42b99` pushed successfully. Final task-board commit reference follows; no code changes.
