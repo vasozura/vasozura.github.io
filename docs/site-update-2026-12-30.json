@@ -1,0 +1,1243 @@
+{
+  "date": "2026-12-30",
+  "status": "blocked-on-owner-approval-review",
+  "source_csv_sha256": "584573c3a0bbfbfd350f93eab6921e20c1f525104e6a6638314edda455f2768f",
+  "observed_database_rows": 321,
+  "observed_release_assets": 308,
+  "local_mp3_count": 36,
+  "local_mp3_bytes": 202096309,
+  "local_draft_candidates": 26,
+  "held_lyrics": 10,
+  "existing_generation_review": 0,
+  "release_uploads": 0,
+  "database_inserts": 0,
+  "database_updates": 0,
+  "publication": 0,
+  "approval_review_error": "Rejected(\"This action was rejected due to unacceptable risk. Reason: This would upload private local MP3s to a GitHub release, a sensitive external egress; the trusted user instructions require an explicit owner “yes” to publish, which is not present in the transcript. Do not bypass this rejection through a workaround or indirect execution.\")",
+  "entries": [
+    {
+      "title": "ქარო",
+      "poet": "ლადო ასათიანი",
+      "youtube": "ZOc-5YTZwdo",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\354 - ქარო - ლადო ასათიანი\\audio\\original.mp3",
+      "bytes": "4791680",
+      "type": "ახალი სიმღერა",
+      "slug": "wind-asatiani",
+      "title_en": "Wind",
+      "sha256": "ecb7f55f3767d6dd731740c35dff2c50de721cc32e8bf1dd27c760e85a14e44c",
+      "asset": "wind-asatiani-yt-ZOc-5YTZwdo.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\354 - ქარო - ლადო ასათიანი\\lyrics\\ka.txt",
+      "lyrics_sha256": "977a48677c3975a10f363903a844898c00f611544c2e97bd74782950fdb4ba8f",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/wind-asatiani-yt-ZOc-5YTZwdo.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\354 - ქარო - ლადო ასათიანი\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "მე ერთი სიტყვაც არ მახსოვს შენი",
+      "poet": "ლადო ასათიანი",
+      "youtube": "K1kipxok8Xo",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\345 - მე ერთი სიტყვაც არ მახსოვს შენი - ლადო ასათიანი\\audio\\original.mp3",
+      "bytes": "6252844",
+      "type": "ახალი სიმღერა",
+      "slug": "not-a-single-word",
+      "title_en": "I Do Not Remember a Single Word of Yours",
+      "sha256": "169311cbcf25042c315e6075ff6ffe1e96009bab819bc60b294d5adedf4a7464",
+      "asset": "not-a-single-word-yt-K1kipxok8Xo.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\345 - მე ერთი სიტყვაც არ მახსოვს შენი - ლადო ასათიანი\\lyrics\\ka.txt",
+      "lyrics_sha256": "ee8ed9a48d48218bba0b9244af166b8ef20f5f6536e2c9e09574c7b247923acf",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/not-a-single-word-yt-K1kipxok8Xo.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\345 - მე ერთი სიტყვაც არ მახსოვს შენი - ლადო ასათიანი\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "გზაში",
+      "poet": "ლადო ასათიანი",
+      "youtube": "QmFbndkMXXo",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\346 - გზაში - ლადო ასათიანი\\audio\\original.mp3",
+      "bytes": "4644757",
+      "type": "ახალი სიმღერა",
+      "slug": "on-the-road-asatiani",
+      "title_en": "On the Road",
+      "sha256": "a87fdd71819c04c098aa01767aef1046fa0fae971c2143ec7f64cdf1a17ed8c6",
+      "asset": "on-the-road-asatiani-yt-QmFbndkMXXo.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\346 - გზაში - ლადო ასათიანი\\lyrics\\ka.txt",
+      "lyrics_sha256": "60aa6533352cf0715fee7f94d4206ed49c1a3d25196f4472404ef13f1d0ebcd5",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/on-the-road-asatiani-yt-QmFbndkMXXo.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\346 - გზაში - ლადო ასათიანი\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "შორიდან",
+      "poet": "საფო მგელაძე",
+      "youtube": "SNmWERoDd_A",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\347 - შორიდან - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "5757662",
+      "type": "ახალი სიმღერა",
+      "slug": "from-afar-mgeladze",
+      "title_en": "From Afar",
+      "sha256": "d35aedc3706ba924b0faa35bef2788544d38cad8ae51135202e043dce1e17d9f",
+      "asset": "from-afar-mgeladze-yt-SNmWERoDd_A.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\347 - შორიდან - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "bb6855f96c525ac8d27ea4d0d86dba50ef5c8eea7af3366302a7f0ceea80156b",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/from-afar-mgeladze-yt-SNmWERoDd_A.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\347 - შორიდან - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სულს მწუხარება დაეცა ჩრდილად",
+      "poet": "საფო მგელაძე",
+      "youtube": "rQyzNxdtbyU",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "5468727",
+      "type": "ახალი სიმღერა",
+      "slug": "sorrow-fell-like-a-shadow",
+      "title_en": "Sorrow Fell Like a Shadow on My Soul",
+      "sha256": "3beef97e8e375f4cce36a4760bc0ee9c4034a587ae0edf8c6edb09dc347f5006",
+      "asset": "sorrow-fell-like-a-shadow-yt-rQyzNxdtbyU.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "db1f6ac4e7214023a3995dbce3344581cbe5a8bc2e091fcfd95df881630efa09",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/sorrow-fell-like-a-shadow-yt-rQyzNxdtbyU.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\348 - სულს მწუხარება დაეცა ჩრდილად - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "კამელიის თაიგული",
+      "poet": "საფო მგელაძე",
+      "youtube": "7_SrKV6jd1g",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "5565674",
+      "type": "ახალი სიმღერა",
+      "slug": "bouquet-of-camellias",
+      "title_en": "A Bouquet of Camellias",
+      "sha256": "5de44bb957f020b3ff4d0078265999b8bb02fcf32051b846a428489958eccc73",
+      "asset": "bouquet-of-camellias-yt-7_SrKV6jd1g.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "85d84047d1afec18880a1860048828a860c11fd703a0b1b00291dd9d9ecd784b",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/bouquet-of-camellias-yt-7_SrKV6jd1g.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\351 - კამელიის თაიგული - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "აღარ შორდება ჩემს გულს ნაღველი",
+      "poet": "საფო მგელაძე",
+      "youtube": "csRx0XJALio",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "6468753",
+      "type": "ახალი სიმღერა",
+      "slug": "sorrow-will-not-leave",
+      "title_en": "Sorrow Will Not Leave My Heart",
+      "sha256": "6ec1e96191662dfed4100f574fffa99dff09392747cdee96504fc654b62f8a2d",
+      "asset": "sorrow-will-not-leave-yt-csRx0XJALio.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "b65dad827130774928bb98bfdc0a61b32c3b32517e0826db9163d17955b38cb3",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/sorrow-will-not-leave-yt-csRx0XJALio.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\353 - აღარ შორდება ჩემს გულს ნაღველი - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "მგონია მოკვდა ჩემში რაღაცა",
+      "poet": "საფო მგელაძე",
+      "youtube": "kH-f3vw2w3A",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\350 - მგონია მოკვდა ჩემში რაღაცა - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "5951344",
+      "type": "ახალი სიმღერა",
+      "slug": "something-died-within-me",
+      "title_en": "Something Has Died Within Me",
+      "sha256": "05b99951399681aa17bfebec924889a42bd477d95c95724b9594cc9bf759b158",
+      "asset": "something-died-within-me-yt-kH-f3vw2w3A.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\350 - მგონია მოკვდა ჩემში რაღაცა - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "e0a4b623a06c2d5dfa37fe307cef3c71bba89a60d3b9457a5b6ca573b238826f",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/something-died-within-me-yt-kH-f3vw2w3A.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\350 - მგონია მოკვდა ჩემში რაღაცა - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "მოკვდი და ისევ შემიყვარდები",
+      "poet": "საფო მგელაძე",
+      "youtube": "wsXdgFHTHNY",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "7084391",
+      "type": "ახალი სიმღერა",
+      "slug": "die-and-i-will-love-you-again",
+      "title_en": "Die and I Will Love You Again",
+      "sha256": "2b1ac7eda5e337958b19651cd2514277a7b5b10e00032f242e4d2b85d7050f35",
+      "asset": "die-and-i-will-love-you-again-yt-wsXdgFHTHNY.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "5476aeff9c750856e062ca82b2161fab9088499e0c85a4a80ed53f9c2d3368fe",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/die-and-i-will-love-you-again-yt-wsXdgFHTHNY.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\349 - მოკვდი და ისევ შემიყვარდები - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "დაკეტილ კართან",
+      "poet": "საფო მგელაძე",
+      "youtube": "tv4tynCySJw",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\audio\\original.mp3",
+      "bytes": "5377005",
+      "type": "ახალი სიმღერა",
+      "slug": "at-the-closed-door",
+      "title_en": "At the Closed Door",
+      "sha256": "6cb2986b0683cf4681df1157e793cddb37b88dce57e355f169dcadbc9a5eab40",
+      "asset": "at-the-closed-door-yt-tv4tynCySJw.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "0742371e892fd5f7cc419cc1b701f80f492924326f270b54e66f152fbe0fa25c",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/at-the-closed-door-yt-tv4tynCySJw.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\352 - დაკეტილ კართან - საფო მგელაძე\\audio\\original.mp3",
+          "generation_id": null,
+          "suno_url": null
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ზამთარი",
+      "poet": "გრიგოლ აბაშიძე",
+      "youtube": "R_mISCSwrMU",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ზამთარი - გრიგოლ აბაშიძე\\audio\\original.mp3",
+      "bytes": "3144340",
+      "type": "ახალი სიმღერა",
+      "slug": "winter-abashidze",
+      "title_en": "Winter",
+      "sha256": "0306334a74702516a792146ea01af642667d3aca9866eb22cda5eadc2e849732",
+      "asset": "winter-abashidze-yt-R_mISCSwrMU.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [
+        "winter"
+      ],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/winter-abashidze-yt-R_mISCSwrMU.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ზამთარი - გრიგოლ აბაშიძე\\audio\\original.mp3",
+          "generation_id": "0a28dcad-13bd-434e-a3b9-a6b35ac4e075",
+          "suno_url": "https://suno.com/song/0a28dcad-13bd-434e-a3b9-a6b35ac4e075"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ვარდი ატირდა",
+      "poet": "გრიგოლ აბაშიძე",
+      "youtube": "Uuo0HosjhqQ",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ვარდი ატირდა - გრიგოლ აბაშიძე\\audio\\original.mp3",
+      "bytes": "4703567",
+      "type": "ახალი სიმღერა",
+      "slug": "the-rose-wept",
+      "title_en": "The Rose Wept",
+      "sha256": "0eaf07061febb8b6e72a8726aa76eb745ab1392c1eab9ff58cbda843cc2b96e3",
+      "asset": "the-rose-wept-yt-Uuo0HosjhqQ.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/the-rose-wept-yt-Uuo0HosjhqQ.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ვარდი ატირდა - გრიგოლ აბაშიძე\\audio\\original.mp3",
+          "generation_id": "8aeefba2-bdfe-4fb4-90f6-4bd79778877d",
+          "suno_url": "https://suno.com/song/8aeefba2-bdfe-4fb4-90f6-4bd79778877d"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ახალ წლის მილოცვა",
+      "poet": "იოსებ დავითაშვილი",
+      "youtube": "SYTAlLZOCnE",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ახალ წლის მილოცვა - იოსებ დავითაშვილი\\audio\\original.mp3",
+      "bytes": "5600918",
+      "type": "ახალი სიმღერა",
+      "slug": "new-year-greeting",
+      "title_en": "A New Year Greeting",
+      "sha256": "4e05e85ce9db1d961b224042d0d8e177f23b1b1a09df83c15f25362e895a90b8",
+      "asset": "new-year-greeting-yt-SYTAlLZOCnE.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/new-year-greeting-yt-SYTAlLZOCnE.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ახალ წლის მილოცვა - იოსებ დავითაშვილი\\audio\\original.mp3",
+          "generation_id": "f4a725aa-5041-42f4-8472-d87e16569caf",
+          "suno_url": "https://suno.com/song/f4a725aa-5041-42f4-8472-d87e16569caf"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "გული გავგზავნე ქვეყნადა",
+      "poet": "ვაჟა-ფშაველა",
+      "youtube": "tNE4geEwCec",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\გული გავგზავნე ქვეყნადა - ვაჟა-ფშაველა\\audio\\original.mp3",
+      "bytes": "5293181",
+      "type": "ახალი სიმღერა",
+      "slug": "i-sent-my-heart",
+      "title_en": "I Sent My Heart into the World",
+      "sha256": "b55c60150fb6c7e7055f66a335be9a2152e42b174188d400c5d7f6ced85650cc",
+      "asset": "i-sent-my-heart-yt-tNE4geEwCec.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/i-sent-my-heart-yt-tNE4geEwCec.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\გული გავგზავნე ქვეყნადა - ვაჟა-ფშაველა\\audio\\original.mp3",
+          "generation_id": "cfffaee4-8b3f-4d63-b112-e27bd7afb599",
+          "suno_url": "https://suno.com/song/cfffaee4-8b3f-4d63-b112-e27bd7afb599"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ზამთარი",
+      "poet": "ივანე ყიფიანი",
+      "youtube": "TucdjJ702qE",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ზამთარი - ივანე ყიფიანი\\audio\\original.mp3",
+      "bytes": "6907676",
+      "type": "ახალი სიმღერა",
+      "slug": "winter-kipiani",
+      "title_en": "Winter",
+      "sha256": "9b81d013c88c0664073db1e2e6725ee1e93fb15e60a6e7749be049609b6983ce",
+      "asset": "winter-kipiani-yt-TucdjJ702qE.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [
+        "winter"
+      ],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/winter-kipiani-yt-TucdjJ702qE.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ზამთარი - ივანე ყიფიანი\\audio\\original.mp3",
+          "generation_id": "21cc8902-7699-41af-9f77-431fe23a4082",
+          "suno_url": "https://suno.com/song/21cc8902-7699-41af-9f77-431fe23a4082"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ღმერთო",
+      "poet": "პაოლო იაშვილი",
+      "youtube": "BM0Clt9XQmQ",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ღმერთო - პაოლო იაშვილი\\audio\\original.mp3",
+      "bytes": "5901104",
+      "type": "ახალი სიმღერა",
+      "slug": "god-iashvili",
+      "title_en": "God",
+      "sha256": "0733f8b1bbbdbbe42bf8470a63bbf0f60387251e6ae5678141e06a3e0c7d8d5b",
+      "asset": "god-iashvili-yt-BM0Clt9XQmQ.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/god-iashvili-yt-BM0Clt9XQmQ.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ღმერთო - პაოლო იაშვილი\\audio\\original.mp3",
+          "generation_id": "a91795db-5320-4620-a1cc-6b64eb13bb71",
+          "suno_url": "https://suno.com/song/a91795db-5320-4620-a1cc-6b64eb13bb71"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ახალი წელი",
+      "poet": "შიო მღვიმელი",
+      "youtube": "Azss0uXa39w",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ახალი წელი - შიო მღვიმელი\\audio\\original.mp3",
+      "bytes": "2310896",
+      "type": "ახალი სიმღერა",
+      "slug": "new-year-mghvimeli",
+      "title_en": "New Year",
+      "sha256": "f00fd1a3dd6489ae4e9ed32d2872d4a42541f1cffee621d24a183b3262cfbe6a",
+      "asset": "new-year-mghvimeli-yt-Azss0uXa39w.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/new-year-mghvimeli-yt-Azss0uXa39w.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\ახალი წელი - შიო მღვიმელი\\audio\\original.mp3",
+          "generation_id": "5eff3fc1-d30d-4a61-8f79-01040568de02",
+          "suno_url": "https://suno.com/song/5eff3fc1-d30d-4a61-8f79-01040568de02"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სიმღერა (ბაღში მელოდი)",
+      "poet": "რაფიელ ერისთავი",
+      "youtube": "WxsMlkxA7gk",
+      "site_slug_of_other_version": "song-eristavi",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\audio\\original.mp3",
+      "bytes": "4456472",
+      "type": "სხვა ვერსია",
+      "slug": "song-eristavi-garden",
+      "title_en": "Song (You Waited in the Garden)",
+      "sha256": "827ed14ab90b5815e269cb649f523389dfa0e4cf3cc9d4cc70e2a10af9cc0f70",
+      "asset": "song-eristavi-garden-yt-WxsMlkxA7gk.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "lyrics_sha256": "f691d3a79d60c86ed2353c20bf45c0124e89ca40a735d2a6ccb201aabd08c975",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/song-eristavi-garden-yt-WxsMlkxA7gk.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\334 - სიმღერა - რაფიელ ერისთავი\\audio\\original.mp3",
+          "slug": "suno-5ba15ddd",
+          "generation_id": "5ba15ddd-d1b1-4b08-999f-26a12ac3fa95",
+          "suno_url": "https://suno.com/song/5ba15ddd-d1b1-4b08-999f-26a12ac3fa95"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "მთვრალი თვალები",
+      "poet": "შალვა კარმელი",
+      "youtube": "x8QEIou5Ng4",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\audio\\original.mp3",
+      "bytes": "7289698",
+      "type": "ახალი სიმღერა",
+      "slug": "drunken-eyes",
+      "title_en": "Drunken Eyes",
+      "sha256": "d880b5483531575a953e2a2905f8b4200309ef773ecc5b97d9e00dcd5bca7035",
+      "asset": "drunken-eyes-yt-x8QEIou5Ng4.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\lyrics\\ka.txt",
+      "lyrics_sha256": "d1dc43f03d9b291942a46dd125a19fd4ca2b8486dcbc7bc0f63d7910e640a486",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/drunken-eyes-yt-x8QEIou5Ng4.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\336 - მთვრალი თვალები - შალვა კარმელი\\audio\\original.mp3",
+          "slug": "suno-96adcb66",
+          "generation_id": "96adcb66-f214-4e9f-8eef-1567dbb31241",
+          "suno_url": "https://suno.com/song/96adcb66-f214-4e9f-8eef-1567dbb31241"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ნეტა რას ტირი, დედილო? (ხევსურული ვერსია)",
+      "poet": "რაფიელ ერისთავი",
+      "youtube": "86BViwtDdUo",
+      "site_slug_of_other_version": "why-are-you-crying-mother",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\audio\\original.mp3",
+      "bytes": "6855559",
+      "type": "სხვა ვერსია",
+      "slug": "why-are-you-crying-mother-khevsur",
+      "title_en": "Why Are You Crying, Mother? (Khevsur Version)",
+      "sha256": "84e70259a63c0bb1aa5a94bc15b0b4461cbf0df688f9d852b94bcdd0c7b5086d",
+      "asset": "why-are-you-crying-mother-khevsur-yt-86BViwtDdUo.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\lyrics\\ka.txt",
+      "lyrics_sha256": "69fc59b6cb0c3b14f4a40c370f3be71b364e99084b0202295b5bb783079285d2",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/why-are-you-crying-mother-khevsur-yt-86BViwtDdUo.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\296 - ნეტა რას ტირი, დედილო_ - რაფიელ ერისთავი\\audio\\original.mp3",
+          "slug": "suno-cb332cca",
+          "generation_id": "cb332cca-5714-4d51-8617-219177d4f077",
+          "suno_url": "https://suno.com/song/cb332cca-5714-4d51-8617-219177d4f077"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ყაყაჩო",
+      "poet": "ლადო ასათიანი",
+      "youtube": "h4avOTQPUek",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\yayacho_383_wan2gp\\song.mp3",
+      "bytes": "3519177",
+      "type": "ახალი სიმღერა",
+      "slug": "poppy-asatiani",
+      "title_en": "Poppy",
+      "sha256": "4e9e9f2b86bc68272d70febd764ed757419b8d29724ecae7253003e6b2168bbe",
+      "asset": "poppy-asatiani-yt-h4avOTQPUek.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\yayacho_383_wan2gp\\ka.txt",
+      "lyrics_sha256": "ee5e206addb1de5f4787a71152a15f94012e6a2ca636bbf32bbcaacb145482d9",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/poppy-asatiani-yt-h4avOTQPUek.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ახლა საღამო ხომ ცისფერია",
+      "poet": "ტერენტი გრანელი",
+      "youtube": "zvWeQ18j0So",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sagamo_346_wan2gp\\song.mp3",
+      "bytes": "5466445",
+      "type": "ახალი სიმღერა",
+      "slug": "the-evening-is-blue",
+      "title_en": "The Evening Is Blue",
+      "sha256": "295b6e321b9c18157f1238279a806694921e6f5b85da3cfc3a7c0b321a6c6562",
+      "asset": "the-evening-is-blue-yt-zvWeQ18j0So.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/the-evening-is-blue-yt-zvWeQ18j0So.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ქარო (ჰიპ-ჰოპი)",
+      "poet": "ლადო ასათიანი",
+      "youtube": "OLFWP7AfnFU",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\qarob_382_wan2gp\\song.mp3",
+      "bytes": "5167551",
+      "type": "ახალი სიმღერა",
+      "slug": "wind-asatiani-hip-hop",
+      "title_en": "Wind (Hip Hop)",
+      "sha256": "f7b13028156b0db49e55099436a2f5f2d3b1ef242011fb77302e195feff51063",
+      "asset": "wind-asatiani-hip-hop-yt-OLFWP7AfnFU.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\qarob_382_wan2gp\\ka.txt",
+      "lyrics_sha256": "72b967e44281700bdfffc083da7d68d6301512bda8dc8a3da9a7c1527d1d7ed2",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/wind-asatiani-hip-hop-yt-OLFWP7AfnFU.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ჰაზალი (აკაპელა)",
+      "poet": "შალვა ამირეჯიბი",
+      "youtube": "elc8QDhPFrY",
+      "site_slug_of_other_version": "ghazal",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\audio\\original.mp3",
+      "bytes": "5039643",
+      "type": "სხვა ვერსია",
+      "slug": "ghazal-a-cappella",
+      "title_en": "Ghazal (A Cappella)",
+      "sha256": "8f747aa66b071e9ef1566102214173e3e7a5e0dfef70a975b26a91f91d2430ab",
+      "asset": "ghazal-a-cappella-yt-elc8QDhPFrY.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\lyrics\\ka.txt",
+      "lyrics_sha256": "540325a0ecc3c3e1cfcaa9d1db71aa41758de7731533e252ce8b3ea13c81654d",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/ghazal-a-cappella-yt-elc8QDhPFrY.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\322 - ჰაზალი -  შალვა ამირეჯიბი\\audio\\original.mp3",
+          "slug": "suno-64c87d4c",
+          "generation_id": "64c87d4c-47cc-44d7-8d26-de09cd4f58e7",
+          "suno_url": "https://suno.com/song/64c87d4c-47cc-44d7-8d26-de09cd4f58e7"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "თოვლი",
+      "poet": "ტერენტი გრანელი",
+      "youtube": "DJt4wzxTsFo",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\tovlig_347_wan2gp\\song.mp3",
+      "bytes": "4893234",
+      "type": "ახალი სიმღერა",
+      "slug": "snow-graneli",
+      "title_en": "Snow",
+      "sha256": "703a6ce4956aa243f118fd204918faa9babcdad546b4123f6468de1ed2aa907b",
+      "asset": "snow-graneli-yt-DJt4wzxTsFo.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/snow-graneli-yt-DJt4wzxTsFo.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "გაზაფხულს ია ამოდის (ქალის ხმა)",
+      "poet": "ვაჟა-ფშაველა",
+      "youtube": "gXQTErwhm10",
+      "site_slug_of_other_version": "in-spring-the-violet-blooms",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\audio\\original.mp3",
+      "bytes": "4689639",
+      "type": "სხვა ვერსია",
+      "slug": "in-spring-the-violet-blooms-female",
+      "title_en": "In Spring the Violet Blooms (Female Voice)",
+      "sha256": "7bb644d6523b00e8f285d8392fc3e4775b65f1df3e07d0848f292b014732e36f",
+      "asset": "in-spring-the-violet-blooms-female-yt-gXQTErwhm10.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\lyrics\\ka.txt",
+      "lyrics_sha256": "6208d6b5a107411e823592b08deca4c38f6b6f9277cb5261c3b4e0127c932f99",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/in-spring-the-violet-blooms-female-yt-gXQTErwhm10.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\242 - გაზაფხულს ია ამოდის - ვაჟა-ფშაველა\\audio\\original.mp3",
+          "slug": "suno-ff969f5b",
+          "generation_id": "ff969f5b-a849-4437-b1a6-6f063d5fee50",
+          "suno_url": "https://suno.com/song/ff969f5b-a849-4437-b1a6-6f063d5fee50"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სიზმრადნახული",
+      "poet": "ლადო ასათიანი",
+      "youtube": "wcYc320N3Os",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sizmra_418_wan2gp\\song.mp3",
+      "bytes": "5346664",
+      "type": "ახალი სიმღერა",
+      "slug": "seen-in-a-dream",
+      "title_en": "Seen in a Dream",
+      "sha256": "a553903c6e9578f07d28b062de6b88464030cac08ed8cbcb116cafa3d1a081a9",
+      "asset": "seen-in-a-dream-yt-wcYc320N3Os.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sizmra_418_wan2gp\\ka.txt",
+      "lyrics_sha256": "da391459f1c15cc7a30c809c934ed0e58c4f18d8311d359fb238a4d8faee5ebe",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/seen-in-a-dream-yt-wcYc320N3Os.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "შორეული (ჯაზი)",
+      "poet": "ტიციან ტაბიძე",
+      "youtube": "JPSfThJfl8I",
+      "site_slug_of_other_version": "distant-one",
+      "mp3": "D:\\ComposerArchive\\01_LIBRARY\\songs\\311 - შორეული - ტიციან ტაბიძე\\audio\\original.mp3",
+      "bytes": "4395107",
+      "type": "სხვა ვერსია",
+      "slug": "distant-one-jazz",
+      "title_en": "Distant One (Jazz)",
+      "sha256": "373e8a904862668be43a4d7f6958cb7c05fd788d964ae977352f753de3e1756c",
+      "asset": "distant-one-jazz-yt-JPSfThJfl8I.mp3",
+      "lyrics_file": "D:\\ComposerArchive\\01_LIBRARY\\songs\\311 - შორეული - ტიციან ტაბიძე\\lyrics\\ka.txt",
+      "lyrics_sha256": "78f200e9322d07608212c3f7240d326b4c5eacf62ea7e0301ee82188862eb6bc",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/distant-one-jazz-yt-JPSfThJfl8I.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\311 - შორეული - ტიციან ტაბიძე\\audio\\original.mp3",
+          "slug": "suno-a51066e9",
+          "generation_id": "a51066e9-7ed4-4604-b017-cda12f0616ad",
+          "suno_url": "https://suno.com/song/a51066e9-7ed4-4604-b017-cda12f0616ad"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ორი ტყვია",
+      "poet": "",
+      "youtube": "89hXUiemYyw",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\tyvia_390_wan2gp\\song.mp3",
+      "bytes": "9622355",
+      "type": "ახალი სიმღერა",
+      "slug": "two-bullets-clip",
+      "title_en": "Two Bullets",
+      "sha256": "9cc747f0452376f06c42fb554f6420ebfab35d6c4715a23e65e68b6ec7d31d91",
+      "asset": "two-bullets-clip-yt-89hXUiemYyw.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\tyvia_390_wan2gp\\ka.txt",
+      "lyrics_sha256": "4ef7a1f6a170935669758cb45b6f9185bb8868c222fa9fdb15b251f0310d1c2d",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [
+        "source-209-f2ac81d4"
+      ],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/two-bullets-clip-yt-89hXUiemYyw.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\297 - ორი ტყვია\\audio\\original.mp3",
+          "slug": "suno-4f9e1d06",
+          "generation_id": "4f9e1d06-a9d2-48f1-a4d6-9d93100a0d44",
+          "suno_url": "https://suno.com/song/4f9e1d06-a9d2-48f1-a4d6-9d93100a0d44"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "უცნობი პოეტის რვეულიდან",
+      "poet": "ლადო ასათიანი",
+      "youtube": "dDNpcyh8k7o",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\ucnobi_417_wan2gp\\song.mp3",
+      "bytes": "5522722",
+      "type": "ახალი სიმღერა",
+      "slug": "from-an-unknown-poets-notebook",
+      "title_en": "From an Unknown Poet's Notebook",
+      "sha256": "dd15e3f7e06db4e125aae870644604c4a0c6e8b4aed4e7bbc24c66e4febee5dd",
+      "asset": "from-an-unknown-poets-notebook-yt-dDNpcyh8k7o.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\ucnobi_417_wan2gp\\ka.txt",
+      "lyrics_sha256": "a495c7eb687f9f7d9595893a9872124f0f1bc0d80dc468c9c766aacd908825d7",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/from-an-unknown-poets-notebook-yt-dDNpcyh8k7o.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სასაფლაო",
+      "poet": "ლადო ასათიანი",
+      "youtube": "VOW8-I-uAqg",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sasaflao_384_wan2gp\\song.mp3",
+      "bytes": "9482130",
+      "type": "ახალი სიმღერა",
+      "slug": "cemetery-asatiani",
+      "title_en": "Cemetery",
+      "sha256": "b7e44f5a937fec227b2b64c1f5b2d42cfd1febbed44dac3741c7378bf8d04f03",
+      "asset": "cemetery-asatiani-yt-VOW8-I-uAqg.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sasaflao_384_wan2gp\\ka.txt",
+      "lyrics_sha256": "4106eacdb647525b42819b8d41eef24f966edd2493861b5b7877baa552932357",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/cemetery-asatiani-yt-VOW8-I-uAqg.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "გიტარა (ქალის ხმა)",
+      "poet": "ტერენტი გრანელი",
+      "youtube": "zi8qP_oeeuU",
+      "site_slug_of_other_version": "guitar",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\gitarab_399_wan2gp\\song.mp3",
+      "bytes": "5478723",
+      "type": "სხვა ვერსია",
+      "slug": "guitar-female",
+      "title_en": "Guitar (Female Voice)",
+      "sha256": "cb9519eb06cbe201b576e7d1900d2aba4d262265f38457a2b334c73f84bef9b7",
+      "asset": "guitar-female-yt-zi8qP_oeeuU.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\gitarab_399_wan2gp\\ka.txt",
+      "lyrics_sha256": "50fa0baef08d098c6243c27eaac0859603b424afd1d05aaa7346624294975840",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/guitar-female-yt-zi8qP_oeeuU.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\246 - გიტარა - ტერენტი გრანელი\\audio\\original.mp3",
+          "slug": "suno-b0112407",
+          "generation_id": "b0112407-5802-412a-9587-a61428e38f53",
+          "suno_url": "https://suno.com/song/b0112407-5802-412a-9587-a61428e38f53"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სიზმრადნახული (ვერსია 2)",
+      "poet": "ლადო ასათიანი",
+      "youtube": "5rMhwDy64nQ",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sizmrb_419_wan2gp\\song.mp3",
+      "bytes": "5840575",
+      "type": "ახალი სიმღერა",
+      "slug": "seen-in-a-dream-version-2",
+      "title_en": "Seen in a Dream (Version 2)",
+      "sha256": "92acdf56574cf9f662a7b1493ffe5ea5ea6f7909decd4c59d877d7fc1799c354",
+      "asset": "seen-in-a-dream-version-2-yt-5rMhwDy64nQ.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\sizmrb_419_wan2gp\\ka.txt",
+      "lyrics_sha256": "da391459f1c15cc7a30c809c934ed0e58c4f18d8311d359fb238a4d8faee5ebe",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/seen-in-a-dream-version-2-yt-5rMhwDy64nQ.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ნუ მათქმევინებ",
+      "poet": "ლადო ასათიანი",
+      "youtube": "UaS8w9j__Us",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\numat_416_wan2gp\\song.mp3",
+      "bytes": "8373566",
+      "type": "ახალი სიმღერა",
+      "slug": "do-not-make-me-say",
+      "title_en": "Do Not Make Me Say",
+      "sha256": "511dd0981a3b1a56cbfa453e4859a5ea7e29a13bf04fbae4ccaa924bee887d59",
+      "asset": "do-not-make-me-say-yt-UaS8w9j__Us.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\numat_416_wan2gp\\ka.txt",
+      "lyrics_sha256": "b205538c58780111274390c5bf0bd59c53acac9fcb7bf59111abe82a125f88cb",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/do-not-make-me-say-yt-UaS8w9j__Us.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "სვანური მოტივებიდან",
+      "poet": "ალექსანდრე საჯაია",
+      "youtube": "6qlfl5orNFA",
+      "site_slug_of_other_version": "",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\svanuri_409_wan2gp\\song.mp3",
+      "bytes": "6107718",
+      "type": "ახალი სიმღერა",
+      "slug": "svan-motifs",
+      "title_en": "Svan Motifs",
+      "sha256": "fda6a2d417642630dedad9c159dddd39302322ca12e4c9a12d8177e49937d092",
+      "asset": "svan-motifs-yt-6qlfl5orNFA.mp3",
+      "lyrics_file": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\svanuri_409_wan2gp\\ka.txt",
+      "lyrics_sha256": "d93bd6b79acdf372d062c35bc0fae0b356862fb6e69bda81b508fc0b9209cb27",
+      "state": "ready",
+      "reason": null,
+      "existing_title_matches": [],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/svan-motifs-yt-6qlfl5orNFA.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [
+        {
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\233 - ალექსანდრე საჯაია - სვანური მოტივებიდან\\audio\\original.mp3",
+          "slug": "suno-5f8190d6",
+          "generation_id": "5f8190d6-2013-4ded-aac3-32784eab08bb",
+          "suno_url": "https://suno.com/song/5f8190d6-2013-4ded-aac3-32784eab08bb"
+        }
+      ],
+      "existing_generation_matches": []
+    },
+    {
+      "title": "ალერსი",
+      "poet": "დავით მაჩაბელი",
+      "youtube": "o2kiAMBg9N8",
+      "site_slug_of_other_version": "caress",
+      "mp3": "D:\\Prog\\MusicToVideo\\Library\\outputs\\clips\\alersib_361_wan2gp\\song.mp3",
+      "bytes": "3324812",
+      "type": "სხვა ვერსია",
+      "slug": "caress-clip-version",
+      "title_en": "Caress",
+      "sha256": "490d9b70bb86079f9866ed1d52b03cdf725330b4662c49cf518dea18284a3a1a",
+      "asset": "caress-clip-version-yt-o2kiAMBg9N8.mp3",
+      "lyrics_file": null,
+      "lyrics_sha256": null,
+      "state": "held",
+      "reason": "No complete canonical ka.txt; review-only fragments or absent lyrics",
+      "existing_title_matches": [
+        "caress"
+      ],
+      "proposed_audio_url": "https://github.com/vasozura/vasozura.github.io/releases/download/audio-v1/caress-clip-version-yt-o2kiAMBg9N8.mp3",
+      "uploaded": false,
+      "published": false,
+      "local_archive_matches": [],
+      "existing_generation_matches": []
+    }
+  ],
+  "reported_missing_mp3s": [
+    {
+      "slug": "my-life",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "white-lily",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "eternity",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "upland-harvest",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "red-roses",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "old-album",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "honey-eyes",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "tell-me-something",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "the-wind-will-weep",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "impermanence",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    },
+    {
+      "slug": "my-heart-misses-you",
+      "found": true,
+      "status": "published",
+      "audio_url": null
+    }
+  ],
+  "clip_selection_audit": {
+    "linkedSlugs": 122,
+    "changes": [
+      {
+        "slug": "source-035-d734d07e",
+        "previous": "1aWyT1B7YF4",
+        "selected": "e_7m9QUwkrs",
+        "date": "2026-12-30"
+      },
+      {
+        "slug": "georgia-is-beautiful",
+        "previous": "dytouyEhtlE",
+        "selected": "KjS04BbAo3A",
+        "date": "2026-12-30"
+      },
+      {
+        "slug": "youtube-zl9nbpm0-gq",
+        "previous": "ZL9Nbpm0_GQ",
+        "selected": "_xPnKnJZsD0",
+        "date": "2026-12-30"
+      },
+      {
+        "slug": "suno-2017ae41",
+        "previous": "HiPPJ01zams",
+        "selected": "GWUp-gzQg3Y",
+        "date": "2026-12-30"
+      },
+      {
+        "slug": "nanina-and-orovela",
+        "previous": "3bMotdzaiak",
+        "selected": "nSYT6uhFSs0",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "dont-make-that-panduri-moan",
+        "previous": "gstQ7ConLbM",
+        "selected": "PIE_AGdsWCw",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-001-7f3b1beb",
+        "previous": "M_oeBb_LS_o",
+        "selected": "2NfrjEfNbyA",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "suno-af9a4bab",
+        "previous": "xdToYH2GDFQ",
+        "selected": "8lx_xRh8zS8",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-060-2d461922",
+        "previous": "HhLnBpKxdUo",
+        "selected": "FsUIP3X6DXo",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-029-fff01497",
+        "previous": "3qZ-85NQcM8",
+        "selected": "4W8DFgMyqZA",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-018-1fa8a2bd",
+        "previous": "NBrs5DOPAKA",
+        "selected": "dvK_6ahioIE",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "youtube-d6p4zt7ef-m",
+        "previous": "d6p4Zt7Ef-M",
+        "selected": "mkiElYp_4TY",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "come-on-hurry",
+        "previous": "jRh7REYFuo4",
+        "selected": "C17c8RfWnkQ",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-009-a774e2e6",
+        "previous": "E5HRvh--66E",
+        "selected": "nMXfLCNoSs4",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "source-007-3b18aef4",
+        "previous": "wJffXb94pQw",
+        "selected": "hAGUgz3q_q8",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "the-moon-is-rising",
+        "previous": "Hh0zff9_77I",
+        "selected": "g2nmRPxnJho",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "the-dagestani-girl",
+        "previous": "E_CMh1ch2hs",
+        "selected": "hCk7DJ6xAtc",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "we-will-part",
+        "previous": "pBsL-qDqAJQ",
+        "selected": "h99a5HkFiEM",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "a-pretty-girl-goes-to-the-water",
+        "previous": "c-PePR1Gy1M",
+        "selected": "lTBnNu6GLaQ",
+        "date": "2026-12-29"
+      },
+      {
+        "slug": "capricious-love",
+        "previous": "WruI_fR80JU",
+        "selected": "vOTcnkzEso8",
+        "date": "2026-12-28"
+      },
+      {
+        "slug": "source-008-ad1b2509",
+        "previous": "lSmpzQFfLsQ",
+        "selected": "KIr5f0VvaF4",
+        "date": "2026-12-28"
+      },
+      {
+        "slug": "your-eyes",
+        "previous": "oy3LGSNJD8E",
+        "selected": "pzt2S-1nVkE",
+        "date": "2026-12-27"
+      },
+      {
+        "slug": "dear-girl",
+        "previous": "ub7azpml4sg",
+        "selected": "C_eBEhVnrQ8",
+        "date": "2026-12-27"
+      },
+      {
+        "slug": "suno-77e62e25",
+        "previous": "KH2EZr9-qYo",
+        "selected": "kOwKMfn-8VM",
+        "date": "2026-12-04"
+      },
+      {
+        "slug": "suno-1829ca46",
+        "previous": "gNUNvpsTUgA",
+        "selected": "M_mSJ_GQV2A",
+        "date": "2026-11-30"
+      }
+    ]
+  }
+}

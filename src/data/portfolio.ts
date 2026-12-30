@@ -143,7 +143,7 @@ export function usePortfolio(portfolio: Portfolio): void {
   cached = Promise.resolve(portfolio);
 }
 
-/** The most watched public YouTube clip that the portfolio links to this song, if any. */
+/** The newest public YouTube clip that the portfolio links to this song, if any. */
 export function videoIdFor(slug: string, title?: string | null): string | null {
   return clipFor(slug, title)?.id ?? null;
 }
@@ -157,11 +157,18 @@ export function youtubeFor(title: string | null | undefined, kind: PortfolioYouT
   return (loaded.youtube ?? []).filter((video) => video.kind === kind && titleKey(video.title) === key).sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
 }
 
-/** The clip to show on a song page: the song's own, the portfolio's, else the most watched exported clip. */
+/** Prefer the newest linked clip, then the newest title-matched exported clip. */
 export function clipFor(slug: string, title: string | null | undefined): { id: string; published: string | null } | null {
-  const linked = loaded.videos.filter((video) => video.slug === slug).sort((a, b) => b.views - a.views)[0];
-  if (linked) return { id: linked.id, published: linked.written };
-  const exported = youtubeFor(title, "clip").sort((a, b) => b.views - a.views)[0];
+  const published = new Map((loaded.youtube ?? []).filter((video) => video.kind === "clip").map((video) => [video.id, video.published]));
+  const dateOf = (video: PortfolioVideo): string | null => published.get(video.id) ?? video.written;
+  const linked = loaded.videos.filter((video) => video.slug === slug).sort((a, b) =>
+    (dateOf(b) ?? "").localeCompare(dateOf(a) ?? "") ||
+    // Preserve the curated order for clips on the same date; views are only
+    // a fallback when neither clip has any date information.
+    (!dateOf(a) && !dateOf(b) ? b.views - a.views : 0),
+  )[0];
+  if (linked) return { id: linked.id, published: dateOf(linked) };
+  const exported = youtubeFor(title, "clip")[0];
   return exported ? { id: exported.id, published: exported.published } : null;
 }
 

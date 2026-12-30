@@ -12,10 +12,37 @@ const portfolio = parsePortfolio({
 });
 
 describe("portfolio clips on song pages", () => {
-  it("picks the most watched clip linked to the song", () => {
+  it("uses views when linked clips have no date information", () => {
     usePortfolio(portfolio);
     expect(videoIdFor("song-a")).toBe("BBBBBBBBBBB");
     expect(videoIdFor("song-b")).toBeNull();
+  });
+
+  it("shows a newer linked clip even when an older clip has more views", () => {
+    usePortfolio(parsePortfolio({ videos: [
+      { ...portfolio.videos[0], written: "2026-12-30", views: 0 },
+      { ...portfolio.videos[1], written: "2026-07-17", views: 170000 },
+    ] }));
+    expect(clipFor("song-a", "ა")).toEqual({ id: "AAAAAAAAAAA", published: "2026-12-30" });
+  });
+
+  it("uses exported upload dates before writing dates and preserves same-day curated order", () => {
+    usePortfolio(parsePortfolio({ videos: [
+      { ...portfolio.videos[0], written: "2026-01-01", views: 0 },
+      { ...portfolio.videos[1], written: "2026-12-30", views: 170000 },
+    ], youtube: [
+      { id: "AAAAAAAAAAA", title: "ა", kind: "clip", published: "2026-12-30" },
+      { id: "BBBBBBBBBBB", title: "ა", kind: "clip", published: "2026-12-30" },
+    ] }));
+    expect(clipFor("song-a", "ა")).toEqual({ id: "AAAAAAAAAAA", published: "2026-12-30" });
+  });
+
+  it("prefers the newest exported clip over a popular older export", () => {
+    usePortfolio(parsePortfolio({ youtube: [
+      { id: "AAAAAAAAAAA", title: "ა", kind: "clip", published: "2026-12-30", views: 0 },
+      { id: "BBBBBBBBBBB", title: "ა", kind: "clip", published: "2026-01-01", views: 170000 },
+    ] }));
+    expect(clipFor("song-a", "ა")).toEqual({ id: "AAAAAAAAAAA", published: "2026-12-30" });
   });
 
   it("shows the portfolio clip when the song row has none", () => {
