@@ -945,3 +945,7 @@ Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and pre-edit 
 ## Codex scheduled intake checkpoint (2026-12-31 06:27 +04:00)
 
 Pulled --ff-only and pre-edit --rebase; both up to date. First task remains [~] on the recorded automatic-review rejection of public MP3 upload pending explicit owner yes in this conversation; ten lyric holds remain documented. No retry of the rejected operation or second task. Updated only this task's result and this handoff as required by the scheduled request. No code changes, so pnpm checks not rerun; no upload, publication, production, protected portfolio/covers or OneDrive changes. Next: owner/Claude to resolve approval and lyric sources. Documentation commit uses [skip ci].
+
+## Codex scheduled intake blocker (2026-12-31 09:42 +04:00)
+
+Synced the clean D:/Prog/_codex/site clone with --ff-only and pre-edit --rebase; both up to date. Stopped at the first open Codex task under this run's one-task instruction: the recorded automatic-review rejection of public MP3 upload requires explicit owner yes, absent from this scheduled request; ten lyric sources also remain held. No rejected operation retried, new catalog query or second task. Next for Claude/owner: resolve approval and lyric sources before intake. Updated only the task result and this handoff; no code changes, so pnpm checks not rerun. No uploads, publication, production writes, protected portfolio/covers edits or OneDrive access. Documentation commit uses [skip ci].
