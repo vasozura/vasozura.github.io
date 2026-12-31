@@ -941,3 +941,7 @@ Typecheck, all 504 tests, build/performance budgets and secret scan pass. Local 
 ## Codex scheduled run stopped at first task (2026-12-31)
 
 Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and pre-edit git pull --rebase; both already up to date. The first open Codex task remains [~]: its existing automatic-review rejection requires an explicit owner yes for public MP3 upload/publication, absent from this scheduled request; ten lyric holds also remain recorded. No upload/publication retry, new catalog query, production write or second task. Next for Claude/owner: supply the required approval and resolve the recorded lyric holds before resuming intake. Documentation only; no code changes, so pnpm checks not rerun. Protected portfolio/covers and OneDrive untouched. This status commit uses [skip ci].
+
+## Codex scheduled intake checkpoint (2026-12-31 06:27 +04:00)
+
+Pulled --ff-only and pre-edit --rebase; both up to date. First task remains [~] on the recorded automatic-review rejection of public MP3 upload pending explicit owner yes in this conversation; ten lyric holds remain documented. No retry of the rejected operation or second task. Updated only this task's result and this handoff as required by the scheduled request. No code changes, so pnpm checks not rerun; no upload, publication, production, protected portfolio/covers or OneDrive changes. Next: owner/Claude to resolve approval and lyric sources. Documentation commit uses [skip ci].
