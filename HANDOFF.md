@@ -960,3 +960,10 @@ Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone; b
 Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and pre-edit git pull --rebase; both up to date. Stopped on the first open Codex task under this scheduled run's one-task instruction. It remains [~]: the recorded automatic-review rejection of public MP3 upload requires explicit owner yes, absent from this request; ten lyric holds remain in the existing report. No rejected operation retried, new production query or second task started. Next for Claude/owner: resolve approval and lyric sources before intake.
 
 Updated only this task's result and HANDOFF.md. Documentation only; pnpm checks not rerun because no code changed. No upload, publication, database write, protected portfolio/covers edit or OneDrive access. Documentation commit uses [skip ci]. Initial sandboxed pull could not open .git/FETCH_HEAD (Permission denied); the normal-permission retry succeeded.
+
+
+## Codex scheduled intake blocker (2026-12-31 19:27 +04:00)
+
+Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and pre-edit git pull --rebase; both up to date. Stopped on the first open Codex task as requested. It remains [~]: the recorded automatic-review rejection requires explicit owner yes for public MP3 upload/publication; this scheduled request supplies none. Ten lyric holds remain in the existing report. Next for Claude/owner: resolve approval and lyric sources before resuming intake. No rejected operation retried, new production query or second task started.
+
+Updated only this task result and HANDOFF.md. No code changes, so pnpm checks not rerun. No uploads, publication, database writes, protected portfolio/covers edits or OneDrive access. Documentation commit uses [skip ci]. Initial sandboxed pull failed with error: cannot open '.git/FETCH_HEAD': Permission denied; normal-permission retry succeeded.
