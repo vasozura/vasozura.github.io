@@ -92,7 +92,7 @@ export interface VocalMidiDiagnostics {
  *  download link without any UI change. 16:9 keeps the unsuffixed key it has always used. */
 export type KaraokeExportKey =
   | "vocalMidi" | "learningMidi" | "lyricsMidi" | "chordMidi" | "studyMidi"
-  | "lrc" | "srt" | "chordedText"
+  | "lrc" | "srt" | "chordedText" | "chordSheetPdf"
   | "ass" | "assShorts" | "assSquare"
   | "mp4" | "mp4Shorts" | "mp4Square"
   | "guideAudio" | "mp4Guide" | "mp4GuideShorts" | "mp4GuideSquare";

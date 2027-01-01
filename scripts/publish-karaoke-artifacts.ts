@@ -39,6 +39,7 @@ export interface KaraokeUploadPlan {
 }
 
 const contentTypes: Record<string, string> = {
+  ".pdf": "application/pdf",
   ".json": "application/json",
   ".mid": "audio/midi",
   ".midi": "audio/midi",

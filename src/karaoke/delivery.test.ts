@@ -16,6 +16,14 @@ const manifest = (overrides: Partial<KaraokeArtifactManifest> = {}): KaraokeArti
 });
 
 describe("karaoke storage delivery plan", () => {
+  it("keeps a chord PDF downloadable through the normal artifact manifest", () => {
+    const source = manifest({ exports: { chordSheetPdf: "./exports/chord-sheet.pdf" } });
+    const plan = planKaraokeUpload(source);
+    expect(plan.items.find(item => item.exportKey === "chordSheetPdf")).toMatchObject({
+      localPath: "exports/chord-sheet.pdf", contentType: "application/pdf",
+    });
+    expect(manifestForUpload(source, plan).exports.chordSheetPdf).toBe("./exports/chord-sheet.pdf");
+  });
   it("prefixes every object with the slug and the canonical audio checksum", () => {
     const plan = planKaraokeUpload(manifest());
     expect(plan.prefix).toBe("abcdef012345");
