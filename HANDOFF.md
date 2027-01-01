@@ -1019,3 +1019,10 @@ Synced the clean clone with --ff-only and pre-edit --rebase. Continued past reco
 Typecheck, all 507 tests, full build/performance budgets and secret scan pass. Unconfigured build generated 2,298 poetry pages and 0 song pages. Git metadata, tests/build/scanner and parser installation needed normal permissions after sandbox denials. No SQL was executed, no Edge Function implemented/deployed, no provider selected or payment attempted. No production rows, source media, protected portfolio/covers or excluded OneDrive checkout changed; no upload or publication.
 
 Next for Claude/owner: review the design before authorizing a staging migration; select a provider and resolve corrected-PDF rights, price and licence before implementation/launch. Only the completed task's board lines and this handoff were updated. Final documentation commit also uses [skip ci].
+
+## Codex owner-requested YouTube link update (2027-01-01)
+
+Owner directly requested checking all new YouTube clips and adding website links, authorizing this portfolio change/publication. Used an isolated checkout under MusicToVideo; synchronized with --ff-only and --rebase. Read public metadata for 252 Alexandria and 192 Vasadze videos. Added 65 missing full clips published since December 25, newest first, plus publication timestamps in the clip lookup; 45 link to existing song pages and 20 have gallery playback without uncertain song destinations. Preserved all existing records, featured selection, visibility and unrelated portfolio fields. Did not copy the inconsistent regular Two Words -> Fired Bullet association. Shorts and older archive gaps excluded.
+
+Typecheck, 507 tests, full build/performance budgets, secret scan and bilingual rendering acceptance pass. Local build used unconfigured demo fallback (2,298 poetry pages / zero song pages); deployment uses established repository production variables. Full list and evidence: docs/YOUTUBE_LINKS_2027-01-01.md and docs/youtube-links-2027-01-01.json. No media downloads/uploads or database writes. Publication and live verification follow this commit; task remains in progress until deployment succeeds.
+

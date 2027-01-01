@@ -1,0 +1,671 @@
+{
+  "checkedAt": "2027-01-01",
+  "channels": [
+    {
+      "title": "Zura Alexandria",
+      "id": "UClp7VZhhK5MynhxdymuxNLg",
+      "publicVideos": 252
+    },
+    {
+      "title": "Zura Vasadze",
+      "id": "UCvl7dTzJZvEkKUa889cjNng",
+      "publicVideos": 192
+    }
+  ],
+  "cutoff": "2026-12-25",
+  "scope": "Missing new full clips; Shorts and older archive gaps excluded. Owner directly requested website link updates.",
+  "addedCount": 65,
+  "linkedToExistingSongs": 45,
+  "additions": [
+    {
+      "id": "VluIdipoI-M",
+      "title": "თეთრი ქვები",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2027-01-01",
+      "views": 5,
+      "channel": "Zura Alexandria",
+      "slug": "source-077-03be0987"
+    },
+    {
+      "id": "ghG5Il_472k",
+      "title": "ყვავილს შევჩივლებ (მეორე ვერსია)",
+      "titleEn": null,
+      "poet": "ანა კალანდაძე",
+      "written": "2027-01-01",
+      "views": 14,
+      "channel": "Zura Alexandria",
+      "slug": "source-063-55e7111f"
+    },
+    {
+      "id": "H4gRVGMiOwg",
+      "title": "წამი (მეორე ვერსია)",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 3,
+      "channel": "Zura Alexandria",
+      "slug": "source-065-e6d26ce4"
+    },
+    {
+      "id": "AxYKWecPzPU",
+      "title": "რხევით ნაზო",
+      "titleEn": null,
+      "poet": "ბესიკი",
+      "written": "2027-01-01",
+      "views": 9,
+      "channel": "Zura Alexandria",
+      "slug": "source-081-6d1c9abb"
+    },
+    {
+      "id": "Cdy129beTLY",
+      "title": "უხერხულია შენ გერქვას ცოლი (მეორე ვერსია)",
+      "titleEn": null,
+      "poet": "ტარიელ ჭანტურია",
+      "written": "2027-01-01",
+      "views": 50,
+      "channel": "Zura Alexandria",
+      "slug": "source-082-07daba00"
+    },
+    {
+      "id": "KuQmyQ5t96Q",
+      "title": "მიყვარდი ჩუმად",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 5,
+      "channel": "Zura Alexandria",
+      "slug": null
+    },
+    {
+      "id": "KWS5j68G4L8",
+      "title": "ორი ტყვია (ფშავური)",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 14,
+      "channel": "Zura Alexandria",
+      "slug": "source-129-eacd09d6"
+    },
+    {
+      "id": "WXPnyWa7JBY",
+      "title": "ჩიტთა გუნდებით (საკონცერტო ვერსია)",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2027-01-01",
+      "views": 33,
+      "channel": "Zura Alexandria",
+      "slug": null
+    },
+    {
+      "id": "jkPSbQtVYUQ",
+      "title": "ლურჯი ქოლგა (საკონცერტო ვერსია)",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2027-01-01",
+      "views": 4,
+      "channel": "Zura Alexandria",
+      "slug": "source-076-f1d5af21"
+    },
+    {
+      "id": "BC6O_hUtxDg",
+      "title": "leave a mark",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 8,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "Y2uxUzTe8oY",
+      "title": "leave a mark",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 5,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "W-ZnMya3DKU",
+      "title": "I loved you… deeply…",
+      "titleEn": null,
+      "poet": "",
+      "written": "2027-01-01",
+      "views": 13,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "sHmSBcO1Hik",
+      "title": "მეხი დიდ ხეებს ეძებს",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 18,
+      "channel": "Zura Alexandria",
+      "slug": "source-058-31b61fbf"
+    },
+    {
+      "id": "cskI3ogs2MU",
+      "title": "ლურჯი ქოლგა",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 182,
+      "channel": "Zura Alexandria",
+      "slug": "source-076-f1d5af21"
+    },
+    {
+      "id": "XV-cy8mRWB0",
+      "title": "ჟღალი მიმინო",
+      "titleEn": null,
+      "poet": "არჩილ სულაკაური",
+      "written": "2026-12-31",
+      "views": 49,
+      "channel": "Zura Alexandria",
+      "slug": "suno-cff0def8"
+    },
+    {
+      "id": "97IO3e6sZ7A",
+      "title": "მიხაკის ხუნდები",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 9,
+      "channel": "Zura Alexandria",
+      "slug": "source-066-7ed0ff36"
+    },
+    {
+      "id": "EZJ9hZdg6uw",
+      "title": "მთვარის წვიმა",
+      "titleEn": null,
+      "poet": "ტერენტი გრანელი",
+      "written": "2026-12-31",
+      "views": 11,
+      "channel": "Zura Alexandria",
+      "slug": "source-089-5c6c146f"
+    },
+    {
+      "id": "FSS3exLmfMU",
+      "title": "ჩიტთა გუნდებით",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 30,
+      "channel": "Zura Alexandria",
+      "slug": null
+    },
+    {
+      "id": "SDfb8h6VmDQ",
+      "title": "ნიღაბიანებო!",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 35,
+      "channel": "Zura Alexandria",
+      "slug": "source-034-b81e1f35"
+    },
+    {
+      "id": "GMXoRZjyMa8",
+      "title": "ორი სიტყვა",
+      "titleEn": "Two Words",
+      "poet": null,
+      "written": "2026-12-31",
+      "views": 120,
+      "channel": "Zura Alexandria",
+      "slug": null
+    },
+    {
+      "id": "NhNyMYcDmsg",
+      "title": "ორი სიტყვა (ტანგო)",
+      "titleEn": null,
+      "poet": null,
+      "written": "2026-12-31",
+      "views": 175,
+      "channel": "Zura Alexandria",
+      "slug": "source-207-ebc479e9"
+    },
+    {
+      "id": "6IhjObkLOtE",
+      "title": "გული დაიქანცა (ჯაზი)",
+      "titleEn": null,
+      "poet": "ანა კალანდაძე",
+      "written": "2026-12-31",
+      "views": 232,
+      "channel": "Zura Alexandria",
+      "slug": "source-108-f475e2e2"
+    },
+    {
+      "id": "VnlT-bFFkkQ",
+      "title": "გხვდები",
+      "titleEn": "გხვდები - ბერდია ბერიაშვილი",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 69,
+      "channel": "Zura Alexandria",
+      "slug": "source-046-72614a3e"
+    },
+    {
+      "id": "7kxqUwMW-M8",
+      "title": "მაისი-თვრამეტი",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 58,
+      "channel": "Zura Alexandria",
+      "slug": "source-079-af5b6af8"
+    },
+    {
+      "id": "bqEUfrSxn1Y",
+      "title": "წამი",
+      "titleEn": "ჰეი...",
+      "poet": null,
+      "written": "2026-12-31",
+      "views": 54,
+      "channel": "Zura Alexandria",
+      "slug": "source-065-e6d26ce4"
+    },
+    {
+      "id": "arTOhNWar6w",
+      "title": "გამოიგონე (რეგე)",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-31",
+      "views": 286,
+      "channel": "Zura Alexandria",
+      "slug": "source-070-8d0a27db"
+    },
+    {
+      "id": "d0kFBEoEX-o",
+      "title": "ყვავილს შევჩივლებ",
+      "titleEn": "ყვავილს შევჩივლებ - ანა კალანდაძე",
+      "poet": "ანა კალანდაძე",
+      "written": "2026-12-31",
+      "views": 66,
+      "channel": "Zura Alexandria",
+      "slug": "source-063-55e7111f"
+    },
+    {
+      "id": "WxCU6xIF1U4",
+      "title": "გაწყვეტილი ლარი",
+      "titleEn": "Broken String",
+      "poet": "მირზა გელოვანი",
+      "written": "2026-12-31",
+      "views": 79,
+      "channel": "Zura Alexandria",
+      "slug": "source-085-1f0dee8e"
+    },
+    {
+      "id": "oy-WOB6lOu8",
+      "title": "ხმაი შენი",
+      "titleEn": "ხმაი შენი - ანა კალანდაძის",
+      "poet": "ანა კალანდაძე",
+      "written": "2026-12-31",
+      "views": 88,
+      "channel": "Zura Alexandria",
+      "slug": "source-109-a68459f4"
+    },
+    {
+      "id": "bCOd9rnCRQc",
+      "title": "Candele Che Colano",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-31",
+      "views": 24,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "YpcKyvFez4o",
+      "title": "Cera In Ritardo",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-31",
+      "views": 33,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "3S7EXqspZYE",
+      "title": "Oh life of mine",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-31",
+      "views": 22,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "jkzanLgRcRo",
+      "title": "ნასროლი ტყვია (ვალსი)",
+      "titleEn": null,
+      "poet": null,
+      "written": "2026-12-30",
+      "views": 83,
+      "channel": "Zura Alexandria",
+      "slug": "source-175-aaef531f"
+    },
+    {
+      "id": "Ll8Yyj67CD0",
+      "title": "მალე, მალე (ახალი კლიპი)",
+      "titleEn": null,
+      "poet": "გიორგი ქუჩიშვილი",
+      "written": "2026-12-30",
+      "views": 445,
+      "channel": "Zura Alexandria",
+      "slug": null
+    },
+    {
+      "id": "l6xTIvNdxPQ",
+      "title": "Kerzenflamme-Geist (ახალი კლიპი)",
+      "titleEn": "Kerzenflamme-Geist",
+      "poet": null,
+      "written": "2026-12-30",
+      "views": 160,
+      "channel": "Zura Alexandria",
+      "slug": "source-195-eef719a1"
+    },
+    {
+      "id": "VGN22a1ly6k",
+      "title": "ხეივანთან ჩავიარე (ახალი კლიპი)",
+      "titleEn": "I Walked Past the Alley",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 317,
+      "channel": "Zura Alexandria",
+      "slug": "suno-77e62e25"
+    },
+    {
+      "id": "lNoYp9r1hsg",
+      "title": "კოხტა გოგო წყალზე მიდის (ახალი კლიპი)",
+      "titleEn": "A Pretty Girl Goes to the Water",
+      "poet": "გიორგი ქუჩიშვილი",
+      "written": "2026-12-30",
+      "views": 796,
+      "channel": "Zura Alexandria",
+      "slug": "a-pretty-girl-goes-to-the-water"
+    },
+    {
+      "id": "yz37osK1QnQ",
+      "title": "სიყვარული იწყებოდა ასე",
+      "titleEn": "სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 164,
+      "channel": "Zura Alexandria",
+      "slug": "suno-4848401c"
+    },
+    {
+      "id": "15Tm4g57i78",
+      "title": "სხვისი გული",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 238,
+      "channel": "Zura Alexandria",
+      "slug": "suno-f59d2437"
+    },
+    {
+      "id": "cv1gQxdF0xA",
+      "title": "ვენახი ღვთისაო (ახალი კლიპი)",
+      "titleEn": null,
+      "poet": "ხალხური",
+      "written": "2026-12-30",
+      "views": 31,
+      "channel": "Zura Alexandria",
+      "slug": "source-029-fff01497"
+    },
+    {
+      "id": "QP-RK2VhVLc",
+      "title": "იცი, რა? (ახალი კლიპი)",
+      "titleEn": "You Know What?",
+      "poet": "კოტე მაყაშვილი",
+      "written": "2026-12-30",
+      "views": 106,
+      "channel": "Zura Alexandria",
+      "slug": "you-know-what"
+    },
+    {
+      "id": "vJ0nkXQJYvQ",
+      "title": "საფიცარი (ახალი კლიპი)",
+      "titleEn": "ბერდია ბერიაშვილი - საფიცარი",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 142,
+      "channel": "Zura Alexandria",
+      "slug": "suno-304f1b29"
+    },
+    {
+      "id": "wVb3euITKUI",
+      "title": "სარკეში",
+      "titleEn": null,
+      "poet": "ვალერიან გაფრინდაშვილი",
+      "written": "2026-12-30",
+      "views": 28,
+      "channel": "Zura Alexandria",
+      "slug": "in-the-mirror"
+    },
+    {
+      "id": "5y9DtkQaUwE",
+      "title": "რა მოგდის, ქალავ? (ახალი კლიპი)",
+      "titleEn": "Ra Mogdis Kalav",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 1342,
+      "channel": "Zura Alexandria",
+      "slug": "source-001-7f3b1beb"
+    },
+    {
+      "id": "pXUiKK9nG2Y",
+      "title": "ან კი რად მოვიწყინო? (ახალი კლიპი)",
+      "titleEn": "Why Should I Be Sad?",
+      "poet": "ვარლამ რუხაძე",
+      "written": "2026-12-30",
+      "views": 211,
+      "channel": "Zura Alexandria",
+      "slug": "why-should-i-be-sad"
+    },
+    {
+      "id": "kz6yopoWZAQ",
+      "title": "ცისფერი თვალები",
+      "titleEn": "მთვარის წვიმა",
+      "poet": "ტერენტი გრანელი",
+      "written": "2026-12-30",
+      "views": 118,
+      "channel": "Zura Alexandria",
+      "slug": "source-089-5c6c146f"
+    },
+    {
+      "id": "vT6IWjbANSY",
+      "title": "როცა ძალიან მოგენატრები (ახალი კლიპი)",
+      "titleEn": "When You Miss Me So Much",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 84,
+      "channel": "Zura Alexandria",
+      "slug": "suno-1829ca46"
+    },
+    {
+      "id": "coobFKlfseg",
+      "title": "წითელი ვარდები",
+      "titleEn": null,
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 32,
+      "channel": "Zura Alexandria",
+      "slug": "source-078-497e2af5"
+    },
+    {
+      "id": "_-2OrZi60i0",
+      "title": "გამოიგონე",
+      "titleEn": "გამოიგონე   | ბერდია ბერიაშვილი - ნამდვილ მეგობარს თუ ვერსად შეხვდი",
+      "poet": "ბერდია ბერიაშვილი",
+      "written": "2026-12-30",
+      "views": 39,
+      "channel": "Zura Alexandria",
+      "slug": "source-070-8d0a27db"
+    },
+    {
+      "id": "CN4L2yl-EAI",
+      "title": "უხერხულია - შენ გერქვას ცოლი",
+      "titleEn": null,
+      "poet": "ტარიელ ჭანტურია",
+      "written": "2026-12-30",
+      "views": 48,
+      "channel": "Zura Alexandria",
+      "slug": "source-082-07daba00"
+    },
+    {
+      "id": "63TuakaiAQI",
+      "title": "oставь след любви",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-30",
+      "views": 18,
+      "channel": "Zura Vasadze",
+      "slug": "source-133-086919d1"
+    },
+    {
+      "id": "m7V9bF1jrvE",
+      "title": "Passa Già",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-30",
+      "views": 32,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "_LB54oD8OUU",
+      "title": "tempo",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-30",
+      "views": 58,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "mi4UjmW1Eec",
+      "title": "თბილისი (ახალი კლიპი)",
+      "titleEn": "Tbilisi",
+      "poet": "პაოლო იაშვილი",
+      "written": "2026-12-29",
+      "views": 126,
+      "channel": "Zura Alexandria",
+      "slug": "tbilisi"
+    },
+    {
+      "id": "Vae_Nnd6vwc",
+      "title": "Oh mia vi-ta,",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-29",
+      "views": 58,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "YU-SClLAbUI",
+      "title": "Te amé en silencio…",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-29",
+      "views": 16,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "1mhXhYmqGTc",
+      "title": "Sessizce… seni sevdim…",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-29",
+      "views": 36,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "RQe7LT_rygs",
+      "title": "two_words",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-28",
+      "views": 43,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "bMl8rMyLDXI",
+      "title": "Kimya… nilikupenda…",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-28",
+      "views": 16,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "S8rk4dSPwuE",
+      "title": "HOMEM (sussurro)",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-27",
+      "views": 10,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "6Zj1fNxABNg",
+      "title": "dos palabras",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-27",
+      "views": 54,
+      "channel": "Zura Vasadze",
+      "slug": null
+    },
+    {
+      "id": "75u2fTDmcuo",
+      "title": "რა მოგდის, ქალავ (What Ails You, My Girl)",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-27",
+      "views": 100,
+      "channel": "Zura Vasadze",
+      "slug": "source-001-7f3b1beb"
+    },
+    {
+      "id": "RdMoiZZM5L0",
+      "title": "I loved you silent",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-25",
+      "views": 92,
+      "channel": "Zura Vasadze",
+      "slug": "source-116-c77e5b46"
+    },
+    {
+      "id": "46mvzY5QCvQ",
+      "title": "I loved you silent",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-25",
+      "views": 45,
+      "channel": "Zura Vasadze",
+      "slug": "source-116-c77e5b46"
+    },
+    {
+      "id": "y2Osik2FML8",
+      "title": "ორი სიტყვა tango (Two Words)",
+      "titleEn": null,
+      "poet": "",
+      "written": "2026-12-25",
+      "views": 34,
+      "channel": "Zura Vasadze",
+      "slug": "source-207-ebc479e9"
+    }
+  ]
+}
