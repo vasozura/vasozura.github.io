@@ -3515,6 +3515,13 @@ img {
   background: var(--ink-soft);
 }
 
+.services-coming-soon {
+  margin: -12px 0 24px;
+  color: var(--paper-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
 .service-card h3 {
   margin: 14px 0 10px;
   font-size: 22px;

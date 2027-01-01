@@ -18,8 +18,8 @@ const services: Record<Language, Service[]> = {
 
 export function renderServices(language: Language): string {
   const copy = language === "ka"
-    ? { heading: "სერვისები", lead: "ვმუშაობ კლიენტებთან მთელი მსოფლიოდან. ნიმუშები — ზემოთ, ვიდეოების სექციაში.", cta: "დამიკავშირდი YouTube-ის გავლით" }
-    : { heading: "Services", lead: "I work with clients worldwide. The videos above are my portfolio.", cta: "Get in touch via YouTube" };
+    ? { heading: "სერვისები", lead: "ვმუშაობ კლიენტებთან მთელი მსოფლიოდან. ნიმუშები — ზემოთ, ვიდეოების სექციაში.", cta: "დამიკავშირდი YouTube-ის გავლით", comingSoon: "მალე: კარაოკე-ვერსიები და ნოტები — ფორტეპიანო, გიტარა, აკორდეონი" }
+    : { heading: "Services", lead: "I work with clients worldwide. The videos above are my portfolio.", cta: "Get in touch via YouTube", comingSoon: "Coming soon: karaoke versions and sheet music — piano, guitar, accordion" };
   return `
     <section class="services shell" id="services" aria-labelledby="services-title">
       <div class="section-head">
@@ -36,6 +36,7 @@ export function renderServices(language: Language): string {
             <ul>${service.points.map((point) => `<li>${point}</li>`).join("")}</ul>
           </article>`).join("")}
       </div>
+      <p class="services-coming-soon">${copy.comingSoon}</p>
       <a class="services-cta" href="${youtubeChannelUrl}/about" target="_blank" rel="noopener noreferrer">${copy.cta} <span aria-hidden="true">↗</span></a>
     </section>
   `;
