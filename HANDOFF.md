@@ -981,3 +981,12 @@ Updated only this task result and HANDOFF.md. No code changes, so pnpm checks no
 Synced the clean D:/Prog/_codex/site clone with git pull --ff-only and pre-edit git pull --rebase; both up to date. Stopped on the first open Codex task as requested. It remains [~]: the recorded automatic-review rejection requires explicit owner yes for public MP3 upload/publication, absent from this scheduled request; ten lyric holds remain documented. No rejected operation retried, new production query or second task started. Next for Claude/owner: resolve approval and lyric sources before resuming intake.
 
 Updated only this task result and HANDOFF.md. No code changes, so pnpm checks not rerun. No uploads, publication, production writes, protected portfolio/covers edits or OneDrive access. Documentation commit uses [skip ci]. Initial sandboxed pull failed with error: cannot open '.git/FETCH_HEAD': Permission denied; normal-permission retry succeeded.
+
+
+## Codex read-only clip slugs and PR #11 refresh (2027-01-01)
+
+Pulled --ff-only and pre-edit --rebase in the clean D:/Prog/_codex/site clone. Completed the first eligible Codex task only; skipped all owner-blocked [!] items. Read-only published metadata GET returned 321 rows. All 14 requested YouTube IDs now have lookup lines under the task: 12 existing song destinations, no row for Ll8Yyj67CD0, and an explicitly unconfirmed related-title candidate for FSS3exLmfMU. Tango-specific source-207-ebc479e9 is published but hidden; no visibility change authorized. These are song-level destinations, not verified exact audio versions. Minimal row evidence: docs/song-slugs-2027-01-01.json. No new slugs created.
+
+Rebased codex/seo-home-branding cleanly on main and pushed with --force-with-lease as 8ca4591; GitHub reports PR #11 mergeable, draft and unmerged. Typecheck, all 506 tests, full build/performance budgets and secret scan pass. Unconfigured local build generated 2,298 poetry pages and 0 song pages; production count comes only from the separate read-only query. Initial sandbox subprocess/Git permissions required normal-permission retries. No code beyond the existing PR changed.
+
+Next for Claude: apply confirmed song destinations in its own portfolio branch, review the bird-title candidate/hidden tango handling, and ask the owner before merging PR #11. No production writes, media uploads, publication, protected portfolio/covers edits or OneDrive access. This task-board/evidence/handoff commit uses [skip ci] to avoid deployment.

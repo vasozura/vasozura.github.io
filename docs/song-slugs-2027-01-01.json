@@ -1,0 +1,231 @@
+{
+  "observedAt": "2027-01-01T01:14:50.074695+00:00",
+  "operation": "GET published song metadata only; no production writes",
+  "publishedCount": 321,
+  "mappings": [
+    {
+      "youtubeId": "CN4L2yl-EAI",
+      "publishedSlug": "source-082-07daba00",
+      "publishedRow": {
+        "id": "a69ae2c2-6e18-48e4-bcb6-7bfd19a0ced8",
+        "slug": "source-082-07daba00",
+        "title_ka": "უხერხულია შენ გერქვას ცოლი",
+        "title_en": "უხერხულია შენ გერქვას ცოლი",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "coobFKlfseg",
+      "publishedSlug": "source-078-497e2af5",
+      "publishedRow": {
+        "id": "3271c9d2-79d5-47ba-b134-ac5f019f84da",
+        "slug": "source-078-497e2af5",
+        "title_ka": "წითელი ვარდები",
+        "title_en": "წითელი ვარდები",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "wVb3euITKUI",
+      "publishedSlug": "in-the-mirror",
+      "publishedRow": {
+        "id": "28845219-84ca-45fc-aae9-1819fe672750",
+        "slug": "in-the-mirror",
+        "title_ka": "სარკეში",
+        "title_en": "In the Mirror",
+        "lyricist": "Valerian Gaprindashvili",
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "15Tm4g57i78",
+      "publishedSlug": "suno-f59d2437",
+      "publishedRow": {
+        "id": "54169f48-8284-4e5e-bf8a-c16531bff899",
+        "slug": "suno-f59d2437",
+        "title_ka": "სხვისი გული",
+        "title_en": "სხვისი გული",
+        "lyricist": "Berdia Beriashvili",
+        "status": "published",
+        "youtube_video_id": "WwRJxy7LkfE"
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "Ll8Yyj67CD0",
+      "publishedSlug": null,
+      "publishedRow": null,
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "no song row"
+    },
+    {
+      "youtubeId": "jkzanLgRcRo",
+      "publishedSlug": "source-175-aaef531f",
+      "publishedRow": {
+        "id": "879532a0-eb3a-4302-8185-77858751ce7f",
+        "slug": "source-175-aaef531f",
+        "title_ka": "ნასროლი ტყვია",
+        "title_en": "ნასროლი ტყვია",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "arTOhNWar6w",
+      "publishedSlug": "source-070-8d0a27db",
+      "publishedRow": {
+        "id": "49465c46-9684-4fd8-a5a5-0e859a067c0c",
+        "slug": "source-070-8d0a27db",
+        "title_ka": "გამოიგონე",
+        "title_en": "გამოიგონე",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "7kxqUwMW-M8",
+      "publishedSlug": "source-079-af5b6af8",
+      "publishedRow": {
+        "id": "cd258282-a62f-46bc-8cf0-05e6aae12549",
+        "slug": "source-079-af5b6af8",
+        "title_ka": "მაისი-თვრამეტი",
+        "title_en": "მაისი-თვრამეტი",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "6IhjObkLOtE",
+      "publishedSlug": "source-108-f475e2e2",
+      "publishedRow": {
+        "id": "8a2a3d21-1559-4087-b00c-7a2bc671d465",
+        "slug": "source-108-f475e2e2",
+        "title_ka": "გული დაიქანცა",
+        "title_en": "გული დაიქანცა",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "NhNyMYcDmsg",
+      "publishedSlug": "source-207-ebc479e9",
+      "publishedRow": {
+        "id": "8e929e70-b3e7-4d50-8c37-dc26a2d2f8b8",
+        "slug": "source-207-ebc479e9",
+        "title_ka": "ორი სიტყვა - tango",
+        "title_en": "ორი სიტყვა - tango",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": true,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "SDfb8h6VmDQ",
+      "publishedSlug": "source-034-b81e1f35",
+      "publishedRow": {
+        "id": "c6f9fa49-ca21-401b-81c9-2f123a5c97ca",
+        "slug": "source-034-b81e1f35",
+        "title_ka": "ნიღაბიანებო!",
+        "title_en": "ნიღაბიანებო!",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "FSS3exLmfMU",
+      "publishedRow": {
+        "id": "a17a844d-a251-4a88-8d1d-b2e94ef28b8b",
+        "slug": "youtube-n2ckye8yzcc",
+        "title_ka": "ჩიტთა გუნდები",
+        "title_en": "ჩიტთა გუნდები",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": "n2cKye8yzCc"
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "no exact-title song row; related title candidate requires Claude confirmation",
+      "candidateSlug": "youtube-n2ckye8yzcc",
+      "publishedSlug": null
+    },
+    {
+      "youtubeId": "EZJ9hZdg6uw",
+      "publishedSlug": "source-089-5c6c146f",
+      "publishedRow": {
+        "id": "8fadb00d-3ab5-43b5-90e5-335586b76bbf",
+        "slug": "source-089-5c6c146f",
+        "title_ka": "მთვარის წვიმა",
+        "title_en": "მთვარის წვიმა",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    },
+    {
+      "youtubeId": "97IO3e6sZ7A",
+      "publishedSlug": "source-066-7ed0ff36",
+      "publishedRow": {
+        "id": "e577ceeb-6dbd-4dab-9bfa-b30ed7d968a3",
+        "slug": "source-066-7ed0ff36",
+        "title_ka": "მიხაკის ხუნდები (Remastered)",
+        "title_en": "მიხაკის ხუნდები (Remastered)",
+        "lyricist": null,
+        "status": "published",
+        "youtube_video_id": null
+      },
+      "hidden": false,
+      "matchScope": "song title / existing catalog, not verified exact recording",
+      "result": "published song match"
+    }
+  ],
+  "notes": [
+    "Ll8Yyj67CD0: no song row by Georgian title or title stem; no new slug created.",
+    "NhNyMYcDmsg: tango-specific published row is hidden in portfolio; report does not authorize unhiding.",
+    "FSS3exLmfMU: title variant candidate only (published title lacks final Georgian t); author and exact recording unverified. Claude must confirm before filling slug.",
+    "Other mappings are existing song-level destinations, not proof that the new clip uses the published audio recording."
+  ],
+  "snapshotSha256": "f2b46d5fba7dee2adfea4ef1ced8f28fc58675b323825fb5cd1a6782cba028fa"
+}
