@@ -86,7 +86,10 @@ export function inferChords(notes: SheetNote[], end: number, bar: number): Sheet
 const durations: Array<[number,string,boolean]> = [[16,"whole",false],[12,"half",true],[8,"half",false],[6,"quarter",true],[4,"quarter",false],[3,"eighth",true],[2,"eighth",false],[1,"16th",false]];
 const flatPitches = [["C",0],["D",-1],["D",0],["E",-1],["E",0],["F",0],["G",-1],["G",0],["A",-1],["A",0],["B",-1],["B",0]] as const;
 const sharpPitches = [["C",0],["C",1],["D",0],["D",1],["E",0],["F",0],["F",1],["G",0],["G",1],["A",0],["A",1],["B",0]] as const;
-export interface LeadSheetInput { title: string; titleEn: string; lyricist: string; notes: SheetNote[]; accompaniment: SheetNote[]; lyrics: string; bpm: number; meter: [number,number]; meterSource: string }
+export interface LeadSheetInput { title: string; titleEn: string; lyricist: string; notes: SheetNote[]; accompaniment: SheetNote[]; lyrics: string; bpm: number; meter: [number,number]; meterSource: string;
+  timedLyrics?: { mapping: Map<number, Syllable>; unassigned: Syllable[]; total: number };
+  suppliedChords?: SheetChord[];
+}
 
 export function buildLeadSheet(input: LeadSheetInput) {
   if (!input.notes.length || !Number.isFinite(input.bpm) || input.bpm<=0 || !input.meter.every(Number.isFinite) || input.meter[0]<=0 || ![2,4,8,16].includes(input.meter[1])) throw new Error("Invalid or empty lead sheet");
@@ -94,8 +97,8 @@ export function buildLeadSheet(input: LeadSheetInput) {
   const bar=input.meter[0]*4/input.meter[1], barUnits=bar*4;
   const end=Math.max(...notes.map(n=>n.beat+n.duration));
   const key=inferKey([...input.accompaniment,...notes]);
-  const syllables=syllabifyLyrics(input.lyrics), lyrics=assignSyllables(notes,syllables);
-  const chords=inferChords(input.accompaniment,end,bar);
+  const syllables=syllabifyLyrics(input.lyrics), lyrics=input.timedLyrics ?? assignSyllables(notes,syllables);
+  const chords=input.suppliedChords ?? inferChords(input.accompaniment,end,bar);
   const pitchTable=key.fifths<0?flatPitches:sharpPitches;
   const pitch=(midi:number)=>{const [step,alter]=pitchTable[midi%12];return `<pitch><step>${step}</step>${alter?`<alter>${alter}</alter>`:""}<octave>${Math.floor(midi/12)-1}</octave></pitch>`;};
   let cursor=0, noteIndex=0; const measures:string[]=[];
@@ -128,5 +131,5 @@ export function buildLeadSheet(input: LeadSheetInput) {
   }
   const title=`${input.title} (${input.titleEn})`;
   const xml=`<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">\n<score-partwise version="4.0"><work><work-title>${esc(title)}</work-title></work><movement-title>${esc(input.title)}\n(${esc(input.titleEn)})</movement-title><identification><creator type="composer">Music: Zura Alexandria</creator><creator type="lyricist">Lyrics: ${esc(input.lyricist)}</creator><rights>© 2026 Zura Alexandria</rights><encoding><software>Zura draft lead-sheet exporter</software></encoding></identification><defaults><scaling><millimeters>7</millimeters><tenths>40</tenths></scaling><word-font font-family="Sylfaen"/><lyric-font font-family="Sylfaen" font-size="11"/></defaults><part-list><score-part id="P1"><part-name>Voice</part-name></score-part></part-list><part id="P1">${measures.join("\n")}</part></score-partwise>`;
-  return { xml, review: { status:"review", title, bpm:input.bpm, meter:input.meter, meterSource:input.meterSource, key:`${names[key.tonic]} ${key.mode}`, bars:measures.length, sourceNotes:input.notes.length, melodyNotes:notes.length, discardedSimultaneousAttacks:quantized.discarded, uncertainBars:[...new Set(quantized.uncertainBeats.map(b=>Math.floor(b/bar)+1))], syllables:syllables.length, assignedSyllables:lyrics.mapping.size, unassignedSyllables:lyrics.unassigned, chordCount:chords.length, firstVocalBeat:notes[0].beat, lyricAlignment:"provisional ordinal allocation, not audio aligned", chords:"duration-weighted instrument MIDI triad/seventh estimates", pickup:"bar grid starts at MIDI tick zero; pickup requires composer review", repeats:"expanded MIDI form retained; no repeat signs inferred" } };
+  return { xml, review: { status:"review", title, bpm:input.bpm, meter:input.meter, meterSource:input.meterSource, key:`${names[key.tonic]} ${key.mode}`, bars:measures.length, sourceNotes:input.notes.length, melodyNotes:notes.length, discardedSimultaneousAttacks:quantized.discarded, uncertainBars:[...new Set(quantized.uncertainBeats.map(b=>Math.floor(b/bar)+1))], syllables:input.timedLyrics?.total ?? syllables.length, assignedSyllables:lyrics.mapping.size, unassignedSyllables:lyrics.unassigned, chordCount:chords.length, firstVocalBeat:notes[0].beat, lyricAlignment:input.timedLyrics?"supplied timed syllables mapped to quantized attacks; composer review required":"provisional ordinal allocation, not audio aligned", chords:input.suppliedChords?"supplied chord symbols retained; no harmony recognition":"duration-weighted instrument MIDI triad/seventh estimates", pickup:"bar grid starts at MIDI tick zero; pickup requires composer review", repeats:"expanded MIDI form retained; no repeat signs inferred" } };
 }

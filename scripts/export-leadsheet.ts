@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import pkg from "@tonejs/midi";
+import { exportPreparedLeadSheet } from "./export-prepared-leadsheet";
 import { buildLeadSheet, DRAFT_NOTICE, type SheetNote } from "../src/learning/leadsheet";
 const { Midi } = pkg as unknown as typeof import("@tonejs/midi");
 
@@ -11,6 +12,9 @@ const option=(name:string)=>args.find(a=>a.startsWith(`--${name}=`))?.slice(name
 const directory=option("input");
 if(!directory)throw new Error("Usage: pnpm export:leadsheet -- --input=<folder with leadsheet-input.json> [--musescore=<exe>] [--python=<exe>]");
 const dir=path.resolve(directory);
+if (!await fs.access(path.join(dir,"leadsheet-input.json")).then(()=>true,()=>false)) {
+  await exportPreparedLeadSheet(dir, option);
+} else {
 const config=JSON.parse(await fs.readFile(path.join(dir,"leadsheet-input.json"),"utf8")) as { title:string;titleEn:string;lyricist:string;melodyMidi:string;accompanimentMidis:string[];lyricsFile:string;meter?:[number,number] };
 const readMidi=async(p:string)=>new Midi(await fs.readFile(path.resolve(dir,p)));
 const melody=await readMidi(config.melodyMidi);
@@ -35,3 +39,4 @@ const python=option("python")??"python";
   if(render.status!==0)throw new Error(`MuseScore rendering failed: ${render.status}`);
 }
 console.log(JSON.stringify(result.review));
+}

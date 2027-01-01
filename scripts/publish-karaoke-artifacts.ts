@@ -40,6 +40,7 @@ export interface KaraokeUploadPlan {
 
 const contentTypes: Record<string, string> = {
   ".pdf": "application/pdf",
+  ".musicxml": "application/vnd.recordare.musicxml+xml",
   ".json": "application/json",
   ".mid": "audio/midi",
   ".midi": "audio/midi",
@@ -77,6 +78,7 @@ export function planKaraokeUpload(manifest: KaraokeArtifactManifest, options: Pl
   const skipped: KaraokeUploadPlan["skipped"] = [];
   for (const [key, value] of Object.entries(manifest.exports)) {
     if (!value) continue;
+    if ((key === "leadSheetMusicXml" || key === "leadSheetPdf") && manifest.leadSheet?.status !== "approved") { skipped.push({ exportKey: key, reason: "lead sheet awaits composer review/approval" }); continue; }
     if (videoKeys.has(key) && !options.includeVideo) { skipped.push({ exportKey: key, reason: "rendered video is excluded unless --include-video is passed" }); continue; }
     const relative = value.replace(/^\.\//, "");
     if (relative.startsWith("../") || path.isAbsolute(relative)) { skipped.push({ exportKey: key, reason: "export path escapes the prepared directory" }); continue; }

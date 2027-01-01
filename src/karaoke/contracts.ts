@@ -93,6 +93,7 @@ export interface VocalMidiDiagnostics {
 export type KaraokeExportKey =
   | "vocalMidi" | "learningMidi" | "lyricsMidi" | "chordMidi" | "studyMidi"
   | "lrc" | "srt" | "chordedText" | "chordSheetPdf"
+  | "leadSheetMusicXml" | "leadSheetPdf"
   | "ass" | "assShorts" | "assSquare"
   | "mp4" | "mp4Shorts" | "mp4Square"
   | "guideAudio" | "mp4Guide" | "mp4GuideShorts" | "mp4GuideSquare";
@@ -169,6 +170,7 @@ export interface KaraokeArtifactManifest {
   chords: KaraokeChord[];
   diagnostics: VocalMidiDiagnostics;
   exports: Partial<Record<KaraokeExportKey, string>>;
+  leadSheet?: { status: "review" | "approved"; melodyFile: string; unassignedSyllables: number };
   /* Everything below is written by every current preparation run and is optional only so that
      manifests generated before these fields existed still load. The browser must treat an absent
      field as "not prepared", never as an error. */

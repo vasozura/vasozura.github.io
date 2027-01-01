@@ -1,0 +1,1349 @@
+{
+  "observedAt": "2027-01-01T20:44:17.304946+00:00",
+  "operation": "GET catalog metadata only; local metadata inspection; no imports or uploads",
+  "catalogCount": 321,
+  "publishedCount": 321,
+  "eligibleReleases": 97,
+  "releases": [
+    {
+      "release": "Don_t_come_again.json",
+      "title": "Don't Come Again",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-e925fe09",
+          "title": "Don't come again"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "Ez_errau_de_uarzton_ued.json",
+      "title": "Æз æррау дæ уарзтон, уæд",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "i-loved-you-madly",
+          "title": "Æз æррау дæ уарзтон, уæд"
+        }
+      ],
+      "existingPackageSlugs": [
+        "i-loved-you-madly"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "Masks.json",
+      "title": "Masks",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "masks",
+          "title": "Masks"
+        }
+      ],
+      "existingPackageSlugs": [
+        "masks"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "Rainbow.json",
+      "title": "ცისარტყელა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "rainbow-sajaia",
+          "title": "ცისარტყელა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "rainbow-sajaia"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "აბა_ჩქარა.json",
+      "title": "აბა ჩქარა!",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "come-on-hurry",
+          "title": "აბა ჩქარა!"
+        }
+      ],
+      "existingPackageSlugs": [
+        "come-on-hurry"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ალერსი.json",
+      "title": "ალერსი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "caress",
+          "title": "ალერსი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "caress"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ამოდის_მთვარე.json",
+      "title": "ამოდის მთვარე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "the-moon-is-rising",
+          "title": "ამოდის მთვარე"
+        }
+      ],
+      "existingPackageSlugs": [
+        "the-moon-is-rising"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "არაფერია.json",
+      "title": "არაფერია",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "its-nothing-sajaia",
+          "title": "არაფერია"
+        }
+      ],
+      "existingPackageSlugs": [
+        "its-nothing-sajaia"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "აქსიომა.json",
+      "title": "აქსიომა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-af9a4bab",
+          "title": "აქსიომა"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "აღარ_მოხვიდე.json",
+      "title": "აღარ მოხვიდე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-060-2d461922",
+          "title": "აღარ მოხვიდე"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "აღარ_შორდება_ჩემს_გულს_ნაღველი.json",
+      "title": "აღარ შორდება ჩემს გულს ნაღველი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "sorrow-no-longer-leaves-my-heart"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ახალ_წლის_მილოცვა.json",
+      "title": "ახალ წლის მილოცვა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "new-year-greeting"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ახალი_წელი_კახელებთან.json",
+      "title": "ახალი წელი კახელებთან",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "new-year-with-kakhetians",
+          "title": "ახალი წელი კახელებთან"
+        }
+      ],
+      "existingPackageSlugs": [
+        "new-year-with-kakhetians"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გამოიგონე.json",
+      "title": "გამოიგონე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-071-404d77e8",
+          "title": "გამოიგონე"
+        },
+        {
+          "slug": "source-070-8d0a27db",
+          "title": "გამოიგონე"
+        },
+        {
+          "slug": "source-072-fda7d5fa",
+          "title": "გამოიგონე"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გასათხოვარს.json",
+      "title": "გასათხოვარს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "to-the-bride-to-be",
+          "title": "გასათხოვარს"
+        }
+      ],
+      "existingPackageSlugs": [
+        "to-the-bride-to-be"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გაწყვეტილი_ლარი.json",
+      "title": "გაწყვეტილი ლარი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "broken-string",
+          "title": "გაწყვეტილი ლარი"
+        },
+        {
+          "slug": "source-085-1f0dee8e",
+          "title": "გაწყვეტილი ლარი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გზაში.json",
+      "title": "გზაში",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "on-the-road"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გული_გავგზავნე_ქვეყნადა.json",
+      "title": "გული გავგზავნე ქვეყნადა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "i-sent-my-heart-into-the-world"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გული_დაიქანცა.json",
+      "title": "გული დაიქანცა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-108-f475e2e2",
+          "title": "გული დაიქანცა"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "გხვდები.json",
+      "title": "გხვდები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-fjxvowd39bc",
+          "title": "გხვდები"
+        },
+        {
+          "slug": "source-046-72614a3e",
+          "title": "გხვდები"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "დაკეტილ_კართან.json",
+      "title": "დაკეტილ კართან",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "at-the-locked-door"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ეგ_ყორნისფერი.json",
+      "title": "ეგ ყორნისფერი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-08pfhdvks3e",
+          "title": "ეგ ყორნისფერი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ვარდი_ატირდა.json",
+      "title": "ვარდი ატირდა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "the-rose-wept"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ზამთარი_როკი.json",
+      "title": "ზამთარი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "winter",
+          "title": "ზამთარი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "winter",
+        "winter-abashidze",
+        "winter-kipiani"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "თეთრი_გედი.json",
+      "title": "თეთრი გედი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "white-swan-mgeladze",
+          "title": "თეთრი გედი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "white-swan-mgeladze"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "თეთრი_ქვები.json",
+      "title": "თეთრი ქვები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-077-03be0987",
+          "title": "თეთრი ქვები"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "თოვლი_თოვს.json",
+      "title": "თოვლი თოვს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "snow-is-falling-sajaia",
+          "title": "თოვლი თოვს"
+        }
+      ],
+      "existingPackageSlugs": [
+        "snow-is-falling-sajaia"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "კამელიის_თაიგული.json",
+      "title": "კამელიის თაიგული",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "a-bouquet-of-camellias"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ლაღი_ნიავი.json",
+      "title": "ლაღი ნიავი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ლაშარის_ჯვარი.json",
+      "title": "ლაშარის ჯვარი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "lashari-cross",
+          "title": "ლაშარის ჯვარი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "lashari-cross"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ლეკის_ქალი.json",
+      "title": "ლეკის ქალი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "the-dagestani-girl",
+          "title": "ლეკის ქალი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "the-dagestani-girl"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ლერწამი.json",
+      "title": "ლერწამი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "reed-mgeladze",
+          "title": "ლერწამი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "reed-mgeladze"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ლურჯი_ქოლგა.json",
+      "title": "ლურჯი ქოლგა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-076-f1d5af21",
+          "title": "ლურჯი ქოლგა"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მაისი-თვრამეტი.json",
+      "title": "მაისი-თვრამეტი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-079-af5b6af8",
+          "title": "მაისი-თვრამეტი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მალე_მალე.json",
+      "title": "მალე, მალე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "come-on-hurry",
+          "title": "აბა ჩქარა!"
+        }
+      ],
+      "existingPackageSlugs": [
+        "come-on-hurry"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მგონია_მოკვდა_ჩემში_რაღაცა.json",
+      "title": "მგონია მოკვდა ჩემში რაღაცა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "i-think-something-died-in-me"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მე_ერთი_სიტყვაც_არ_მახსოვს_შენი.json",
+      "title": "მე ერთი სიტყვაც არ მახსოვს შენი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "i-dont-remember-a-single-word"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მე_შენის_ტრფობით.json",
+      "title": "მე შენის ტრფობით ვერ გავძეხ",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "i-never-had-enough-of-your-love",
+          "title": "მე შენის ტრფობით ვერ გავძეხ"
+        }
+      ],
+      "existingPackageSlugs": [
+        "i-never-had-enough-of-your-love"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მეზვრის_ღიღინი.json",
+      "title": "მეზვრის ღიღინი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-009-a774e2e6",
+          "title": "მეზვრის ღიღინი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მეხი_დიდ_ხეებს_ეძებს.json",
+      "title": "მეხი დიდ ხეებს ეძებს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-058-31b61fbf",
+          "title": "მეხი დიდ ხეებს ეძებს"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მთვარე_დაჰნათის.json",
+      "title": "მთვარე დაჰნათის",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "the-moon-shines",
+          "title": "მთვარე დაჰნათის"
+        }
+      ],
+      "existingPackageSlugs": [
+        "the-moon-shines"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მთვარის_წვიმა.json",
+      "title": "მთვარის წვიმა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-089-5c6c146f",
+          "title": "მთვარის წვიმა"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მთვრალი_თვალები.json",
+      "title": "მთვრალი თვალები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "drunk-eyes"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მიზეზიანი_ტრფობა.json",
+      "title": "მიზეზიანი ტრფობა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "capricious-love",
+          "title": "მიზეზიანი ტრფობა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "capricious-love"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მინდა_იცოდე_რომ_აღარა_ვარ.json",
+      "title": "მინდა იცოდე რომ აღარა ვარ",
+      "status": "draft",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-tifbclrcdhc",
+          "title": "მინდა იცოდე — რომ აღარა ვარ"
+        },
+        {
+          "slug": "source-110-d39ac3c8",
+          "title": "მინდა იცოდე — რომ აღარა ვარ,"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მიყვარდი_ძლიერ.json",
+      "title": "მიყვარდი ძლიერ",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "i-loved-you-deeply-ka",
+          "title": "მიყვარდი ძლიერ"
+        }
+      ],
+      "existingPackageSlugs": [
+        "i-loved-you-deeply-ka"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მიხაკის_ხუნდები.json",
+      "title": "მიხაკის ხუნდები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მოკვდი_და_ისევ_შემიყვარდები.json",
+      "title": "მოკვდი და ისევ შემიყვარდები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "die-and-you-will-love-me-again"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "მოლიცლიცე_სანთელი_-_მე_ჩამოვქნი_ნაზ_სანთლებს.json",
+      "title": "მოლიცლიცე სანთელი - მე ჩამოვქნი ნაზ სანთლებს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნანინა_და_ოროველა.json",
+      "title": "ნანინა და ოროველა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "nanina-and-orovela",
+          "title": "ნანინა და ოროველა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "nanina-and-orovela"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნასროლი_ტყვია.json",
+      "title": "ნასროლი ტყვია",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-5bjtfay3qeg",
+          "title": "ნასროლი ტყვია"
+        },
+        {
+          "slug": "source-175-aaef531f",
+          "title": "ნასროლი ტყვია"
+        },
+        {
+          "slug": "source-192-5b154734",
+          "title": "ნასროლი ტყვია"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნეტა_რას_ტირი_დედილო.json",
+      "title": "ნეტა რას ტირი, დედილო?",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "why-are-you-crying-mother",
+          "title": "ნეტა რას ტირი, დედილო?"
+        }
+      ],
+      "existingPackageSlugs": [
+        "why-are-you-crying-mother"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნიღბიანებო.json",
+      "title": "ნიღბიანებო!",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნუ_დააბრალებ_სხვას_-_თავს_დააბრალე.json",
+      "title": "ნუ დააბრალებ სხვას",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-fdf581a0",
+          "title": "ნუ დააბრალებ სხვას"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ნუღარ_აკვნესებ_მაგ_ფანდურს.json",
+      "title": "ნუღარ აკვნესებ მაგ ფანდურს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "dont-make-that-panduri-moan",
+          "title": "ნუღარ აკვნესებ მაგ ფანდურს"
+        }
+      ],
+      "existingPackageSlugs": [
+        "dont-make-that-panduri-moan"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ორი_სიტყვა.json",
+      "title": "ორი სიტყვა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "two-words",
+          "title": "ორი სიტყვა"
+        },
+        {
+          "slug": "source-142-12d6561b",
+          "title": "ორი სიტყვა"
+        },
+        {
+          "slug": "source-208-35d37203",
+          "title": "ორი სიტყვა"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ოხ_რომ_მცოდნოდა.json",
+      "title": "ოხ, რომ მცოდნოდა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "oh-if-only-i-had-known",
+          "title": "ოხ, რომ მცოდნოდა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "oh-if-only-i-had-known"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "პირველი-თოვლი.json",
+      "title": "პირველი თოვლი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "first-snow",
+          "title": "პირველი თოვლი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "first-snow"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ჟღალი_მიმინო.json",
+      "title": "ჟღალი მიმინო",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-cff0def8",
+          "title": "ჟღალი მიმინო"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "რა_გული_დავაგე_შენად_სარებლად.json",
+      "title": "რა გული დავაგე შენად სარებლად",
+      "status": "draft",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-c3doguoohpg",
+          "title": "რა გული დავაგე შენად სარებლად"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "რა_მოგდის_ქალავ.json",
+      "title": "რა მოგდის, ქალავ?",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "ra-mogdis-kalav",
+          "title": "რა მოგდის ქალავ"
+        },
+        {
+          "slug": "source-002-66d937ea",
+          "title": "რა მოგდის, ქალავ?"
+        },
+        {
+          "slug": "source-001-7f3b1beb",
+          "title": "რა მოგდის ქალავ?!"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "როცა_ძალიან_მოგენატრები.json",
+      "title": "როცა ძალიან მოგენატრები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-1829ca46",
+          "title": "როცა ძალიან მოგენატრები"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "რხევით_ნაზო.json",
+      "title": "რხევით ნაზო",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-081-6d1c9abb",
+          "title": "რხევით ნაზო"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სანთლები.json",
+      "title": "სანთლები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სარკეში.json",
+      "title": "სარკეში",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "in-the-mirror",
+          "title": "სარკეში"
+        }
+      ],
+      "existingPackageSlugs": [
+        "in-the-mirror"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "საფიცარი.json",
+      "title": "საფიცარი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-304f1b29",
+          "title": "საფიცარი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "საქართველოა_ლამაზი.json",
+      "title": "საქართველოა ლამაზი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "georgia-is-beautiful",
+          "title": "საქართველოა ლამაზი"
+        }
+      ],
+      "existingPackageSlugs": [
+        "georgia-is-beautiful"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სვანური_მოტივებიდან.json",
+      "title": "თაფლის თვალი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "taflis-tvali",
+          "title": "თაფლის თვალი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სიგიჟემდის_მიყვარდი_მაშინ.json",
+      "title": "სიგიჟემდის მიყვარდი, მაშინ",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-ubdtc4t1zsc",
+          "title": "სიგიჟემდის მიყვარდი, მაშინ"
+        },
+        {
+          "slug": "youtube-tzjihucwzya",
+          "title": "სიგიჟემდის მიყვარდი, მაშინ"
+        },
+        {
+          "slug": "source-035-d734d07e",
+          "title": "სიგიჟემდის მიყვარდი, მაშინ"
+        },
+        {
+          "slug": "source-039-1bee979a",
+          "title": "სიგიჟემდის მიყვარდი, მაშინ"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სიმღერა.json",
+      "title": "სიმღერა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "song-sharvashidze",
+          "title": "სიმღერა"
+        },
+        {
+          "slug": "song-eristavi",
+          "title": "სიმღერა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "song-eristavi",
+        "song-sharvashidze"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სიყვარული_იწყებოდა_ასე.json",
+      "title": "სიყვარული იწყებოდა ასე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-4848401c",
+          "title": "სიყვარული იწყებოდა ასე"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სპარსელ_ასულს.json",
+      "title": "სპარსელ ასულს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-d6p4zt7ef-m",
+          "title": "სპარსელ ასულს"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სულს_მწუხარება_დაეცა_ჩრდილად.json",
+      "title": "სულს მწუხარება დაეცა ჩრდილად",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "sorrow-fell-on-my-soul"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "სხვისი_გული_-_გული.json",
+      "title": "სხვისი გული",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-f59d2437",
+          "title": "სხვისი გული"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ტყეს.json",
+      "title": "ტყეს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "to-the-forest",
+          "title": "ტყეს"
+        }
+      ],
+      "existingPackageSlugs": [
+        "to-the-forest"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "უხერხულია.json",
+      "title": "უხერხულია შენ გერქვას ცოლი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-082-07daba00",
+          "title": "უხერხულია შენ გერქვას ცოლი"
+        },
+        {
+          "slug": "source-090-6b6fa5a1",
+          "title": "უხერხულია შენ გერქვას ცოლი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ფორტეპიანო.json",
+      "title": "ფორტეპიანო",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "piano",
+          "title": "ფორტეპიანო"
+        }
+      ],
+      "existingPackageSlugs": [
+        "piano"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ქარი_ბორჯომში.json",
+      "title": "ქარი ბორჯომში",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-kdbnx9olqlk",
+          "title": "ქარი ბორჯომში"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ქარო.json",
+      "title": "ქარო",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "o-wind"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ღია_ფანჯრიდან.json",
+      "title": "ღია ფანჯრიდან",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ღმერთო.json",
+      "title": "ღმერთო",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "god-iashvili"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ყვავილს_შევჩივლებ.json",
+      "title": "ყვავილს შევჩივლებ",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-063-55e7111f",
+          "title": "ყვავილს შევჩივლებ"
+        },
+        {
+          "slug": "source-107-be115382",
+          "title": "ყვავილს შევჩივლებ"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "შევიშრობ_ცრემლსა.json",
+      "title": "შევიშრობ ცრემლსა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "i-will-dry-my-tears",
+          "title": "შევიშრობ ცრემლსა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "i-will-dry-my-tears"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "შენი_თვალები.json",
+      "title": "შენი თვალები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "your-eyes",
+          "title": "შენი თვალები"
+        }
+      ],
+      "existingPackageSlugs": [
+        "your-eyes"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "შენი_სიყვარული_მშივა.json",
+      "title": "შენი სიყვარული მშივა",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "i-hunger-for-your-love",
+          "title": "შენი სიყვარული მშივა"
+        }
+      ],
+      "existingPackageSlugs": [
+        "i-hunger-for-your-love"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "შორიდან.json",
+      "title": "შორიდან",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [
+        "from-afar"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "შუქურასავით_ანათებს.json",
+      "title": "შუქურასავით ანათებს",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-069-ca2c92c5",
+          "title": "შუქურასავით ანათებს"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ჩემგან_შორს_არი.json",
+      "title": "ჩემგან შორს არი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-2017ae41",
+          "title": "ჩემგან შორს არი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ჩვენ_განვშორდებით.json",
+      "title": "ჩვენ განვშორდებით",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "we-will-part",
+          "title": "ჩვენ განვშორდებით"
+        }
+      ],
+      "existingPackageSlugs": [
+        "we-will-part"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ჩიტთა_გუნდები_-_ისევ_შენთან_მოვდივარ.json",
+      "title": "ჩიტთა გუნდები - ისევ შენთან მოვდივარ",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ცისფერი_თვალები.json",
+      "title": "ცისფერი თვალები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-083-3ec92543",
+          "title": "ცისფერი თვალები"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "წამი.json",
+      "title": "წამი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-nwl3nfihd1k",
+          "title": "წამი"
+        },
+        {
+          "slug": "source-073-1f2057e5",
+          "title": "წამი"
+        },
+        {
+          "slug": "source-074-50f3df01",
+          "title": "წამი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "წითელი_ვარდები.json",
+      "title": "წითელი ვარდები",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "red-roses",
+          "title": "Red Roses"
+        },
+        {
+          "slug": "source-078-497e2af5",
+          "title": "წითელი ვარდები"
+        }
+      ],
+      "existingPackageSlugs": [
+        "red-roses"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ხეივანთან_ჩავიარე.json",
+      "title": "ხეივანთან ჩავიარე",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "suno-77e62e25",
+          "title": "ხეივანთან ჩავიარე"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ხმაი_შენი.json",
+      "title": "ხმაი შენი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "source-109-a68459f4",
+          "title": "ხმაი შენი"
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ხმით_მშვენიერით.json",
+      "title": "ხმით მშვენიერით",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "with-a-beautiful-voice",
+          "title": "ხმით მშვენიერით"
+        }
+      ],
+      "existingPackageSlugs": [
+        "with-a-beautiful-voice"
+      ],
+      "needsIdentityReview": true
+    },
+    {
+      "release": "ჰეი.json",
+      "title": "ჰეი",
+      "status": "submitted",
+      "exactNormalisedTitleMatches": [
+        {
+          "slug": "youtube-nasbv06dies",
+          "title": "ჰეი..."
+        },
+        {
+          "slug": "source-065-e6d26ce4",
+          "title": "ჰეი..."
+        }
+      ],
+      "existingPackageSlugs": [],
+      "needsIdentityReview": true
+    }
+  ]
+}

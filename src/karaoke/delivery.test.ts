@@ -16,6 +16,16 @@ const manifest = (overrides: Partial<KaraokeArtifactManifest> = {}): KaraokeArti
 });
 
 describe("karaoke storage delivery plan", () => {
+  it("holds draft lead sheets out of uploads and publishes approved scores with their MIME types", () => {
+    const source = manifest({ exports: { leadSheetMusicXml: "./exports/leadsheet.musicxml", leadSheetPdf: "./exports/leadsheet_DRAFT.pdf" }, leadSheet: { status: "review", melodyFile: "exports/learning-melody-lyrics.mid", unassignedSyllables: 0 } });
+    const held = planKaraokeUpload(source);
+    expect(held.items.some(i => i.exportKey === "leadSheetPdf" || i.exportKey === "leadSheetMusicXml")).toBe(false);
+    expect(held.skipped).toHaveLength(2);
+    expect(manifestForUpload(source, held).exports).toEqual({});
+    source.leadSheet!.status = "approved";
+    const approved = planKaraokeUpload(source);
+    expect(approved.items.filter(i => i.exportKey.startsWith("leadSheet")).map(i => i.contentType).sort()).toEqual(["application/pdf", "application/vnd.recordare.musicxml+xml"].sort());
+  });
   it("keeps a chord PDF downloadable through the normal artifact manifest", () => {
     const source = manifest({ exports: { chordSheetPdf: "./exports/chord-sheet.pdf" } });
     const plan = planKaraokeUpload(source);
