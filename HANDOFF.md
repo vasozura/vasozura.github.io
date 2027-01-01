@@ -1029,3 +1029,13 @@ Typecheck, 507 tests, full build/performance budgets, secret scan and bilingual 
 
 Publication verified: commit 3a11c71 pushed to main; GitHub Pages run 53160074697 succeeded. At 2027-01-01 15:41:49 UTC the live portfolio exactly matched the tested JSON, with all 65 new clips and 252 gallery videos total. Owner-requested link task marked complete. Follow-up, if requested: resolve the 20 missing/uncertain song destinations separately; these clips already play in the live video gallery.
 
+
+## Codex local chord-sheet PDF exporter (2027-01-01)
+
+Synced the clean D:/Prog/_codex/site clone with --ff-only and pre-edit --rebase. Skipped owner-blocked [!] items and recorded source/runtime/approval dependencies without repeat blocker commits. The Published-download ledger still has the recorded 66 entries; MusicToVideo discovery returned connect ETIMEDOUT 192.168.1.19:42000 under the owner session and bounded PC3 TCP 445 timed out. No runtime launched, queue changed or GPU work started. Completed the self-contained chord-sheet task as f9349f0; implementation push succeeded with [skip ci].
+
+pnpm export:chords reads supplied chord-over-lyric text from a copied local review package, makes an A4 PDF with embedded Georgian text, word-anchored chords, guitar voicings, Stradella labels and the exact requested footer, backs up its manifest and registers chordSheetPdf. Normal delivery uses application/pdf and the song-page Exports link has a Georgian/English label. Unsupported chords and ambiguous word columns stop for review; no recognition or harmony substitution. Source packages were not edited. Instructions/limits: docs/CHORD_SHEET_PDF.md.
+
+Typecheck, all 508 repository tests, five Python checks, full build/performance budgets and secret scan pass. Checked 108 guitar voicings against chord pitch sets/root basses; visually inspected five-page Georgian preservation and nine-quality/long-line exercises, including the final footer. Local CLI repeat refused without changing its manifest. Exercise PDFs and isolated PDF dependencies remain ignored under tmp/. Build used unconfigured demo fallback: 2,298 poetry pages / zero song pages. Git metadata and subprocesses required normal-permission retries after sandbox denials; pnpm.cmd avoided the unsigned PowerShell shim.
+
+Next for Claude/owner: select a copied song package, review its chord anchors/diagrams/credits, then obtain the owner's explicit yes before upload/publication. This completes the exporter implementation, not a published song-PDF batch. No production writes, media uploads, deployment, protected portfolio/covers changes, OneDrive access or second productive task. Final task-board/handoff commit also uses [skip ci].
