@@ -213,10 +213,12 @@ export function appleMusicUrlFor(slug: string): string | null {
   return loaded.apple[slug] ?? null;
 }
 
-/** Release artwork (Spotify CDN) for a song without its own cover: 300 px for cards, 640 px for the song page. */
+/** Prefer owner-supplied artwork; fall back to Spotify CDN (300 px cards, 640 px song pages). */
 export function releaseCoverFor(slug: string, size: "small" | "large" = "small"): string | null {
+  const artwork = loaded.artwork[slug];
+  if (artwork) return artwork;
   const id = loaded.covers[slug];
-  if (!id) return loaded.artwork[slug] ?? null;
+  if (!id) return null;
   return `https://i.scdn.co/image/ab67616d${size === "large" ? "0000b273" : "00001e02"}${id}`;
 }
 

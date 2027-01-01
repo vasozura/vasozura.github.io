@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { orderForPortfolio, parsePortfolio } from "./portfolio";
+import { afterEach, describe, expect, it } from "vitest";
+import { orderForPortfolio, parsePortfolio, releaseCoverFor, usePortfolio } from "./portfolio";
 
 describe("portfolio ordering", () => {
   const portfolio = parsePortfolio({
@@ -36,9 +36,35 @@ describe("streaming links", () => {
 });
 
 describe("release covers", () => {
+  afterEach(() => usePortfolio(parsePortfolio(null)));
+
   it("accepts only hex Spotify image ids", () => {
     const parsed = parsePortfolio({ covers: { a: "a3f8bb68b492f09f9d96d03d", b: "../../evil" } });
     expect(parsed.covers).toEqual({ a: "a3f8bb68b492f09f9d96d03d" });
+  });
+
+  it("prefers local artwork over Spotify for cards and song pages", () => {
+    usePortfolio(parsePortfolio({
+      artwork: { song: "/covers/song.webp" },
+      covers: { song: "a3f8bb68b492f09f9d96d03d" },
+    }));
+    expect(releaseCoverFor("song")).toBe("/covers/song.webp");
+    expect(releaseCoverFor("song", "large")).toBe("/covers/song.webp");
+  });
+
+  it("uses the requested Spotify size when no valid local artwork exists", () => {
+    usePortfolio(parsePortfolio({
+      artwork: { song: "https://evil.example/song.webp" },
+      covers: { song: "a3f8bb68b492f09f9d96d03d" },
+    }));
+    expect(releaseCoverFor("song")).toBe("https://i.scdn.co/image/ab67616d00001e02a3f8bb68b492f09f9d96d03d");
+    expect(releaseCoverFor("song", "large")).toBe("https://i.scdn.co/image/ab67616d0000b273a3f8bb68b492f09f9d96d03d");
+  });
+
+  it("supports artwork-only releases and returns null for missing covers", () => {
+    usePortfolio(parsePortfolio({ artwork: { song: "/covers/song.webp" } }));
+    expect(releaseCoverFor("song")).toBe("/covers/song.webp");
+    expect(releaseCoverFor("missing")).toBeNull();
   });
 });
 
