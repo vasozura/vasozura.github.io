@@ -1,5 +1,6 @@
 // Writes a crawlable page for every published song: dist/song/<slug>/index.html,
 // plus dist/song-sitemap.xml. Runs after `vite build` and build-poetry.ts.
+import { renderHomeCatalog } from "./home-catalog";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { renderHeader } from "../src/components/header";
 import { renderFooter } from "../src/components/footer";
@@ -89,3 +90,6 @@ const karaokePages = songs.filter(song => youtubeFor(song.title.ka, "karaoke").l
 console.log(`YouTube: ${karaokePages} song pages with karaoke links; ${unmatched.length} exported videos match no song: ${[...new Set(unmatched.map(video => video.title))].join(" · ")}`);
 await writeFile("dist/song-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemap.join("")}</urlset>`);
 console.log(`Songs: ${songs.length} static pages, ${videos} with a video${songs[0] ? `, e.g. ${songUrl(songs[0].slug)}` : ""}.`);
+
+// Use the exact published, visible set used for song pages and the sitemap.
+await writeFile("dist/index.html", template.replace(/<div id="app">[\s\S]*?<\/div>/, () => `<div id="app">${renderHomeCatalog(songs)}</div>`));
