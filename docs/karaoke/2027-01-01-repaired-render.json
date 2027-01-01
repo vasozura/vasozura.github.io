@@ -1,0 +1,481 @@
+{
+  "scope": "Claude 2026-12-30: only the four repaired songs; no package refresh",
+  "receipt": {
+    "started": "2027-01-01T08:28:48.177020+04:00",
+    "ids": [
+      "suno-2017ae41",
+      "suno-304f1b29",
+      "suno-4848401c",
+      "suno-af9a4bab"
+    ],
+    "songs": [
+      {
+        "id": "suno-2017ae41",
+        "lyricSha256": "65678146ecb7dd3cf4d6e5c6c4f140e8906c1f119d10839b304d2d00c87778a0",
+        "archiveLyric": "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\lyrics\\ka.txt",
+        "status": "rendered",
+        "exitCode": 0,
+        "seconds": 173.925,
+        "outputs": [
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_minus.mp4",
+            "bytes": 83832169,
+            "sha256": "efacb51e205a215cef97e0c4946712cd4185d3f45127364a13a515044ca3e7bb"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_minus.timing.json",
+            "bytes": 55592,
+            "sha256": "4e2d5d25bb8e6b223381c625e52470e0bc78d215dadeaf9fc5c7b6df3ab46b6b"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_vocal.mp4",
+            "bytes": 83806751,
+            "sha256": "445fa228575448310adf39e955a2eb2340880248853ea898727a52c9cf0e4f9d"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_vocal.timing.json",
+            "bytes": 55592,
+            "sha256": "4e2d5d25bb8e6b223381c625e52470e0bc78d215dadeaf9fc5c7b6df3ab46b6b"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\sources.json",
+            "bytes": 672,
+            "sha256": "2756399560a6dbf6e6ef0d8293b9dbf6d70a15b5926416ff98786749567c58f8"
+          }
+        ]
+      },
+      {
+        "id": "suno-304f1b29",
+        "lyricSha256": "2aae03c1e5234a1b407654c4e95658011a30b80f53a47e27913a5083b3233d74",
+        "archiveLyric": "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\lyrics\\ka.txt",
+        "status": "rendered",
+        "exitCode": 0,
+        "seconds": 169.728,
+        "outputs": [
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_minus.mp4",
+            "bytes": 104648505,
+            "sha256": "993d8aa8b96a333461a38806d81bae49d40ab35663736cc12c6ccd76e7c65f76"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_minus.timing.json",
+            "bytes": 56711,
+            "sha256": "832c327b4ae5c64bd50593b900dd086a7fa65bbe3ea7c8295e6f9ca0f0f48ccd"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_vocal.mp4",
+            "bytes": 104591777,
+            "sha256": "0aa363c5bea03c0326037ebe1ebdc8901287564d7bd7395bab02c2d56c37868c"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_vocal.timing.json",
+            "bytes": 56711,
+            "sha256": "832c327b4ae5c64bd50593b900dd086a7fa65bbe3ea7c8295e6f9ca0f0f48ccd"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\sources.json",
+            "bytes": 642,
+            "sha256": "2386f085010cfc7c906d3c7535ce4055a66e62da719af77fadb14e87b60ee129"
+          }
+        ]
+      },
+      {
+        "id": "suno-4848401c",
+        "lyricSha256": "0e9b84132139d7ad907bdbc21d596475b8da1d62fb904849ef8f9f43aa283e33",
+        "archiveLyric": "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\lyrics\\ka.txt",
+        "status": "rendered",
+        "exitCode": 0,
+        "seconds": 73.917,
+        "outputs": [
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_minus.mp4",
+            "bytes": 12183729,
+            "sha256": "26d03c488cc0f796b1171a3775473781e9b8e31382054e0cc9878af298d13c45"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_minus.timing.json",
+            "bytes": 31259,
+            "sha256": "cd705ae9d65dd250767728801b7e884424aeed5eae7c4df2887df973acc25da6"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_vocal.mp4",
+            "bytes": 12215072,
+            "sha256": "efc3c9662779f0e3488051b245bb81719a0244ac084dea3ae621a4225840f72e"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_vocal.timing.json",
+            "bytes": 31259,
+            "sha256": "cd705ae9d65dd250767728801b7e884424aeed5eae7c4df2887df973acc25da6"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\sources.json",
+            "bytes": 649,
+            "sha256": "8d2a8ff99f90a5f0a69251a9ea896aa2f8a4bbd08b3334357893fe3c5e3d4113"
+          }
+        ]
+      },
+      {
+        "id": "suno-af9a4bab",
+        "lyricSha256": "24fac77cce45c68ac4d4e88c36b054dd3642a74b96be51b2309bf6857c2b0e00",
+        "archiveLyric": "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\lyrics\\ka.txt",
+        "status": "rendered",
+        "exitCode": 0,
+        "seconds": 209.65,
+        "outputs": [
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_minus.mp4",
+            "bytes": 133782828,
+            "sha256": "ab98bcd2766d37eb2b14b732aa4acf1d377af660bfddaf06b2c4cf9429426b38"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_minus.timing.json",
+            "bytes": 49125,
+            "sha256": "7a86d7b01ff0af7744fedb1f7ea6f462f04b60a064b92d5cbd08e309290488d3"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_vocal.mp4",
+            "bytes": 133807575,
+            "sha256": "33fcef41ad6dbc0ff0a2b1e3767d5f0f56f29b12564cb65bdc5c241ff9c613c4"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_vocal.timing.json",
+            "bytes": 49125,
+            "sha256": "7a86d7b01ff0af7744fedb1f7ea6f462f04b60a064b92d5cbd08e309290488d3"
+          },
+          {
+            "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\sources.json",
+            "bytes": 631,
+            "sha256": "1ef644f9aa6d729a3f270e1e25dd3228d0febfdb0e4060916899c6b0a2512942"
+          }
+        ]
+      }
+    ],
+    "runtime": "C:\\Python314\\python.exe",
+    "rendererSha256": "ba1f33e350f1dfe68a825769ffdaa3628cb06c87679f950e1f6c0ced8af72de7",
+    "makerSha256": "aecae19630971a23ac21fa0058b63ba54bcfc5807aaa390f08e5969e3034a69f",
+    "protectedFileCount": 556,
+    "protectedChanged": [],
+    "protectedAdded": [],
+    "finished": "2027-01-01T08:39:19.694589+04:00"
+  },
+  "validation": [
+    {
+      "id": "suno-2017ae41",
+      "kind": "vocal",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_vocal.mp4",
+      "bytes": 83806751,
+      "duration": 316.84,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 65,
+      "chords": 130,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-2017ae41",
+      "kind": "minus",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-2017ae41\\karaoke_minus.mp4",
+      "bytes": 83832169,
+      "duration": 316.84,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 65,
+      "chords": 130,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-304f1b29",
+      "kind": "vocal",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_vocal.mp4",
+      "bytes": 104591777,
+      "duration": 311.32,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 85,
+      "chords": 162,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-304f1b29",
+      "kind": "minus",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-304f1b29\\karaoke_minus.mp4",
+      "bytes": 104648505,
+      "duration": 311.32,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 85,
+      "chords": 162,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-4848401c",
+      "kind": "vocal",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_vocal.mp4",
+      "bytes": 12215072,
+      "duration": 264.88,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 38,
+      "chords": 121,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-4848401c",
+      "kind": "minus",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-4848401c\\karaoke_minus.mp4",
+      "bytes": 12183729,
+      "duration": 264.88,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 38,
+      "chords": 121,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-af9a4bab",
+      "kind": "vocal",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_vocal.mp4",
+      "bytes": 133807575,
+      "duration": 382.8,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 56,
+      "chords": 179,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    },
+    {
+      "id": "suno-af9a4bab",
+      "kind": "minus",
+      "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\karaoke\\out\\suno-af9a4bab\\karaoke_minus.mp4",
+      "bytes": 133782828,
+      "duration": 382.8,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "lines": 56,
+      "chords": 179,
+      "timingSource": "lead-sheet MusicXML (Suno vocal MIDI)",
+      "decoded": true
+    }
+  ],
+  "coverage": [
+    {
+      "id": "suno-2017ae41",
+      "timedLines": 65,
+      "sourceLines": 65
+    },
+    {
+      "id": "suno-304f1b29",
+      "timedLines": 85,
+      "sourceLines": 85
+    },
+    {
+      "id": "suno-4848401c",
+      "timedLines": 38,
+      "sourceLines": 38
+    },
+    {
+      "id": "suno-af9a4bab",
+      "timedLines": 56,
+      "sourceLines": 65
+    }
+  ],
+  "inputs": [
+    {
+      "id": "suno-2017ae41",
+      "title": "ჩემგან შორს არი",
+      "sources": {
+        "folder": "suno-2017ae41",
+        "title": "ჩემგან შორს არი",
+        "sheet": "LIB:_agent/sheets/suno-2017ae41",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/747234fac1d102d69da2e1ff6af5bca6cb8b8b463a0232c8347b956ccf2d641c/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/747234fac1d102d69da2e1ff6af5bca6cb8b8b463a0232c8347b956ccf2d641c/vocals.wav",
+        "bg": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f7c41be9_FHD.mp4",
+        "duration": 316.84
+      },
+      "inputs": [
+        {
+          "kind": "vocal_audio",
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\33 - ბერდია ბერიაშვილი - ჩემგან შორს არი\\audio\\original.wav",
+          "sha256": "d7460b94d5e3613fb27e916e66405d5b63ec0916c07ef9022e7fc35343d88614",
+          "bytes": 60847122
+        },
+        {
+          "kind": "minus_audio",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\747234fac1d102d69da2e1ff6af5bca6cb8b8b463a0232c8347b956ccf2d641c\\no_vocals.wav",
+          "sha256": "8f3bcd0be08f09e13d79a6c22eb31dd108cd9e8621ff050582950ed465fe7657",
+          "bytes": 55890620
+        },
+        {
+          "kind": "vocals_stem",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\747234fac1d102d69da2e1ff6af5bca6cb8b8b463a0232c8347b956ccf2d641c\\vocals.wav",
+          "sha256": "0d3748e83a6a30eb8596ca9e0832886146746b10782a67f775f4b66341a51615",
+          "bytes": 55890620
+        },
+        {
+          "kind": "bg",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\f7c41be9_FHD.mp4",
+          "sha256": "7640c96c0889d27160f3b28442e5ffb1921485ed5f50ff100af8f9386aea50e0",
+          "bytes": 262088884
+        }
+      ],
+      "stemCacheMatchesCurrentSourceFingerprint": true
+    },
+    {
+      "id": "suno-304f1b29",
+      "title": "საფიცარი",
+      "sources": {
+        "folder": "suno-304f1b29",
+        "title": "საფიცარი",
+        "sheet": "LIB:_agent/sheets/suno-304f1b29",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/c60109946e843d2207d6e8e59b6a7648b102bd04a3b9acd59b48c0082f6f1d97/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/c60109946e843d2207d6e8e59b6a7648b102bd04a3b9acd59b48c0082f6f1d97/vocals.wav",
+        "bg": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+        "duration": 311.32
+      },
+      "inputs": [
+        {
+          "kind": "vocal_audio",
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\38 - ბერდია ბერიაშვილი - საფიცარი\\audio\\original.wav",
+          "sha256": "d4bc9243083840304806c80e4e807cdb2c258791193a8a4bc731e60c34e44756",
+          "bytes": 59787262
+        },
+        {
+          "kind": "minus_audio",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\c60109946e843d2207d6e8e59b6a7648b102bd04a3b9acd59b48c0082f6f1d97\\no_vocals.wav",
+          "sha256": "7c58b3949c3c857d489f6af2058bca01f0472ebd076e6c644c5febea6ddf902b",
+          "bytes": 54916892
+        },
+        {
+          "kind": "vocals_stem",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\c60109946e843d2207d6e8e59b6a7648b102bd04a3b9acd59b48c0082f6f1d97\\vocals.wav",
+          "sha256": "86b4b170677c9f1c074b576ae0d27655486467bc9d67032fb839b92b67f532d6",
+          "bytes": 54916892
+        },
+        {
+          "kind": "bg",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\116881cb_mix_FHD.mp4",
+          "sha256": "37db7c002258358ce92d99b269e56b86df55b5e5a9d5c27bbecd7ddca3ac47c1",
+          "bytes": 384502800
+        }
+      ],
+      "stemCacheMatchesCurrentSourceFingerprint": true
+    },
+    {
+      "id": "suno-4848401c",
+      "title": "სიყვარული იწყებოდა ასე",
+      "sources": {
+        "folder": "suno-4848401c",
+        "title": "სიყვარული იწყებოდა ასე",
+        "sheet": "LIB:_agent/sheets/suno-4848401c",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/8eb19427aea58ef1589f71d5318e7c094f263de03566da58afa2187e029b5531/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/8eb19427aea58ef1589f71d5318e7c094f263de03566da58afa2187e029b5531/vocals.wav",
+        "bg": "",
+        "duration": 264.88
+      },
+      "inputs": [
+        {
+          "kind": "vocal_audio",
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\48 - სიყვარული იწყებოდა ასე - ბერდია ბერიაშვილი\\audio\\original.wav",
+          "sha256": "3d433930f05ea29aaff06ced3848ed025e2af397bc3a42c69d5033035f5c7c63",
+          "bytes": 50870824
+        },
+        {
+          "kind": "minus_audio",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\8eb19427aea58ef1589f71d5318e7c094f263de03566da58afa2187e029b5531\\no_vocals.wav",
+          "sha256": "4218680c67f3eec635a4ed4395200dfe77bcc0c915e03740918f7d0879b71c92",
+          "bytes": 46724876
+        },
+        {
+          "kind": "vocals_stem",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\8eb19427aea58ef1589f71d5318e7c094f263de03566da58afa2187e029b5531\\vocals.wav",
+          "sha256": "74e61e7f11b21cc7f9d666165dcb4767217d1e4ec0266e2021346b49ba13727c",
+          "bytes": 46724876
+        }
+      ],
+      "stemCacheMatchesCurrentSourceFingerprint": true
+    },
+    {
+      "id": "suno-af9a4bab",
+      "title": "აქსიომა",
+      "sources": {
+        "folder": "suno-af9a4bab",
+        "title": "აქსიომა",
+        "sheet": "LIB:_agent/sheets/suno-af9a4bab",
+        "vocal_audio": "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\audio\\original.wav",
+        "minus_audio": "LIB:_agent/sheets/.editor_audio/2e434c9ec947e6ad6a36f742fd7bb30197c405097cba99e477bc38bc8970b1b2/no_vocals.wav",
+        "vocals_stem": "LIB:_agent/sheets/.editor_audio/2e434c9ec947e6ad6a36f742fd7bb30197c405097cba99e477bc38bc8970b1b2/vocals.wav",
+        "bg": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e537308f_FHD.mp4",
+        "duration": 382.8
+      },
+      "inputs": [
+        {
+          "kind": "vocal_audio",
+          "path": "D:\\ComposerArchive\\01_LIBRARY\\songs\\37 - ბერდია ბერიაშვილი - აქსიომა\\audio\\original.wav",
+          "sha256": "6cef6e6e8d25c60d182bcc3d63e16ea16a2baab76bbff83cc765b89d9847fd04",
+          "bytes": 73511464
+        },
+        {
+          "kind": "minus_audio",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\2e434c9ec947e6ad6a36f742fd7bb30197c405097cba99e477bc38bc8970b1b2\\no_vocals.wav",
+          "sha256": "ad91b9c6c50d02536809ba94d67935f7d668bb98a4d6f474427e0525dcc842e1",
+          "bytes": 67525964
+        },
+        {
+          "kind": "vocals_stem",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\_agent\\sheets\\.editor_audio\\2e434c9ec947e6ad6a36f742fd7bb30197c405097cba99e477bc38bc8970b1b2\\vocals.wav",
+          "sha256": "1afd571ea0e3969313975686e38aa855d1946bc7f5cd1695d882ec12ca624d25",
+          "bytes": 67525964
+        },
+        {
+          "kind": "bg",
+          "path": "D:\\Prog\\MusicToVideo\\Library\\outputs\\final\\e537308f_FHD.mp4",
+          "sha256": "ad2999921a974992c5d1676b5bc56476b8834e67f85649122d699f182bd99865",
+          "bytes": 462054986
+        }
+      ],
+      "stemCacheMatchesCurrentSourceFingerprint": true
+    }
+  ],
+  "checks": {
+    "typecheck": "pass",
+    "test": "504 tests pass",
+    "build": "pass; 2298 poetry pages, 0 song pages in unconfigured fallback",
+    "secretScan": "pass"
+  },
+  "visualReview": "one active lyric frame per song; no listening/timing certification",
+  "heldExcluded": "youtube-pj-pbzkdlus"
+}
