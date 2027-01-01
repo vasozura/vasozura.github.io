@@ -11,3 +11,6 @@ Linked 45 additions to existing song destinations using the current curated port
 Validation: 507 existing tests pass, typecheck passes, secret scan passes. An additional temporary rendering check confirmed all 65 clip cards in Georgian and English, all clip lookup records, and all 45 existing song destinations. Metadata checks verified unique video IDs, preservation of every existing video and all non-video portfolio fields. The complete addition list and channel IDs are in `youtube-links-2027-01-01.json`.
 
 The full production build and performance budgets pass. The local unconfigured build produced 2,298 poetry pages and zero demo song pages; the deployment workflow supplies the established production Supabase configuration for actual song pages.
+
+Published in commit 3a11c71. GitHub Pages deployment 53160074697 succeeded. Live verification at 2027-01-01T15:41:49Z found all 65 new clips, 252 gallery videos total, and an exact match to the tested portfolio JSON.
+

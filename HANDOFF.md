@@ -1026,3 +1026,6 @@ Owner directly requested checking all new YouTube clips and adding website links
 
 Typecheck, 507 tests, full build/performance budgets, secret scan and bilingual rendering acceptance pass. Local build used unconfigured demo fallback (2,298 poetry pages / zero song pages); deployment uses established repository production variables. Full list and evidence: docs/YOUTUBE_LINKS_2027-01-01.md and docs/youtube-links-2027-01-01.json. No media downloads/uploads or database writes. Publication and live verification follow this commit; task remains in progress until deployment succeeds.
 
+
+Publication verified: commit 3a11c71 pushed to main; GitHub Pages run 53160074697 succeeded. At 2027-01-01 15:41:49 UTC the live portfolio exactly matched the tested JSON, with all 65 new clips and 252 gallery videos total. Owner-requested link task marked complete. Follow-up, if requested: resolve the 20 missing/uncertain song destinations separately; these clips already play in the live video gallery.
+
