@@ -2,6 +2,7 @@ export type Route =
   | { name: "home"; anchor: string | null }
   | { name: "song"; slug: string }
   | { name: "admin-preview"; slug: string }
+  | { name: "karaoke" }
   | { name: "admin" };
 
 export function parseRoute(hash: string): Route {
@@ -54,6 +55,7 @@ export function legacySongPath(pathname: string, hash: string): string | null {
 export function parseLocation(pathname: string, hash: string): Route {
   const slug = songSlugFromPath(pathname);
   const hashRoute = parseRoute(hash);
+  if (/^\/karaoke\/?$/.test(pathname) && hashRoute.name !== "admin" && hashRoute.name !== "admin-preview") return { name: "karaoke" };
   if (slug === null || hashRoute.name === "admin" || hashRoute.name === "admin-preview") return hashRoute;
   return { name: "song", slug };
 }

@@ -10,6 +10,7 @@ import { matchPoem, poetryUrl, recordings, type Poet, type PoetryCatalog } from 
 import { songDescription, songJsonLd, songPageTitle, songUrl, songVideoJsonLd, siteName, siteOrigin } from "../src/songs/seo";
 import { escapeHtml as e } from "../src/utils/escape-html";
 import type { Song } from "../src/types/song";
+import { renderKaraokeCatalog } from "../src/karaoke/catalog";
 
 async function loadSongs(): Promise<Song[]> {
   const url = process.env.VITE_SUPABASE_URL?.trim();
@@ -53,6 +54,18 @@ const toRootAnchors = (html: string): string => html.replaceAll('href="#', 'href
 const absolute = (value: string | null | undefined): string | null => value ? new URL(value, siteOrigin).href : null;
 const sitemap: string[] = [];
 let videos = 0;
+
+// Reuse the same published, visibility-filtered snapshot as the static song pages.
+const karaokeTitle = "კარაოკე | Zura Alexandria";
+const karaokeDescription = "სიმღერები მომზადებული კარაოკეს პაკეტით.";
+const karaokeHtml = template
+  .replace(/<title>[\s\S]*?<\/title>/g, "")
+  .replace(/<meta\s+(?:name="(?:description|twitter:[^"]+)"|property="og:[^"]+")[\s\S]*?>/g, "")
+  .replace(/<link rel="canonical"[^>]*>/g, "")
+  .replace("</head>", `<title>${karaokeTitle}</title><meta name="description" content="${karaokeDescription}"><link rel="canonical" href="${siteOrigin}/karaoke/"><meta property="og:title" content="${karaokeTitle}"><meta property="og:description" content="${karaokeDescription}"><meta property="og:url" content="${siteOrigin}/karaoke/"></head>`)
+  .replace(/<div id="app">[\s\S]*?<\/div>/, () => `<div id="app">${toRootAnchors(renderHeader("ka"))}${renderKaraokeCatalog(songs, "ka", portfolio.hidden)}${toRootAnchors(renderFooter("ka"))}</div>`);
+await mkdir("dist/karaoke", { recursive: true });
+await writeFile("dist/karaoke/index.html", karaokeHtml);
 
 for (const song of songs) {
   const recording = recordings([song], portfolio).find(record => record.slug === song.slug);

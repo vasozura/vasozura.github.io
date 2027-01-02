@@ -3651,3 +3651,10 @@ img {
 .genre-heading:first-child { margin-top: 0; }
 
 .genre-chip[hidden] { display: none; }
+.karaoke-catalog { padding-block: 3rem 6rem; max-width: 68rem; }
+.karaoke-catalog > p { max-width: 48rem; }
+.karaoke-catalog label { display: block; margin-top: 2rem; }
+.karaoke-catalog input { display: block; width: 100%; max-width: 36rem; margin-top: .5rem; padding: .8rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .4rem; }
+.karaoke-catalog ul { list-style: none; padding: 0; }
+.karaoke-catalog li { padding: 1rem 0; border-bottom: 1px solid currentColor; overflow-wrap: anywhere; }
+.karaoke-catalog li[hidden] { display: none; }

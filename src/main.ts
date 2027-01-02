@@ -62,6 +62,9 @@ let poetry: PoetryCatalog = { poets: [], overrides: {} };
 const poetryViewsPromise = import("./poetry/pages");
 let poetryViews: Awaited<typeof poetryViewsPromise>;
 let poetryUnavailable = false;
+let karaokeCatalog: { views: typeof import("./karaoke/catalog"); songs: Song[] } | null = null;
+let karaokeCatalogLoading = false;
+let karaokeCatalogFailed = false;
 const loadingSongSlugs = new Set<string>();
 const missingSongSlugs = new Set<string>();
 
@@ -259,6 +262,38 @@ function render(): void {
   learningCleanup = null;
   karaokeCleanup?.();
   karaokeCleanup = null;
+  if (currentRoute().name === "karaoke") {
+    if (!karaokeCatalog && !karaokeCatalogLoading && !karaokeCatalogFailed) {
+      karaokeCatalogLoading = true;
+      void import("./karaoke/catalog").then(async views => {
+        const entries = await views.loadKaraokeCatalog(loadPublishedSongPage, loadSongs);
+        karaokeCatalog = { views, songs: entries };
+      }).catch(() => { karaokeCatalogFailed = true; }).finally(() => {
+        karaokeCatalogLoading = false;
+        if (currentRoute().name === "karaoke") render();
+      });
+    }
+    updateDocumentMetadata();
+    document.title = `${language === "ka" ? "კარაოკე" : "Karaoke"} | Zura Alexandria`;
+    setCanonical(`${siteOrigin}/karaoke/`);
+    const catalogDescription = language === "ka" ? "სიმღერები მომზადებული კარაოკეს პაკეტით." : "Songs with an attached karaoke package.";
+    document.querySelector('meta[name="description"]')?.setAttribute("content", catalogDescription);
+    document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);
+    document.querySelector('meta[property="og:description"]')?.setAttribute("content", catalogDescription);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", `${siteOrigin}/karaoke/`);
+    updateRobots(!karaokeCatalogFailed);
+    const message = karaokeCatalogFailed
+      ? `${language === "ka" ? "კარაოკეს სია ვერ ჩაიტვირთა." : "The karaoke catalog could not be loaded."} <button type="button" data-karaoke-retry>${language === "ka" ? "ხელახლა ცდა" : "Try again"}</button>`
+      : language === "ka" ? "კარაოკე იტვირთება…" : "Loading karaoke…";
+    const content = karaokeCatalog
+      ? karaokeCatalog.views.renderKaraokeCatalog(karaokeCatalog.songs, language, portfolio?.hidden ?? [])
+      : `<main class="shell route-message" id="main-content" tabindex="-1"><p role="status">${message}</p></main>`;
+    app.innerHTML = `<a class="skip-link" href="#main-content">${language === "ka" ? "მთავარ შინაარსზე გადასვლა" : "Skip to main content"}</a>${rootAnchors(renderHeader(language))}${content}${rootAnchors(renderFooter(language))}`;
+    bindInteractions();
+    karaokeCatalog?.views.bindKaraokeSearch(app);
+    app.querySelector("[data-karaoke-retry]")?.addEventListener("click", () => { karaokeCatalogFailed = false; render(); });
+    return;
+  }
   if (window.location.pathname === "/poetry" || window.location.pathname.startsWith("/poetry/")) {
     // If the poetry data did not load, keep the prerendered page as it is rather than replacing it with an error marked noindex.
     if (poetryUnavailable && app.querySelector(".poetry-page")) return;
