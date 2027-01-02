@@ -1,0 +1,24 @@
+.clip-page { padding-block: 5rem; }
+.clip-page h1 { font-size: clamp(2.6rem, 6vw, 5rem); margin: 1rem 0; }
+.clip-eyebrow, .clip-spec, .clip-held { color: #a8a9ad; font-size: .82rem; }
+.clip-intro { font-size: 1.2rem; max-width: 42rem; }
+.clip-search { display: grid; gap: .6rem; margin-top: 2.5rem; max-width: 38rem; }
+.clip-page input[type="search"], .clip-page input[type="email"] { background: #15171b; color: #f5f5f5; padding: .9rem; border: 1px solid #64666d; border-radius: .4rem; width: 100%; box-sizing: border-box; }
+.clip-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4rem; margin-top: 1.5rem; }
+.clip-card { min-width: 0; background: #14161a; border: 1px solid #303239; border-radius: .7rem; overflow: hidden; }
+.clip-media { aspect-ratio: 16/9; background: #202329; display: grid; place-items: center; }
+.clip-media video { width: 100%; height: 100%; object-fit: contain; background: #090a0b; }
+.clip-content { padding: 1.2rem; }
+.clip-content h2 { font-size: 1.05rem; line-height: 1.5; margin: 0; overflow-wrap: anywhere; }
+.clip-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-block: 1rem; }
+.clip-tags button { color: #c9cbd0; background: #25282e; border: 1px solid #454953; border-radius: 2rem; padding: .35rem .6rem; cursor: pointer; }
+.clip-download { display: inline-block; padding-block: .5rem; }
+.clip-licence, .clip-signup { margin-top: 4rem; border-top: 1px solid #454953; padding-top: 2rem; }
+.clip-signup form { display: grid; gap: .9rem; max-width: 38rem; }
+.clip-consent { display: flex; align-items: start; gap: .7rem; font-size: .9rem; }
+.clip-consent input { margin-top: .3rem; }
+.clip-signup button { padding: .9rem 1.5rem; background: #d4ad69; color: #15120e; border: 0; border-radius: .4rem; cursor: pointer; justify-self: start; }
+.clip-signup button:disabled { opacity: .55; cursor: default; }
+.clip-page :focus-visible { outline: 2px solid #e4c78c; outline-offset: 4px; }
+@media(max-width: 1000px) { .clip-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 600px) { .clip-grid { grid-template-columns: minmax(0,1fr); } .clip-page { padding-block: 2rem; } }
