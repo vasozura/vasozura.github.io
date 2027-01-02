@@ -23,6 +23,7 @@
     "realign:karaoke": "tsx scripts/realign-karaoke.ts",
     "import:suno": "tsx scripts/import-suno-timeline.ts",
     "plan:suno-intake": "tsx scripts/plan-suno-intake.ts",
+    "status:karaoke": "tsx scripts/karaoke-status.ts",
     "verify:karaoke:sync": "tsx scripts/verify-karaoke-sync.ts",
     "verify:karaoke:browser": "tsx scripts/verify-karaoke-browser.ts",
     "publish:karaoke": "tsx scripts/publish-karaoke-artifacts.ts",
