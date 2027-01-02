@@ -1,0 +1,12 @@
+{
+  "job_id": "adobe_stock_pc3",
+  "fetched_at": "2027-01-02T16:15:20.544887+00:00",
+  "clip_count": 73,
+  "verified_files": 148,
+  "verified_bytes": 245895568,
+  "done_sha256": "b87d51a7895c0ebc36493f77358477ad76bf496318a4cc5ef74ac20966687dac",
+  "receipt_bytes": 42114,
+  "local_total_files": 149,
+  "fetched_ack_verified": true,
+  "verification": "All receipt-listed sizes and SHA-256 digests match; remote receipt unchanged before acknowledgment."
+}
