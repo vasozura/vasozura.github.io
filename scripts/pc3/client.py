@@ -206,7 +206,8 @@ class Client:
             copy_verified(source, target)
             probe = subprocess.run([self.ffprobe, '-v', 'error', '-show_streams',
                     '-show_format', '-of', 'json', str(target)], check=True,
-                    capture_output=True, text=True, timeout=60)
+                    capture_output=True, text=True, timeout=60,
+                    creationflags=subprocess.CREATE_NO_WINDOW if os.name == 'nt' else 0)
             media = json.loads(probe.stdout)
             videos = [s for s in media.get('streams', []) if s.get('codec_type') == 'video']
             if (not videos or int(videos[0].get('width', 0)) <= 0

@@ -47,16 +47,55 @@ that cannot connect needs to be rerun with the same arguments. Do not remove loc
 state until all results have been checked. Existing mismatching local outputs are
 preserved and must be resolved by the owner before retrying fetch.
 
-Current scope: CLI transport only. Application buttons, automatic queue export,
-project attachment and hourly scheduling remain outstanding. No schedule is
-installed by this helper. The live test awaits an exact saved 81-frame I2V queue
-and clarification of the requested reference-image weight 0.05; no parameter is
-silently substituted for it.
+## Hourly fetch (2027-01-02)
+
+`fetch_hourly.py` only fetches jobs already recorded in the supplied local state.
+It never sends a queue or retries pending sends. Rejected results are skipped by
+the transport before reading their receipt or media. Completed local jobs avoid
+network access. Failed or malformed jobs do not stop later jobs; offline shares
+stay pending. Each attempt has a 300-second limit, the cycle has a 45-minute
+budget, and the next cycle starts after the last attempted job. A process lock
+prevents overlapping hourly runners; the OS releases it after a crash. Do not
+run the original CLI's manual fetch concurrently against the same state.
+
+```powershell
+python scripts/pc3/fetch_hourly.py --share $pc3Share --state $pc3State
+# Preview the exact current-user scheduled action (no registration):
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/pc3/install-fetch-hourly.ps1 -Share $pc3Share -State $pc3State
+# Register after reviewing those paths:
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/pc3/install-fetch-hourly.ps1 -Share $pc3Share -State $pc3State -Install
+```
+
+The installer registers `ZuraPC3FetchHourly`, hourly and at logon, with limited
+rights and the current user's interactive Windows session. It uses pythonw and
+hidden subprocesses, stores no credentials, and refuses to replace an existing
+task. It runs only while that user is logged in, using their saved SMB access.
+The Python and ffprobe executables must resolve at installation; pythonw.exe
+must be beside Python. Keep the clone, script paths and state directory in place.
+The schedule tracks exactly that state; future submissions must use the same
+state to be fetched automatically. The existing rejected test stays rejected.
+
+Inspect `fetch-hourly-latest.json` in the local state for job outcomes; it may
+contain private paths/errors and must stay local. Windows Task Scheduler's
+LastTaskResult is zero for a completed cycle, including offline/time-limited
+pending jobs, and nonzero for job validation failures. An already-running cycle
+is skipped. A hard scheduler termination may leave the preceding report in
+place: check its timestamps. Verified partial copies remain resumable; unique
+interrupted `.partial` files are retained. No remote deletion or cleanup occurs.
+
+To pause future runs: `Disable-ScheduledTask -TaskName ZuraPC3FetchHourly`.
+To remove just the schedule after review:
+`Unregister-ScheduledTask -TaskName ZuraPC3FetchHourly` (Windows confirmation).
+Keep transport state and fetched outputs. No application button, automatic queue
+export or project attachment is implemented. WanStudio/MediaStudio code stays
+untouched under Claude's later instruction. A real owner-generated queue and
+MusicToVideo runtime access are still needed for end-to-end app acceptance;
+never fetch the owner's rejected test or submit another self-chosen test.
 
 Validation:
 
 ```powershell
-python -m unittest discover -s scripts/pc3 -p test_client.py -v
+python -m unittest discover -s scripts/pc3 -p 'test*.py' -v
 ```
 
 The real-media test uses a local simulated worker and an 81-frame ffmpeg fixture;
