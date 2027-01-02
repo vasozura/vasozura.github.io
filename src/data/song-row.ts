@@ -53,3 +53,17 @@ export function songFromRow(row: SongRow): Song {
   };
 }
 
+
+// Learning columns, read from the same row (song snapshot) or a separate query.
+export const learningSelect = "learning_enabled,learning_instruments,learning_source_type,learning_mapping,learning_fingering";
+
+export function withLearningFromRow(song: Song, row: SongRow): Song {
+  return {
+    ...song,
+    learningEnabled: row.learning_enabled === true,
+    learningInstruments: Array.isArray(row.learning_instruments) ? row.learning_instruments.filter((entry): entry is "piano" | "guitar" | "accordion" => ["piano", "guitar", "accordion"].includes(String(entry))) : [],
+    learningSource: row.learning_source_type === "midi" ? "midi" : "musicxml",
+    learningMapping: row.learning_mapping && typeof row.learning_mapping === "object" ? row.learning_mapping as Record<string, unknown> : {},
+    learningFingering: row.learning_fingering && typeof row.learning_fingering === "object" ? row.learning_fingering as Record<string, unknown> : {},
+  };
+}
