@@ -17,5 +17,6 @@ uploads/
 *.mxl
 *.mscz
 /public/karaoke/
+/public/clip-samples/
 __pycache__/
 /public/data/poetry/
